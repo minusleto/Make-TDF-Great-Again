@@ -10,179 +10,173 @@
         <mxCell id="kzeco-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Финансовый надзор" vertex="1">
           <mxGeometry height="60" width="120" x="120" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Рекапитализация банков" vertex="1">
+        <mxCell id="kzeco-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Санация БТА и Альянс-банка" vertex="1">
           <mxGeometry height="60" width="120" x="40" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Пенсионные активы и фондовый рынок" vertex="1">
+        <mxCell id="kzeco-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Накопительная пенсионная система" vertex="1">
           <mxGeometry height="60" width="120" x="200" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Санация проблемных банков" vertex="1">
+        <mxCell id="kzeco-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Халык Банк" vertex="1">
           <mxGeometry height="60" width="120" x="40" y="340" as="geometry" />
         </mxCell>
         <mxCell id="kzeco-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Народное IPO" vertex="1">
           <mxGeometry height="60" width="120" x="200" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Халык Банк" vertex="1">
-          <mxGeometry height="60" width="120" x="40" y="440" as="geometry" />
-        </mxCell>
-        <mxCell id="kzeco-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Казахстанская фондовая биржа" vertex="1">
+        <mxCell id="kzeco-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Казахстанская фондовая биржа" vertex="1">
           <mxGeometry height="60" width="120" x="200" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="МФЦА" vertex="1">
+        <mxCell id="kzeco-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="МФЦА" vertex="1">
           <mxGeometry height="60" width="120" x="200" y="540" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="КазМунайГаз" vertex="1">
+        <mxCell id="kzeco-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="КазМунайГаз" vertex="1">
           <mxGeometry height="60" width="120" x="680" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Тенгизшевройл" vertex="1">
+        <mxCell id="kzeco-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Тенгизшевройл" vertex="1">
           <mxGeometry height="60" width="120" x="520" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Карачаганакский проект" vertex="1">
+        <mxCell id="kzeco-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Карачаганакский проект" vertex="1">
           <mxGeometry height="60" width="120" x="680" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Северо-Каспийский проект" vertex="1">
+        <mxCell id="kzeco-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Северо-Каспийский проект" vertex="1">
           <mxGeometry height="60" width="120" x="840" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Проект будущего расширения" vertex="1">
+        <mxCell id="kzeco-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Проект будущего расширения" vertex="1">
           <mxGeometry height="60" width="120" x="520" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Газоперерабатывающие заводы" vertex="1">
+        <mxCell id="kzeco-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Карачаганакский ГПЗ" vertex="1">
           <mxGeometry height="60" width="120" x="680" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Модернизация НПЗ" vertex="1">
+        <mxCell id="kzeco-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Кашаганский ГПЗ" vertex="1">
           <mxGeometry height="60" width="120" x="840" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Полипропилен Атырау" vertex="1">
-          <mxGeometry height="60" width="120" x="680" y="440" as="geometry" />
+        <mxCell id="kzeco-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Полипропилен Атырау" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Интегрированный газохимический комплекс" vertex="1">
-          <mxGeometry height="60" width="120" x="680" y="540" as="geometry" />
+        <mxCell id="kzeco-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Интегрированный газохимический комплекс" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="540" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Программа индустриального развития" vertex="1">
+        <mxCell id="kzeco-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Программа индустриального развития" vertex="1">
           <mxGeometry height="60" width="120" x="1320" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Казахмыс" vertex="1">
+        <mxCell id="kzeco-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Казахмыс" vertex="1">
           <mxGeometry height="60" width="120" x="1160" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="КазАзот" vertex="1">
+        <mxCell id="kzeco-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Казхром" vertex="1">
           <mxGeometry height="60" width="120" x="1320" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="СемАЗ" vertex="1">
+        <mxCell id="kzeco-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="КазАзот" vertex="1">
           <mxGeometry height="60" width="120" x="1480" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Балхашская плавильня" vertex="1">
+        <mxCell id="kzeco-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Балхашская плавильня" vertex="1">
           <mxGeometry height="60" width="120" x="1160" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Аммиак КазАзота" vertex="1">
+        <mxCell id="kzeco-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Ферросплавный цех №4" vertex="1">
           <mxGeometry height="60" width="120" x="1320" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Костанайский автокластер" vertex="1">
+        <mxCell id="kzeco-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Аммиак и селитра" vertex="1">
           <mxGeometry height="60" width="120" x="1480" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Первичный алюминий Павлодара" vertex="1">
-          <mxGeometry height="60" width="120" x="1160" y="440" as="geometry" />
-        </mxCell>
-        <mxCell id="kzeco-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Фосфорные удобрения" vertex="1">
+        <mxCell id="kzeco-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Первичный алюминий Павлодара" vertex="1">
           <mxGeometry height="60" width="120" x="1320" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Ферросплавы и хром" vertex="1">
-          <mxGeometry height="60" width="120" x="1160" y="540" as="geometry" />
+        <mxCell id="kzeco-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Шагырлы-Шомышты" vertex="1">
+          <mxGeometry height="60" width="120" x="1480" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Земельный кодекс" vertex="1">
+        <mxCell id="kzeco-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="KazAzot Prime" vertex="1">
+          <mxGeometry height="60" width="120" x="1480" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="kzeco-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Земельный кодекс" vertex="1">
           <mxGeometry height="60" width="120" x="1880" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Агробизнес" vertex="1">
+        <mxCell id="kzeco-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Агробизнес" vertex="1">
           <mxGeometry height="60" width="120" x="1800" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Субсидии фермерам" vertex="1">
+        <mxCell id="kzeco-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Мораторий на продажу земли" vertex="1">
           <mxGeometry height="60" width="120" x="1960" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Сыбаға" vertex="1">
+        <mxCell id="kzeco-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Сыбаға" vertex="1">
           <mxGeometry height="60" width="120" x="1800" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Мораторий на продажу земли" vertex="1">
+        <mxCell id="kzeco-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Запрет земли иностранцам" vertex="1">
           <mxGeometry height="60" width="120" x="1960" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Экспортные квоты на скот и зерно" vertex="1">
+        <mxCell id="kzeco-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Продовольственный пояс Астаны" vertex="1">
           <mxGeometry height="60" width="120" x="1800" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Земля только казахстанцам" vertex="1">
-          <mxGeometry height="60" width="120" x="1960" y="440" as="geometry" />
-        </mxCell>
-        <mxCell id="kzeco-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Продовольственные пояса" vertex="1">
+        <mxCell id="kzeco-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Экспортные квоты на скот и зерно" vertex="1">
           <mxGeometry height="60" width="120" x="1800" y="540" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Транзитный потенциал" vertex="1">
+        <mxCell id="kzeco-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Международные транспортные коридоры" vertex="1">
           <mxGeometry height="60" width="120" x="2360" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Западная Европа — Западный Китай" vertex="1">
+        <mxCell id="kzeco-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Западная Европа — Западный Китай" vertex="1">
           <mxGeometry height="60" width="120" x="2280" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Жезказган — Бейнеу" vertex="1">
+        <mxCell id="kzeco-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Жезказган — Бейнеу" vertex="1">
           <mxGeometry height="60" width="120" x="2440" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Нурлы жол" vertex="1">
+        <mxCell id="kzeco-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Нурлы жол" vertex="1">
           <mxGeometry height="60" width="120" x="2280" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Аркалык — Шубарколь" vertex="1">
+        <mxCell id="kzeco-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Аркалык — Шубарколь" vertex="1">
           <mxGeometry height="60" width="120" x="2440" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Концессии и ГЧП" vertex="1">
+        <mxCell id="kzeco-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Концессии и ГЧП" vertex="1">
           <mxGeometry height="60" width="120" x="2280" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Каспийские порты" vertex="1">
+        <mxCell id="kzeco-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Порт Курык" vertex="1">
           <mxGeometry height="60" width="120" x="2440" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Платные дороги" vertex="1">
+        <mxCell id="kzeco-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Платные дороги" vertex="1">
           <mxGeometry height="60" width="120" x="2280" y="540" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Закон об электроэнергетике" vertex="1">
+        <mxCell id="kzeco-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Закон об электроэнергетике" vertex="1">
           <mxGeometry height="60" width="120" x="2840" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Тариф в обмен на инвестиции" vertex="1">
+        <mxCell id="kzeco-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Предельные тарифы" vertex="1">
           <mxGeometry height="60" width="120" x="2760" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Казатомпром" vertex="1">
+        <mxCell id="kzeco-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Казатомпром" vertex="1">
           <mxGeometry height="60" width="120" x="2920" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Единый закупщик электроэнергии" vertex="1">
+        <mxCell id="kzeco-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Единый закупщик электроэнергии" vertex="1">
           <mxGeometry height="60" width="120" x="2760" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Подземное выщелачивание урана" vertex="1">
+        <mxCell id="kzeco-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Подземное выщелачивание урана" vertex="1">
           <mxGeometry height="60" width="120" x="2920" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Аукционы возобновляемой энергии" vertex="1">
+        <mxCell id="kzeco-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Аукционы возобновляемой энергии" vertex="1">
           <mxGeometry height="60" width="120" x="2760" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="IPO Казатомпрома" vertex="1">
+        <mxCell id="kzeco-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="IPO Казатомпрома" vertex="1">
           <mxGeometry height="60" width="120" x="2920" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="АЭС в Улкене" vertex="1">
+        <mxCell id="kzeco-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="АЭС в Улкене" vertex="1">
           <mxGeometry height="60" width="120" x="2920" y="540" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Казахтелеком" vertex="1">
+        <mxCell id="kzeco-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Казахтелеком" vertex="1">
           <mxGeometry height="60" width="120" x="3320" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Широкополосный интернет" vertex="1">
+        <mxCell id="kzeco-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Широкополосный интернет" vertex="1">
           <mxGeometry height="60" width="120" x="3240" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Цифровой Казахстан" vertex="1">
+        <mxCell id="kzeco-54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Цифровой Казахстан" vertex="1">
           <mxGeometry height="60" width="120" x="3400" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Дата-центры" vertex="1">
+        <mxCell id="kzeco-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Мобильный интернет 4G" vertex="1">
           <mxGeometry height="60" width="120" x="3240" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Astana Hub" vertex="1">
+        <mxCell id="kzeco-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Astana Hub" vertex="1">
           <mxGeometry height="60" width="120" x="3400" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Цифровой мост" vertex="1">
+        <mxCell id="kzeco-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Kaspi.kz" vertex="1">
           <mxGeometry height="60" width="120" x="3240" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Kaspi.kz" vertex="1">
+        <mxCell id="kzeco-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Цифровой мост" vertex="1">
           <mxGeometry height="60" width="120" x="3400" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Национальный центр ИИ" vertex="1">
-          <mxGeometry height="60" width="120" x="3240" y="540" as="geometry" />
+        <mxCell id="kzeco-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Национальный центр ИИ" vertex="1">
+          <mxGeometry height="60" width="120" x="3400" y="540" as="geometry" />
         </mxCell>
         <mxCell id="kzeco-e1" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-3">
           <mxGeometry relative="1" as="geometry" />
@@ -199,22 +193,22 @@
         <mxCell id="kzeco-e5" edge="1" parent="1" source="kzeco-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e6" edge="1" parent="1" source="kzeco-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-8">
+        <mxCell id="kzeco-e6" edge="1" parent="1" source="kzeco-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e7" edge="1" parent="1" source="kzeco-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-9">
+        <mxCell id="kzeco-e7" edge="1" parent="1" source="kzeco-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-9">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e8" edge="1" parent="1" source="kzeco-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-10">
+        <mxCell id="kzeco-e8" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e9" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-11">
+        <mxCell id="kzeco-e9" edge="1" parent="1" source="kzeco-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-11">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e10" edge="1" parent="1" source="kzeco-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-12">
+        <mxCell id="kzeco-e10" edge="1" parent="1" source="kzeco-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e11" edge="1" parent="1" source="kzeco-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-13">
+        <mxCell id="kzeco-e11" edge="1" parent="1" source="kzeco-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="kzeco-e12" edge="1" parent="1" source="kzeco-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-14">
@@ -229,19 +223,19 @@
         <mxCell id="kzeco-e15" edge="1" parent="1" source="kzeco-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-17">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e16" edge="1" parent="1" source="kzeco-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-18">
+        <mxCell id="kzeco-e16" edge="1" parent="1" source="kzeco-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-18">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e17" edge="1" parent="1" source="kzeco-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-19">
+        <mxCell id="kzeco-e17" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-19">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e18" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-20">
+        <mxCell id="kzeco-e18" edge="1" parent="1" source="kzeco-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-20">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e19" edge="1" parent="1" source="kzeco-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-21">
+        <mxCell id="kzeco-e19" edge="1" parent="1" source="kzeco-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-21">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e20" edge="1" parent="1" source="kzeco-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-22">
+        <mxCell id="kzeco-e20" edge="1" parent="1" source="kzeco-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-22">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="kzeco-e21" edge="1" parent="1" source="kzeco-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-23">
@@ -253,25 +247,25 @@
         <mxCell id="kzeco-e23" edge="1" parent="1" source="kzeco-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-25">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e24" edge="1" parent="1" source="kzeco-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-26">
+        <mxCell id="kzeco-e24" edge="1" parent="1" source="kzeco-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-26">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e25" edge="1" parent="1" source="kzeco-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-27">
+        <mxCell id="kzeco-e25" edge="1" parent="1" source="kzeco-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-26">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e26" edge="1" parent="1" source="kzeco-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-27">
+        <mxCell id="kzeco-e26" edge="1" parent="1" source="kzeco-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-27">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e27" edge="1" parent="1" source="kzeco-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-28">
+        <mxCell id="kzeco-e27" edge="1" parent="1" source="kzeco-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-28">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e28" edge="1" parent="1" source="kzeco-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-29">
+        <mxCell id="kzeco-e28" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-29">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e29" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-30">
+        <mxCell id="kzeco-e29" edge="1" parent="1" source="kzeco-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-30">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e30" edge="1" parent="1" source="kzeco-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-31">
+        <mxCell id="kzeco-e30" edge="1" parent="1" source="kzeco-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-31">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="kzeco-e31" edge="1" parent="1" source="kzeco-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-32">
@@ -283,19 +277,19 @@
         <mxCell id="kzeco-e33" edge="1" parent="1" source="kzeco-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-34">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e34" edge="1" parent="1" source="kzeco-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-35">
+        <mxCell id="kzeco-e34" edge="1" parent="1" source="kzeco-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-35">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e35" edge="1" parent="1" source="kzeco-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-36">
+        <mxCell id="kzeco-e35" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-36">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e36" edge="1" parent="1" source="kzeco-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-37">
+        <mxCell id="kzeco-e36" edge="1" parent="1" source="kzeco-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-37">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e37" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-38">
+        <mxCell id="kzeco-e37" edge="1" parent="1" source="kzeco-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-38">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e38" edge="1" parent="1" source="kzeco-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-39">
+        <mxCell id="kzeco-e38" edge="1" parent="1" source="kzeco-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-39">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="kzeco-e39" edge="1" parent="1" source="kzeco-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-40">
@@ -310,16 +304,16 @@
         <mxCell id="kzeco-e42" edge="1" parent="1" source="kzeco-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-43">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e43" edge="1" parent="1" source="kzeco-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-44">
+        <mxCell id="kzeco-e43" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-44">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e44" edge="1" parent="1" source="kzeco-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-45">
+        <mxCell id="kzeco-e44" edge="1" parent="1" source="kzeco-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-45">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e45" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-46">
+        <mxCell id="kzeco-e45" edge="1" parent="1" source="kzeco-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-46">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e46" edge="1" parent="1" source="kzeco-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-47">
+        <mxCell id="kzeco-e46" edge="1" parent="1" source="kzeco-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-47">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="kzeco-e47" edge="1" parent="1" source="kzeco-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-48">
@@ -331,19 +325,19 @@
         <mxCell id="kzeco-e49" edge="1" parent="1" source="kzeco-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-50">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e50" edge="1" parent="1" source="kzeco-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-51">
+        <mxCell id="kzeco-e50" edge="1" parent="1" source="kzeco-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-51">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e51" edge="1" parent="1" source="kzeco-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-52">
+        <mxCell id="kzeco-e51" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-52">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="kzeco-e52" edge="1" parent="1" source="kzeco-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-53">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e53" edge="1" parent="1" source="kzeco-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-54">
+        <mxCell id="kzeco-e53" edge="1" parent="1" source="kzeco-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-54">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e54" edge="1" parent="1" source="kzeco-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-55">
+        <mxCell id="kzeco-e54" edge="1" parent="1" source="kzeco-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-55">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="kzeco-e55" edge="1" parent="1" source="kzeco-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-56">
@@ -355,13 +349,7 @@
         <mxCell id="kzeco-e57" edge="1" parent="1" source="kzeco-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-58">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kzeco-e58" edge="1" parent="1" source="kzeco-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-59">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="kzeco-e59" edge="1" parent="1" source="kzeco-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-60">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="kzeco-e60" edge="1" parent="1" source="kzeco-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-61">
+        <mxCell id="kzeco-e58" edge="1" parent="1" source="kzeco-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kzeco-59">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="kzeco-s1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontStyle=0;fontColor=#6c8ebf;" value="Снимает: Концентрация капитала" vertex="1">
