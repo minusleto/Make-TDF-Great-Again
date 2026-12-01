@@ -1,0 +1,86 @@
+#Author: APOSTOL (Aka Duke)
+
+ENG_nhs_modifier = {
+	icon = GFX_idea_eng_nhs_idea
+	enable = {
+        original_tag = ENG
+	}
+	political_power_factor = ENG_nhs_political_power_factor
+	stability_factor = ENG_nhs_stability_factor
+	party_popularity_stability_factor = ENG_nhs_party_popularity_stability_factor
+	monthly_population = ENG_nhs_monthly_population
+    bureaucracy_cost_multiplier_modifier = ENG_nhs_bureaucracy_cost_multiplier_modifier
+	expected_healthcare_modifier = ENG_nhs_expected_healthcare_modifier
+	productivity_growth_modifier = ENG_nhs_productivity_growth_modifier
+	health_cost_multiplier_modifier = ENG_nhs_health_cost_multiplier_modifier
+	social_cost_multiplier_modifier = ENG_nhs_social_cost_multiplier_modifier
+	migration_rate_value_factor = ENG_nhs_migration_rate_value_factor
+	health_budget_cost_factor = ENG_nhs_health_budget_cost_factor
+	consumer_goods_factor = ENG_nhs_consumer_goods_factor
+	production_speed_buildings_factor = ENG_nhs_production_speed_buildings_factor
+	research_speed_factor = ENG_nhs_research_speed_factor
+	army_org_regain = ENG_nhs_army_org_regain
+	corruption_cost_factor = ENG_nhs_corruption_cost_factor
+	population_tax_income_multiplier_modifier = ENG_nhs_population_tax_income_multiplier_modifier
+}
+ENG_scottish_fiscal = {
+	enable = { always = yes }
+	icon = GFX_idea_eng_scottish_fisc
+	state_production_speed_buildings_factor = 0.12
+	tax_gain_multiplier_modifier = -0.02
+	local_resources = -0.05
+	state_productivity_growth_modifier = 0.02
+	unionism_from_modifiers = 0.07
+}
+ENG_wales_autonomy = {
+	enable = { always = yes }
+	icon = GFX_idea_ENG_welsh_autonomy
+	state_production_speed_buildings_factor = -0.1
+	state_productivity_growth_modifier = 0.04
+	mobilization_speed = -0.1
+	unionism_from_modifiers = 0.05
+}
+ENG_mayor_of_london_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_eng_mayor_of_london
+	state_production_speed_buildings_factor = 0.15
+	state_productivity_growth_modifier = 0.05
+	mobilization_speed = 0.15
+	local_building_slots = 2
+	local_supplies = 0.2
+	local_supply_impact_factor = 0.3
+}
+ENG_england_parliament = {
+	enable = { always = yes }
+	icon = GFX_idea_ENG_english_parliament
+	state_production_speed_buildings_factor = -0.1
+	state_productivity_growth_modifier = 0.05
+	mobilization_speed = -0.1
+	local_building_slots = 1
+}
+ENG_siberian_oil = {
+	enable = { always = yes }
+	icon = GFX_idea_tnk_bp_idea
+	country_resource_oil = ENG_siberian_oil_country_resource_oil
+}
+ENG_regional_assemblies_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_british_gov
+	local_building_slots = 2
+	local_supplies = 0.03
+	state_production_speed_buildings_factor = 0.04
+	state_productivity_growth_modifier = 0.02
+}
+ENG_sez_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_economic_idea
+	local_building_slots = 5
+	state_production_speed_buildings_factor = 0.05
+	state_productivity_growth_modifier = 0.04
+}
+ENG_white_house_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_ENG_white_house
+	state_production_speed_buildings_factor = 0.05
+	state_productivity_growth_modifier = 0.07
+}
