@@ -1,0 +1,160 @@
+opinion_modifiers = {
+
+	#Britain
+	eborders_accept = {
+		value = 10
+		decay = 1
+	}
+    eborders_refuse = {
+		value = -30
+		decay = 1
+	}
+	mckinnon_refuse = {
+		value = -15
+		decay = 1
+	}
+	mckinnon_accept = {
+		value = 15
+		decay = 1
+	}
+	migration_quotas = {
+		value = 20
+		decay = 1
+	}
+	recognise_palestine_to_palestine = {
+		value = 50
+		decay = 1
+	}
+	recognise_palestine_to_israel = {
+		value = -50
+		decay = 1
+	}
+	tnk_bp_reject = {
+		value = -50
+		decay = 1
+	}
+	eng_tariffs = {
+		value = -20
+		decay = 1
+	}
+	withdrew_troops = {
+		value = 20
+		decay = 1
+	}
+	hushed_up_litvinenko_case = {
+		value = 50
+		decay = 1
+	}
+	not_hushed_up_litvinenko_case = {
+		value = -50
+		decay = 1
+	}
+	eng_ireland_friendship = {
+		value = 20
+		decay = 1
+	}
+	eng_rebate_vse = {
+		value = 20
+		decay = 1
+	}
+	eng_rebate_ne_vse = {
+		value = -20
+		decay = 1
+	}
+	eng_chief_ally = {
+		value = 50
+		decay = 1
+	}
+	eng_recent_visit = {
+		value = 10
+		decay = 1
+	}
+	eng_increase_mil_spend = {
+		value = 10
+		decay = 1
+	}
+	eng_withdraw_troops_rhine_ger = {
+		value = 15
+		decay = 1
+	}
+	eng_withdraw_troops_rhine_usa = {
+		value = -15
+		decay = 1
+	}
+	eng_falkland_accept = {
+		value = 25
+		decay = 1
+	}
+	eng_falkland_refuse = {
+		value = -25
+		decay = 1
+	}
+	eng_recognise_1967 = {
+		value = -50
+		decay = 1
+	}
+	eng_not_recognise_1967 = {
+		value = -50
+		decay = 1
+	}
+	eng_tai_solidarity = {
+		value = -50
+		decay = 1
+	}
+	eng_solidarity_PRC = {
+		value = -50
+		decay = 1
+	}
+	eng_neutrality = {
+		value = 10
+		decay = 1
+	}
+	eng_main_partner = {
+		value = 20
+	}
+	ENG_british_backstop_modifier = {
+		value = 20
+		decay = 1
+	}
+	eng_no_british_backstop = {
+		value = -25
+		decay = 1
+	}
+	eng_tca = {
+		value = 25
+	}
+	eng_aepa = {
+		value = 15
+	}
+	eng_navy_against_civilians = {
+		value = -15
+		decay = 1
+	}
+	eng_islamophobic = {
+		value = -30
+		decay = 1
+	}
+	eng_confirmed_loyalty = {
+		value = 30
+		decay = 1
+	}
+	eng_diplomatic_rapprochement = {
+		value = 15
+		decay = 1
+	}
+	eng_accept_militarise = {
+		value = 20
+		decay = 1
+	}
+	eng_restoring_dialogue = {
+		value = 50
+		decay = 1
+	}
+	eng_deterioration_of_relations = {
+		value = -30
+		decay = 1
+	}
+	eng_canzuk_member_modifier = {
+		value = 50
+	}
+}
