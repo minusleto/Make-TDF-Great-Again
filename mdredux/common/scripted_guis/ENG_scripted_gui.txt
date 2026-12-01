@@ -1,0 +1,773 @@
+scripted_gui = {
+	britih_unionism_gui = {
+		context_type = decision_category
+		window_name = "britishunionism_ui_window"
+		visible = { always = yes }
+		triggers = {
+			scotland_unionism_decisions_click_enabled = {
+				OR = {
+					SCO = {
+						is_subject_of = ENG
+					}
+					AND = {
+						1194 = {
+							is_owned_and_controlled_by = ENG
+						}
+						9 = {
+							is_owned_and_controlled_by = ENG
+						}
+						437 = {
+							is_owned_and_controlled_by = ENG
+						}
+						1194 = {
+							is_owned_and_controlled_by = ENG
+						}
+						1195 = {
+							is_owned_and_controlled_by = ENG
+						}
+						1196 = {
+							is_owned_and_controlled_by = ENG
+						}
+						1194 = {
+							is_owned_and_controlled_by = ENG
+						}
+						1190 = {
+							is_owned_and_controlled_by = ENG
+						}
+						8 = {
+							is_owned_and_controlled_by = ENG
+						}
+					}
+				}
+			}
+			north_ireland_unionism_decisions_click_enabled = {
+				OR = {
+					NIR = {
+						is_subject_of = ENG
+					}
+					17 = {
+						is_owned_and_controlled_by = ENG
+					}
+				}
+			}
+			wales_unionism_decisions_click_enabled = {
+				OR = {
+					WAS = {
+						is_subject_of = ENG
+					}
+					AND = {
+						1192 = {
+							is_owned_and_controlled_by = ENG
+						}
+						16 = {
+							is_owned_and_controlled_by = ENG
+						}
+					}
+				}
+			}
+			ireland_unionism_decisions_visible = {
+				OR = {
+					AND = {
+						28 = {
+							is_owned_and_controlled_by = ENG
+						}
+						27 = {
+							is_owned_and_controlled_by = ENG
+						}
+						29 = {
+							is_owned_and_controlled_by = ENG
+						}
+					}
+					IRE = {
+						is_subject_of = ENG
+					}
+				}
+			}
+		}
+		effects = {
+			england_unionism_decisions_click = {
+				set_variable = { unionism_country_decisions_var = 0 }
+				ENG_british_unionism_calculate = yes
+				ENG_british_unionism_monthly = yes
+			}
+			scotland_unionism_decisions_click = {
+				set_variable = { unionism_country_decisions_var = 1 }
+				ENG_british_unionism_calculate = yes
+				ENG_british_unionism_monthly = yes
+			}
+			north_ireland_unionism_decisions_click = {
+				set_variable = { unionism_country_decisions_var = 2 }
+				ENG_british_unionism_calculate = yes
+				ENG_british_unionism_monthly = yes
+			}
+			ireland_unionism_decisions_click = {
+				set_variable = { unionism_country_decisions_var = 3 }
+				ENG_british_unionism_calculate = yes
+				ENG_british_unionism_monthly = yes
+			}
+			wales_unionism_decisions_click = {
+				set_variable = { unionism_country_decisions_var = 4 }
+				ENG_british_unionism_calculate = yes
+				ENG_british_unionism_monthly = yes
+			}
+		}
+	}
+
+	british_parlament_open = {
+		context_type = player_context
+		window_name = "eng_parlament_open"
+		parent_window_token = politics_tab
+		visible = {
+			original_tag = ENG
+			has_idea = ENG_royal_parliament
+		}
+
+		effects = {
+			ENG_parlament_open_button_click = {
+				if = {
+					limit = { NOT = { has_country_flag = eng_parlament_opened } }
+					set_country_flag = eng_parlament_opened
+				}
+				else = {
+					clr_country_flag = eng_parlament_opened
+				}
+			}
+		}
+	}
+
+	british_parlament_window = {
+		context_type = player_context
+		window_name = "eng_parlament_window"
+		visible = { has_country_flag = eng_parlament_opened }
+
+		properties = {
+			ENG_house_of_lords_support = {
+				image = "[ENG_lords_support_img]"
+			}
+			ENG_house_of_commons_support = {
+				image = "[ENG_commons_support_img]"
+			}
+			ENG_backbenchers_support = {
+				image = "[ENG_backbenchers_support_img]"
+			}
+		}
+
+		effects = {
+			eng_parlament_close_button_click = {
+				clr_country_flag = eng_parlament_opened
+			}
+			eng_lords_button_click = {
+				add_political_power = -75
+				set_temp_variable = { eng_house_of_commons_sup_change = -7 }
+				ENG_house_of_commons_support_change = yes
+				set_temp_variable = { eng_backbenchers_sup_change = -5 }
+				ENG_backbenchers_support_change = yes
+				set_temp_variable = { eng_house_of_lords_sup_change = 15 }
+				ENG_lords_support_change = yes
+				set_country_flag = { flag = ENG_recent_life_peers value = 1 days = 90 }
+			}
+			eng_lords_button1_click = {
+				add_political_power = 150
+				set_party_index_to_ruling_party = yes
+				set_temp_variable = { party_popularity_increase = 0.05 }
+				add_relative_party_popularity = yes
+				set_temp_variable = { eng_house_of_commons_sup_change = -10 }
+				ENG_house_of_commons_support_change = yes
+				set_temp_variable = { eng_house_of_lords_sup_change = 15 }
+				ENG_lords_support_change = yes
+				set_country_flag = { flag = ENG_recent_royal_assent value = 1 days = 360 }
+			}
+			eng_lords_button2_click = {
+				add_political_power = -75
+				add_timed_idea = {
+					idea = mass_exports5
+					days = 120
+				}
+				set_temp_variable = { eng_house_of_lords_sup_change = 5 }
+				ENG_lords_support_change = yes
+			}
+			eng_lords_button3_click = {
+				add_political_power = -100
+				add_stability = 0.02
+				set_party_index_to_ruling_party = yes
+				set_temp_variable = { party_popularity_increase = -0.03 }
+				add_relative_party_popularity = yes
+				set_temp_variable = { eng_house_of_lords_sup_change = 15 }
+				ENG_lords_support_change = yes
+				set_country_flag = { flag = ENG_recent_cc value = 1 days = 75 }
+			}
+			eng_lords_button4_click = {
+				add_stability = -0.02
+				add_political_power = -50
+				set_party_index_to_ruling_party = yes
+				set_temp_variable = { party_popularity_increase = -0.03 }
+				add_relative_party_popularity = yes
+				if = {
+					limit = { has_idea = the_clergy }
+					set_temp_variable = { temp_opinion = 5 }
+					change_the_clergy_opinion = yes
+				}
+				set_temp_variable = { eng_house_of_lords_sup_change = 10 }
+				ENG_lords_support_change = yes
+				set_country_flag = { flag = ENG_recent_clerg value = 1 days = 90 }
+			}
+			eng_commons_button_click = {
+				add_timed_idea = {
+					idea = idea_focus_unemployment_program
+					days = 180
+				}
+				add_political_power = -50
+				set_temp_variable = { eng_house_of_commons_sup_change = 5 }
+				ENG_house_of_commons_support_change = yes
+				set_temp_variable = { eng_backbenchers_sup_change = 5 }
+				ENG_backbenchers_support_change = yes
+			}
+			eng_commons_button1_click = {
+				add_political_power = 100
+				set_party_index_to_ruling_party = yes
+				set_temp_variable = { party_popularity_increase = 0.03 }
+				add_relative_party_popularity = yes
+				set_temp_variable = { eng_house_of_commons_sup_change = 7 }
+				ENG_house_of_commons_support_change = yes
+				set_temp_variable = { eng_backbenchers_sup_change = 10 }
+				ENG_backbenchers_support_change = yes
+				set_country_flag = { flag = ENG_recent_pmqs value = 1 days = 180 }
+			}
+			eng_commons_button2_click = {
+				add_political_power = -100
+				set_party_index_to_ruling_party = yes
+				set_temp_variable = { party_popularity_increase = 0.1 }
+				add_relative_party_popularity = yes
+				set_temp_variable = { eng_house_of_commons_sup_change = 7 }
+				ENG_house_of_commons_support_change = yes
+				set_temp_variable = { eng_backbenchers_sup_change = 10 }
+				ENG_backbenchers_support_change = yes
+				set_temp_variable = { eng_house_of_lords_sup_change = -5 }
+				ENG_lords_support_change = yes
+				set_country_flag = { flag = ENG_recent_hra value = 1 days = 90 }
+			}
+			eng_commons_button3_click = {
+				add_political_power = -120
+				custom_effect_tooltip = ENG_voting_chance_tt
+				set_temp_variable = { eng_vote_chance_temp = 15 }
+				ENG_voting_chance_calculate = yes
+				set_country_flag = { flag = ENG_recent_wipping value = 1 days = 30 }
+			}
+			eng_commons_button4_click = {
+				add_political_power = -150
+				add_timed_idea = {
+					idea = ENG_budget_reading_idea
+					days = 90
+				}
+				set_temp_variable = { eng_backbenchers_sup_change = 5 }
+				ENG_backbenchers_support_change = yes
+				set_temp_variable = { eng_house_of_commons_sup_change = 10 }
+				ENG_house_of_commons_support_change = yes
+			}
+			eng_start_bill_button_click = {
+				add_political_power = -100
+				ENG_voting_days_calculate = yes
+				hidden_effect = {
+					set_country_flag = ENG_vote_has_been_started
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 1 }
+					}
+					effect_tooltip = {
+						add_ideas = ENG_wftc_idea
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 2 }
+					}
+					set_temp_variable = { eng_backbenchers_sup_change = -15 }
+					ENG_backbenchers_support_change = yes
+					set_temp_variable = { eng_house_of_commons_sup_change = 8 }
+					ENG_house_of_commons_support_change = yes
+					effect_tooltip = {
+						add_ideas = ENG_academy_idea
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 3 }
+					}
+					set_temp_variable = { eng_house_of_lords_sup_change = -15 }
+					ENG_lords_support_change = yes
+					set_temp_variable = { eng_backbenchers_sup_change = 12 }
+					ENG_backbenchers_support_change = yes
+					effect_tooltip = {
+						country_event = britain_blair.10
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 4 }
+					}
+					set_temp_variable = { eng_house_of_lords_sup_change = -15 }
+					ENG_lords_support_change = yes
+					set_temp_variable = { eng_backbenchers_sup_change = 10 }
+					ENG_backbenchers_support_change = yes
+					effect_tooltip = {
+						if = {
+							limit = { has_idea = ENG_mixed_house }
+							swap_ideas = {
+								remove_idea = ENG_mixed_house
+								add_idea = ENG_elected_house
+							}
+						}
+						else = {
+							add_ideas = ENG_elected_house
+						}
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 5 }
+					}
+					set_temp_variable = { eng_house_of_commons_sup_change = -7 }
+					ENG_house_of_commons_support_change = yes
+					set_temp_variable = { eng_backbenchers_sup_change = 10 }
+					ENG_backbenchers_support_change = yes
+					effect_tooltip = {
+						complete_national_focus = ENG_av_referendum
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 6 }
+					}
+					set_temp_variable = { eng_house_of_commons_sup_change = 5 }
+					ENG_house_of_commons_support_change = yes
+					set_temp_variable = { eng_backbenchers_sup_change = 10 }
+					ENG_backbenchers_support_change = yes
+					effect_tooltip = {
+						add_ideas = ENG_equality_act_idea 
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 7 }
+					}
+					set_temp_variable = { eng_house_of_commons_sup_change = -5 }
+					ENG_house_of_commons_support_change = yes
+					set_temp_variable = { eng_backbenchers_sup_change = -10 }
+					ENG_backbenchers_support_change = yes
+					effect_tooltip = {
+						add_ideas = ENG_mansion_tax_max 
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 8 }
+					}
+					set_temp_variable = { eng_house_of_commons_sup_change = 5 }
+					ENG_house_of_commons_support_change = yes
+					set_temp_variable = { eng_backbenchers_sup_change = 10 }
+					ENG_backbenchers_support_change = yes
+					set_temp_variable = { eng_house_of_lords_sup_change = -20 }
+					ENG_lords_support_change = yes
+					effect_tooltip = {
+						swap_ideas = {
+							remove_idea = ENG_queen_elizabeth_2
+							add_idea = ENG_queen_elizabeth_2_1
+						}
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 9 }
+					}
+					set_temp_variable = { eng_house_of_commons_sup_change = -5 }
+					ENG_house_of_commons_support_change = yes
+					set_temp_variable = { eng_backbenchers_sup_change = 10 }
+					ENG_backbenchers_support_change = yes
+					effect_tooltip = {
+						add_ideas = ENG_corbyn_education
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 10 }
+					}
+					set_temp_variable = { eng_house_of_lords_sup_change = -20 }
+					ENG_lords_support_change = yes
+					set_temp_variable = { eng_backbenchers_sup_change = 10 }
+					ENG_backbenchers_support_change = yes
+					effect_tooltip = {
+						add_ideas = ENG_elected_house1
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 11 }
+					}
+					set_temp_variable = { eng_house_of_lords_sup_change = 10 }
+					ENG_lords_support_change = yes
+					set_temp_variable = { eng_backbenchers_sup_change = 10 }
+					ENG_backbenchers_support_change = yes
+					effect_tooltip = {
+						add_timed_idea = {
+							idea = ENG_scrap_inheritance_tax_idea
+							days = 720
+						}
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 12 }
+					}
+					set_temp_variable = { eng_house_of_lords_sup_change = -10 }
+					ENG_lords_support_change = yes
+					effect_tooltip = {
+						add_ideas = POL_death_penalty_idea
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 13 }
+					}
+					effect_tooltip = {
+						add_ideas = ENG_localism_act
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 14 }
+					}
+					effect_tooltip = {
+						add_timed_idea = {
+							idea = ENG_justice_system_reform_idea
+							days = 720
+						}
+						decrease_centralization = yes
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 15 }
+					}
+					effect_tooltip = {
+						set_temp_variable = { temp_opinion = 5 }
+						change_labour_unions_opinion = yes
+						swap_ideas = {
+							remove_idea = ENG_equality_british1
+							add_idea = ENG_equality_british2
+						}
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 16 }
+					}
+					effect_tooltip = {
+						increase_policing_budget = yes
+						add_ideas = ENG_police_crime_act
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 17 }
+					}
+					effect_tooltip = {
+						add_ideas = ENG_national_security_act_idea
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 18 }
+					}
+					effect_tooltip = {
+						set_temp_variable = { treasury_change = -15.00 }
+						modify_treasury_effect = yes
+						add_timed_idea = {
+							idea = ENG_support_business
+							days = 360
+						}
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 19 }
+					}
+					effect_tooltip = {
+						set_temp_variable = { treasury_change = -15.00 }
+						modify_treasury_effect = yes
+						add_timed_idea = {
+							idea = ENG_agrocult_support
+							days = 360
+						}
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 20 }
+					}
+					effect_tooltip = {
+						set_temp_variable = { treasury_change = -15.00 }
+						modify_treasury_effect = yes
+						add_timed_idea = {
+							idea = ENG_industry_subsidies
+							days = 360
+						}
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 21 }
+					}
+					effect_tooltip = {
+						set_temp_variable = { treasury_change = -10.00 }
+						modify_treasury_effect = yes
+						add_timed_idea = {
+							idea = ENG_support_rearmament
+							days = 360
+						}
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 22 }
+					}
+					effect_tooltip = {
+						add_ideas = ENG_digital_rights
+					}
+					activate_mission = ENG_parliament_mission
+				}
+				if = {
+					limit = {
+						check_variable = { british_bill_selected = 23 }
+					}
+					effect_tooltip = {
+						add_ideas = ENG_traditional_value_act
+						set_traditional_values = yes
+					}
+					activate_mission = ENG_parliament_mission
+				}
+			}
+			eng_stop_bill_button_click = {
+				clr_country_flag = ENG_vote_has_been_started
+				remove_mission = ENG_parliament_mission
+				ENG_voting_days_calculate = yes
+			}
+		}
+		triggers = {
+			eng_stop_bill_button_click_enabled = {
+				has_country_flag = ENG_vote_has_been_started
+			}
+			eng_commons_button_click_enabled = {
+				has_political_power > 49
+				NOT = { has_idea = idea_focus_unemployment_program }
+			}
+			eng_commons_button1_click_enabled = {
+				NOT = { has_country_flag = ENG_recent_pmqs }
+			}
+			eng_commons_button2_click_enabled = {
+				has_political_power > 99
+				NOT = { has_country_flag = ENG_recent_hra }
+			}
+			eng_commons_button3_click_enabled = {
+				has_political_power > 119
+				has_country_flag = ENG_vote_has_been_started
+				NOT = { has_country_flag = ENG_recent_wipping }
+			}
+			eng_commons_button4_click_enabled = {
+				has_political_power > 149
+				NOT = { has_idea = ENG_budget_reading_idea }
+			}
+			eng_lords_button_click_enabled = {
+				has_political_power > 74
+				NOT = { has_country_flag = ENG_recent_life_peers }
+			}
+			eng_lords_button1_click_enabled = {
+				NOT = { has_country_flag = ENG_recent_royal_assent }
+			}
+			eng_lords_button2_click_enabled = {
+				has_political_power > 74
+				NOT = { has_idea = mass_exports5 }
+			}
+			eng_lords_button3_click_enabled = {
+				has_political_power > 74
+				NOT = { has_country_flag = ENG_recent_cc }
+			}
+			eng_lords_button4_click_enabled = {
+				has_political_power > 49
+				NOT = { has_country_flag = ENG_recent_clerg }
+			}
+			eng_start_bill_button_click_enabled = {
+				has_political_power > 99
+				NOT = { has_country_flag = ENG_vote_has_been_started }
+				check_variable = { british_bill_selected > 0 }
+			}
+		}
+	}
+	british_bill_selection_gui = {
+		window_name = british_bill_selection
+		context_type = player_context
+		#context_type = selected_country_context
+		parent_window_token = eng_parlament_window
+
+		#dirty = global.update_energy_ui
+
+		visible = {
+			has_country_flag = eng_parlament_opened
+		}
+		effects = {
+			bill_list_button_click = {
+				set_variable = { british_bill_selected = temp_british_bill_list^i }
+				ENG_voting_days_calculate = yes
+				if = {
+					limit = { check_variable = { british_bill_selected = 1 } }
+					set_temp_variable = { eng_vote_chance_temp = -10 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 2 } }
+					set_temp_variable = { eng_vote_chance_temp = -15 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 3 } }
+					set_temp_variable = { eng_vote_chance_temp = -20 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 4 } }
+					set_temp_variable = { eng_vote_chance_temp = -15 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 5 } }
+					set_temp_variable = { eng_vote_chance_temp = -25 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 6 } }
+					set_temp_variable = { eng_vote_chance_temp = -10 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 7 } }
+					set_temp_variable = { eng_vote_chance_temp = -25 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 8 } }
+					set_temp_variable = { eng_vote_chance_temp = -10 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 9 } }
+					set_temp_variable = { eng_vote_chance_temp = 0 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 10 } }
+					set_temp_variable = { eng_vote_chance_temp = 10 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 11 } }
+					set_temp_variable = { eng_vote_chance_temp = 10 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 12 } }
+					set_temp_variable = { eng_vote_chance_temp = -15 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 13 } }
+					set_temp_variable = { eng_vote_chance_temp = 5 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 14 } }
+					set_temp_variable = { eng_vote_chance_temp = 0 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 15 } }
+					set_temp_variable = { eng_vote_chance_temp = 0 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 16 } }
+					set_temp_variable = { eng_vote_chance_temp = 0 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 17 } }
+					set_temp_variable = { eng_vote_chance_temp = 0 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 18 } }
+					set_temp_variable = { eng_vote_chance_temp = 0 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 19 } }
+					set_temp_variable = { eng_vote_chance_temp = 0 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 20 } }
+					set_temp_variable = { eng_vote_chance_temp = 0 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 21 } }
+					set_temp_variable = { eng_vote_chance_temp = -20 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 22 } }
+					set_temp_variable = { eng_vote_chance_temp = 0 }
+					ENG_voting_chance_calculate = yes
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 23 } }
+					set_temp_variable = { eng_vote_chance_temp = -15 }
+					ENG_voting_chance_calculate = yes
+				}
+			}
+		}
+		triggers = {
+			bill_list_button_click_enabled = {
+				NOT = { has_country_flag = ENG_vote_has_been_started }
+			}
+		}
+
+		dynamic_lists = {
+			british_bill_list_gridbox = {
+				array = temp_british_bill_list
+				entry_container = british_bill_list_entry
+			}
+		}
+	}
+
+}
