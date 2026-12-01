@@ -1,0 +1,299 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            ENG = {
+                ENG_british_unionism_calculate = yes
+            }
+            SCO = {
+                ENG_british_unionism_calculate = yes
+            }
+            NIR = {
+                ENG_british_unionism_calculate = yes
+            }
+            WAS = {
+                ENG_british_unionism_calculate = yes
+            }
+            IRE = {
+                ENG_british_unionism_calculate = yes
+            }
+        }
+    }
+    on_monthly_ENG = {
+        effect = {
+            ENG = {
+                if = {
+                    limit = {
+                        original_tag = ENG
+                        OR = {
+                            OR = {
+                                SCO = {
+                                    is_subject_of = ENG
+                                }
+                                AND = {
+                                    1194 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                    9 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                    437 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                    1194 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                    1195 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                    1196 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                    1194 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                    1190 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                    8 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                }
+                            }
+                            OR = {
+                                WAS = {
+                                    is_subject_of = ENG
+                                }
+                                AND = {
+                                    1192 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                    16 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                }
+                            }
+                            OR = {
+                                NIR = {
+                                    is_subject_of = ENG
+                                }
+                                17 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                            }
+                            OR = {
+                                IRE = {
+                                    is_subject_of = ENG
+                                }
+                                AND = {
+                                    28 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                    27 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                    29 = {
+                                        is_owned_and_controlled_by = ENG
+                                    }
+                                }
+                            }
+                        }
+                        check_variable = { general_level_of_unionism < 35 }
+                    }
+                    country_event = britain_unionism.5
+                }
+                if = {
+                    limit = {
+                        original_tag = ENG
+                        IRE = { NOT = { has_country_flag = ENG_independence_flag } }
+                        check_variable = { IRE.level_of_unionism < 25 }
+                        IRE = { NOT = { has_country_flag = referendum_deny } }
+                    }
+                    country_event = britain_unionism.4
+                }
+                if = {
+                    limit = {
+                        original_tag = ENG
+                        NIR = { NOT = { has_country_flag = ENG_independence_flag } }
+                        check_variable = { NIR.level_of_unionism < 25 }
+                        NIR = { NOT = { has_country_flag = referendum_deny } }
+                    }
+                    country_event = britain_unionism.3
+                }
+                if = {
+                    limit = {
+                        original_tag = ENG
+                        WAS = { NOT = { has_country_flag = ENG_independence_flag } }
+                        check_variable = { WAS.level_of_unionism < 25 }
+                        WAS = { NOT = { has_country_flag = referendum_deny } }
+                    }
+                    country_event = britain_unionism.2
+                }
+                if = {
+                    limit = {
+                        original_tag = ENG
+                        SCO = { NOT = { has_country_flag = ENG_independence_flag } }
+                        check_variable = { SCO.level_of_unionism < 25 }
+                        SCO = { NOT = { has_country_flag = referendum_deny } }
+                    }
+                    country_event = britain_unionism.1
+                }
+
+                if = {
+                    limit = { NOT = { is_ai = yes } }
+                    ENG_bills_update = yes
+                    if = {
+                        limit = { has_country_flag = ENG_vote_has_been_started }
+                        ENG_voting_days_calculate = yes
+                    }
+                    ENG_voting_chance_calculate = yes
+                    ENG_british_unionism_calculate = yes
+                    ENG_parlament_support_calculate = yes
+                    ENG_parliament_random = yes
+                }
+            }
+            SCO = {
+                ENG_british_unionism_calculate = yes
+            }
+            NIR = {
+                ENG_british_unionism_calculate = yes
+            }
+            WAS = {
+                ENG_british_unionism_calculate = yes
+            }
+            IRE = {
+                ENG_british_unionism_calculate = yes
+            }
+            SCO = {
+                if = {
+                    limit = {
+                        OR = {
+                            SCO = {
+                                is_subject_of = ENG
+                            }
+                            AND = {
+                                1194 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                                9 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                                437 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                                1194 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                                1195 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                                1196 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                                1194 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                                1190 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                                8 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                            }
+                        }
+                    }
+                    if = {
+                        limit = {
+                            has_country_flag = ENG_independence_flag
+                        }
+                        clr_country_flag = ENG_independence_flag
+                    }
+                    ENG_british_unionism_monthly = yes
+                    set_temp_variable = { level_of_unionism_change = base_unionism_change }
+                    ENG_british_unionism_change = yes
+                }
+            }
+            NIR = {
+                if = {
+                    limit = {
+                        OR = {
+                            NIR = {
+                                is_subject_of = ENG
+                            }
+                            17 = {
+                                is_owned_and_controlled_by = ENG
+                            }
+                        }
+                    }
+                    if = {
+                        limit = {
+                            has_country_flag = ENG_independence_flag
+                        }
+                        clr_country_flag = ENG_independence_flag
+                    }
+                    ENG_british_unionism_monthly = yes
+                    set_temp_variable = { level_of_unionism_change = base_unionism_change }
+                    ENG_british_unionism_change = yes
+                }
+            }
+            WAS = {
+                if = {
+                    limit = {
+                        OR = {
+                            WAS = {
+                                is_subject_of = ENG
+                            }
+                            AND = {
+                                1192 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                                16 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                            }
+                        }
+                    }
+                    if = {
+                        limit = {
+                            has_country_flag = ENG_independence_flag
+                        }
+                        clr_country_flag = ENG_independence_flag
+                    }
+                    ENG_british_unionism_monthly = yes
+                    set_temp_variable = { level_of_unionism_change = base_unionism_change }
+                    ENG_british_unionism_change = yes
+                }
+            }
+            IRE = {
+                if = {
+                    limit = {
+                        OR = {
+                            IRE = {
+                                is_subject_of = ENG
+                            }
+                            AND = {
+                                28 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                                27 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                                29 = {
+                                    is_owned_and_controlled_by = ENG
+                                }
+                            }
+                        }
+                    }
+                    if = {
+                        limit = {
+                            has_country_flag = ENG_independence_flag
+                        }
+                        clr_country_flag = ENG_independence_flag
+                    }
+                    ENG_british_unionism_monthly = yes
+                    set_temp_variable = { level_of_unionism_change = base_unionism_change }
+                    ENG_british_unionism_change = yes
+                }
+            }
+        }
+    }
+}
