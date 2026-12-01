@@ -1,0 +1,52 @@
+guitypes = {
+	containerWindowType = {
+		name = "britishunionism_ui_window"
+		size = { width = 450 height = 420 }
+		position = { x = 5 y = 0 }
+
+		instantTextBoxType = {
+			name = "british_unionism_text"
+			position = {x = 15 y = 0 }
+			font = "hoi_18mbs"
+			maxWidth = 270
+			maxHeight = 300
+			fixedsize = yes
+			text = "UNIONISM_DESC"
+		}
+		instantTextBoxType = {
+			name = "british_unionism_monthly_text"
+			position = {x = 15 y = 295 }
+			font = "hoi_18mbs"
+			maxWidth = 270
+			maxHeight = 300
+			fixedsize = yes
+			text = "UNIONISM_MONTHLY_DESC"
+		}
+
+		buttonType = {
+ 			name = "scotland_unionism_decisions" 
+ 			position = {x = 272 y = 0 }
+ 			quadTextureSprite = "GFX_decision_scotland_border_gui"
+ 		}
+		buttonType = {
+ 			name = "ireland_unionism_decisions" 
+ 			position = {x = 177 y = 140 }
+ 			quadTextureSprite = "GFX_decision_ireland_border_gui"
+ 		}
+		buttonType = {
+ 			name = "north_ireland_unionism_decisions" 
+ 			position = {x = 240 y = 140 }
+ 			quadTextureSprite = "GFX_decision_northern_ireland_border_gui"
+ 		}
+		buttonType = {
+ 			name = "england_unionism_decisions" 
+ 			position = {x = 300 y = 120 }
+ 			quadTextureSprite = "GFX_decision_england_border_gui"
+ 		}
+		buttonType = {
+ 			name = "wales_unionism_decisions" 
+ 			position = {x = 315 y = 220 }
+ 			quadTextureSprite = "GFX_decision_wales_border_gui"
+ 		}
+	}
+}

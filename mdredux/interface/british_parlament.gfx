@@ -1,0 +1,51 @@
+spriteTypes = {
+    spriteType = {
+		name = "GFX_ENG_parlament_open_button"
+		texturefile = "gfx/interface/scripted_gui/eng/ENG_parlament_open_button.dds"
+	}
+    spriteType = {
+		name = "GFX_ENG_parlament_gui"
+		texturefile = "gfx/interface/scripted_gui/eng/ENG_parlament_gui.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_parlament_backbenchers_high"
+		texturefile = "gfx/interface/scripted_gui/eng/ENG_parlament_backbenchers_high.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_parlament_backbenchers_low"
+		texturefile = "gfx/interface/scripted_gui/eng/ENG_parlament_backbenchers_low.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_parlament_backbenchers_medium"
+		texturefile = "gfx/interface/scripted_gui/eng/ENG_parlament_backbenchers_medium.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_parlament_house_of_commons_high"
+		texturefile = "gfx/interface/scripted_gui/eng/ENG_parlament_house_of_commons_high.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_parlament_house_of_commons_low"
+		texturefile = "gfx/interface/scripted_gui/eng/ENG_parlament_house_of_commons_low.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_parlament_house_of_commons_medium"
+		texturefile = "gfx/interface/scripted_gui/eng/ENG_parlament_house_of_commons_medium.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_parlament_house_of_lords_high"
+		texturefile = "gfx/interface/scripted_gui/eng/ENG_parlament_house_of_lords_high.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_parlament_house_of_lords_low"
+		texturefile = "gfx/interface/scripted_gui/eng/ENG_parlament_house_of_lords_low.dds"
+	}
+	spriteType = {
+		name = "GFX_ENG_parlament_house_of_lords_medium"
+		texturefile = "gfx/interface/scripted_gui/eng/ENG_parlament_house_of_lords_medium.dds"
+	}
+	SpriteType = {
+		name = "GFX_uk_parlament_gui_button"
+		texturefile = "gfx/interface/scripted_gui/eng/uk_parlament_gui_button.dds"
+		noOfFrames = 1
+	}
+}

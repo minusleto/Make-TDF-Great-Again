@@ -1,0 +1,410 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "eng_parlament_window"
+		#position = { x = 87 y = 305 }
+        orientation = center
+        origo = center
+		size = { width = 1317 height = 585 }
+		moveable = no
+
+        background = {
+			name = "eng_background"
+			quadTextureSprite = GFX_ENG_parlament_gui
+		}
+
+        buttonType = {
+           name = "eng_parlament_close_button"
+           position = { x = -215 y = 15 }
+           quadTextureSprite ="GFX_closebutton"
+           buttonFont = "Main_14_black"
+           shortcut = "ESCAPE"
+           Orientation = "UPPER_RIGHT"
+           clicksound = click_close
+           pdx_tooltip = "CLOSE"
+        }
+		iconType = {
+			name = "ENG_house_of_lords_support"
+			spriteType = "GFX_ENG_parlament_house_of_lords_high"
+			position = {x = 183 y = 225 }
+		}
+		iconType = {
+			name = "ENG_backbenchers_support"
+			spriteType = "GFX_ENG_parlament_backbenchers_high"
+			position = {x = 665 y = 300 }
+		}
+		iconType = {
+			name = "ENG_house_of_commons_support"
+			spriteType = "GFX_ENG_parlament_house_of_commons_high"
+			position = {x = 673 y = 230 }
+		}
+		instantTextboxType = {
+			name = "eng_lords_sup_text"
+			position = { x = 193 y = 180 }
+			font = "hoi_18mbs"
+			text = "eng_lords_text"
+			format = left
+			maxWidth = 240
+			fixedsize = yes
+		}
+		instantTextboxType = {
+			name = "eng_lords_sup_value"
+			position = { x = 193 y = 200 }
+			font = "hoi_18mbs"
+			text = "eng_lords_value"
+			format = left
+			maxWidth = 240
+			fixedsize = yes
+		}
+		buttonType = {
+			name = "eng_lords_button" 
+			position = { x = 22 y = 75 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = eng_lords_button_tt
+		}
+		instantTextboxType = {
+			name = "eng_lords_button_text"
+			position = { x = 32 y = 80 }
+			font = "hoi_18mbs"
+			text = "eng_lords_text0"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+			pdx_tooltip = eng_lords_button_tt
+		}
+		buttonType = {
+			name = "eng_lords_button1" 
+			position = { x = 22 y = 115 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = eng_lords_button1_tt
+		}
+		instantTextboxType = {
+			name = "eng_lords_button_text1"
+			position = { x = 32 y = 118 }
+			font = "hoi_18mbs"
+			text = "eng_lords_text1"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+			pdx_tooltip = eng_lords_button1_tt
+		}
+		buttonType = {
+			name = "eng_lords_button2" 
+			position = { x = 22 y = 152 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = eng_lords_button2_tt
+		}
+		instantTextboxType = {
+			name = "eng_lords_button_text2"
+			position = { x = 32 y = 158 }
+			font = "hoi_18mbs"
+			text = "eng_lords_text2"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+			pdx_tooltip = eng_lords_button2_tt
+		}
+		buttonType = {
+			name = "eng_lords_button3" 
+			position = { x = 22 y = 192 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = eng_lords_button3_tt
+		}
+		instantTextboxType = {
+			name = "eng_lords_button_text3"
+			position = { x = 32 y = 200 }
+			font = "hoi_16mbs"
+			text = "eng_lords_text3"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+			pdx_tooltip = eng_lords_button3_tt
+		}
+		buttonType = {
+			name = "eng_lords_button4" 
+			position = { x = 22 y = 232 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = eng_lords_button4_tt
+		}
+		instantTextboxType = {
+			name = "eng_lords_button_text4"
+			position = { x = 32 y = 240 }
+			font = "hoi_16mbs"
+			text = "eng_lords_text4"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+			pdx_tooltip = eng_lords_button4_tt
+		}
+		instantTextboxType = {
+			name = "eng_backbenchers_sup_text"
+			position = { x = 670 y = 180 }
+			font = "hoi_18mbs"
+			text = "eng_backbenchers_text"
+			format = left
+			maxWidth = 300
+			fixedsize = yes
+		}
+		instantTextboxType = {
+			name = "eng_backbenchers_sup_value"
+			position = { x = 670 y = 200 }
+			font = "hoi_18mbs"
+			text = "eng_backbenchers_value"
+			format = left
+			maxWidth = 300
+			fixedsize = yes
+		}
+		instantTextboxType = {
+			name = "eng_commons_sup_text"
+			position = { x = 670 y = 130 }
+			font = "hoi_18mbs"
+			text = "eng_commons_text"
+			format = left
+			maxWidth = 300
+			fixedsize = yes
+		}
+		instantTextboxType = {
+			name = "eng_commons_sup_value"
+			position = { x = 670 y = 150 }
+			font = "hoi_18mbs"
+			text = "eng_commons_value"
+			format = left 
+			maxWidth = 300
+			fixedsize = yes
+		}
+		buttonType = {
+			name = "eng_commons_button" 
+			position = { x = 1160 y = 75 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = eng_commons_button_tt
+		}
+		instantTextboxType = {
+			name = "eng_commons_button_text"
+			position = { x = 1173 y = 80 }
+			font = "hoi_18mbs"
+			text = "eng_commons_text0"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+			pdx_tooltip = eng_commons_button_tt
+		}
+		buttonType = {
+			name = "eng_commons_button1" 
+			position = { x = 1160 y = 112 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = eng_commons_button1_tt
+		}
+		instantTextboxType = {
+			name = "eng_commons_button_text1"
+			position = { x = 1173 y = 120 }
+			font = "hoi_18mbs"
+			text = "eng_commons_text1"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+			pdx_tooltip = eng_commons_button1_tt
+		}
+		buttonType = {
+			name = "eng_commons_button2" 
+			position = { x = 1160 y = 152 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = eng_commons_button2_tt
+		}
+		instantTextboxType = {
+			name = "eng_commons_button_text2"
+			position = { x = 1173 y = 160 } 
+			font = "hoi_16mbs"
+			text = "eng_commons_text2"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+			pdx_tooltip = eng_commons_button2_tt
+		}
+		buttonType = {
+			name = "eng_commons_button3" 
+			position = { x = 1160 y = 192 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = eng_commons_button3_tt
+		}
+		instantTextboxType = {
+			name = "eng_commons_button_text3"
+			position = { x = 1173 y = 200 }
+			font = "hoi_18mbs"
+			text = "eng_commons_text3"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+			pdx_tooltip = eng_commons_button3_tt
+		}
+		buttonType = {
+			name = "eng_commons_button4" 
+			position = { x = 1160 y = 232 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = eng_commons_button4_tt
+		}
+		instantTextboxType = {
+			name = "eng_commons_button_text4"
+			position = { x = 1173 y = 240 }
+			font = "hoi_18mbs"
+			text = "eng_commons_text4"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+			pdx_tooltip = eng_commons_button4_tt
+		}
+		buttonType = {
+			name = "eng_start_bill_button" 
+			position = { x = 757 y = 492 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = eng_start_bill_button_tt
+		}
+		instantTextboxType = {
+			name = "eng_start_bill_text"
+			position = { x = 783 y = 498 }
+			font = "hoi_18mbs"
+			text = "eng_start_bill_text"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+			pdx_tooltip = eng_start_bill_button_tt
+		}
+		buttonType = {
+			name = "eng_stop_bill_button" 
+			position = { x = 757 y = 452 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+		}
+		instantTextboxType = {
+			name = "eng_stop_bill_text"
+			position = { x = 783 y = 458 }
+			font = "hoi_18mbs"
+			text = "eng_stop_bill_text"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+		}
+		instantTextboxType = {
+			name = "eng_bill_name_text"
+			position = { x = 550 y = 410 }
+			font = "hoi_26mbs"
+			text = "eng_bill_name_text"
+			format = left
+			maxWidth = 200
+			fixedsize = yes 
+		}
+		instantTextboxType = {
+			name = "eng_bill_days_text"
+			position = { x = 430 y = 505 }
+			font = "hoi_26mbs"
+			text = "eng_bill_day_text"
+			format = left
+			maxWidth = 210
+			fixedsize = yes
+		}
+		instantTextboxType = {
+			name = "eng_bill_status_text"
+			position = { x = 430 y = 475 }
+			font = "hoi_26mbs"
+			text = "eng_bill_status_text"
+			format = left
+			maxWidth = 300
+			fixedsize = yes
+		}
+    }
+	containerWindowType = {
+		name = "british_bill_selection"
+		orientation = center
+		origo = upper_left
+		position = { x = 228 y = 74 }
+		size = { width=200 height=500 }
+		show_sound = menu_open_window
+
+		background = {
+			name = "eng_bill_background"
+			#quadTextureSprite = GFX_ENG_parlament_gui
+		}
+
+		instantTextboxType = {
+			name = "british_bill_text"
+			position = { x = 55  y = 45 }
+			font = "hoi_18mbs"
+			text = "british_bill_text"
+			format = left
+			maxWidth = 120
+			maxHeight = 30
+			fixedsize = yes
+		}
+
+		containerWindowType = {
+			name = "british_bill_list_gridbox_container"
+			position = { x=20 y=43 }
+			size = { width=180 height= 170 }
+			verticalScrollbar = "right_vertical_slider"
+			smooth_scrolling = yes
+			margin = { top = 0 bottom = 10 }
+
+			background = {
+				name = "eng_bill_scroll_background"
+				#quadTextureSprite = GFX_ENG_parlament_gui
+			}
+			gridboxtype = {
+				name = "british_bill_list_gridbox"
+				position = { x=0 y=15 }
+				size = { width = 100%% height = 100%% }
+				slotsize = { width = 20 height = 45 }
+				format = "UPPER_LEFT"
+				max_slots_horizontal = 1
+				add_horizontal = yes
+			}
+		}
+	}
+	containerWindowType = {
+		name = "british_bill_list_entry"
+		position = { x=0 y=0 }
+		size = { width=100 height= 20 }
+		clipping = no
+
+		buttonType = {
+			name = "bill_list_button"
+			position = { x=5 y=4 }
+			quadTextureSprite = "GFX_uk_parlament_gui_button"
+			pdx_tooltip = "BRITISH_BILL_LOC"
+			clicksound = click_default
+			frame = 1
+		}
+
+		instantTextboxType = {
+			name = "british_bill_name"
+			position = { x = 15 y = 11 }
+			font = "hoi_18mbs"
+			text = "BRITISH_BILL_LOC"
+			maxWidth = 120
+			maxHeight = 30
+			format = left
+			fixedsize = yes
+		}
+	}
+    containerWindowType = {
+		name = "ENG_parlament_open"
+		position = { x = 22 y = -62 }
+        size = { width = 136 height = 52 }
+		clipping = no
+
+		buttonType = {
+			name = "ENG_parlament_open_button"
+			position = { x = 83 y = 452 }
+			quadTextureSprite = "GFX_ENG_parlament_open_button"
+		}
+	}
+}
