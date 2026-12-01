@@ -15,6 +15,7 @@ add_namespace = britain_brexit
 add_namespace = britain_truss
 add_namespace = britain_sunak
 add_namespace = britain_libdems
+add_namespace = britain_farage
 
 #Scottish Independence
 country_event = {
@@ -6082,5 +6083,468 @@ country_event = {
         else = {
             add_ideas = ENG_stv_system 
         }
+    }
+}
+#Farage
+country_event = {
+	id = britain_farage.1
+	title = britain_farage.1.t
+	desc = britain_farage.1.d
+	picture = GFX_eng_ferage_event
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.1.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.1.a executed"
+        add_political_power = 75
+		set_temp_variable = { party_index = 20 }
+		set_temp_variable = { party_popularity_increase = 0.10 }
+		set_temp_variable = { temp_outlook_increase = 0.10 }
+		add_relative_party_popularity = yes
+        news_event = britain_farage.2
+    }
+}
+#Farage News
+news_event = {
+	id = britain_farage.2
+	title = britain_farage.2.t
+	desc = britain_farage.2.d
+	picture = GFX_eng_ferage_news
+    is_triggered_only = yes
+    major = yes
+
+	option = {
+		name = britain_farage.2.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.2.a executed"
+        trigger = {
+			original_tag = ENG
+		}
+    }
+    option = {
+		name = britain_farage.2.b
+		log = "[GetDateText]: [This.GetName]: britain_farage.2.b executed"
+        trigger = {
+            OR = {
+			    has_idea = Major_Non_NATO_Ally
+				has_idea = NATO_member
+				has_idea = EU_member 
+            }
+            NOT = { original_tag = ENG }
+		}
+    }
+    option = {
+		name = britain_farage.2.c
+		log = "[GetDateText]: [This.GetName]: britain_farage.2.b executed"
+        trigger = {
+            NOT = {
+                OR = {
+                    has_idea = Major_Non_NATO_Ally
+                    has_idea = NATO_member
+                    has_idea = EU_member
+                    original_tag = ENG
+                }
+            }
+		}
+    }
+}
+#LGBT Protests
+country_event = {
+	id = britain_farage.3
+	title = britain_farage.3.t
+	desc = britain_farage.3.d
+	picture = GFX_lgbt_parade
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.3.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.3.a executed"
+        add_stability = -0.05
+        add_political_power = -150
+        set_temp_variable = { protest_strength_change = 10 }
+        modify_protest_effect = yes
+        set_temp_variable = { protest_radicalisation_change = 7 }
+        modify_protest_radicalisation_effect = yes
+        increase_policing_budget = yes
+    }
+    option = {
+		name = britain_farage.3.b
+		log = "[GetDateText]: [This.GetName]: britain_farage.3.b executed"
+        add_stability = -0.10
+        add_political_power = -50
+        set_temp_variable = { protest_strength_change = 15 }
+        modify_protest_effect = yes
+        set_temp_variable = { protest_radicalisation_change = 2 }
+        modify_protest_radicalisation_effect = yes
+        decrease_policing_budget = yes
+    }
+}
+#Trample Two Party Cartel
+country_event = {
+	id = britain_farage.4
+	title = britain_farage.4.t
+	desc = britain_farage.4.d
+	picture = GFX_end_two_party_event
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.4.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.4.a executed"
+        set_temp_variable = { party_index = 20 }
+		set_temp_variable = { party_popularity_increase = 0.05 }
+		set_temp_variable = { temp_outlook_increase = 0.05 }
+		add_relative_party_popularity = yes
+        add_ideas = ENG_farage_politics
+    }
+}
+#Reform UK
+country_event = {
+	id = britain_farage.5
+	title = britain_farage.5.t
+	desc = britain_farage.5.d
+	picture = GFX_eng_reformuk_event
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.5.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.5.a executed"
+        set_temp_variable = { party_index = 20 }
+		set_temp_variable = { party_popularity_increase = 0.1 }
+		set_temp_variable = { temp_outlook_increase = 0.1 }
+		add_relative_party_popularity = yes
+        set_country_flag = ENG_reform_uk_flag
+        custom_effect_tooltip = ENG_reform_uk_tt
+    }
+}
+#Reduce Tension in Eastern Europe
+country_event = {
+	id = britain_farage.6
+	title = britain_farage.6.t
+	desc = britain_farage.6.d
+	picture = GFX_eastern_europe
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.6.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.6.a executed"
+        add_named_threat = {
+			threat = -10
+			name = ENG_reduce_tens_east_europe
+		}
+        SOV = {
+            give_guarantee = BLR
+            give_guarantee = UKR
+            give_guarantee = PMR
+        }
+        ENG = {
+            give_guarantee = UKR
+            give_guarantee = EST
+            give_guarantee = LAT
+            give_guarantee = LIT
+            give_guarantee = MLV
+            country_event = { id = britain_farage.8 days = 1 }
+        }
+        ai_chance = {
+            base = 50
+            modifier = {
+                nationalist_right_wing_populists_are_in_power = yes
+                add = -50
+            }
+            modifier = {
+                has_government = democratic
+                add = 50
+            }
+            modifier = {
+                has_opinion = {
+					target = ENG
+					value < 0
+				}
+                add = -100
+            }
+            modifier = {
+                has_opinion = {
+					target = ENG
+					value > 50
+				}
+                add = 100
+            }
+        }
+    }
+    option = {
+		name = britain_farage.6.b
+		log = "[GetDateText]: [This.GetName]: britain_farage.6.b executed"
+        add_named_threat = {
+			threat = 10
+			name = ENG_escalation_tens_east_europe
+		}
+        ENG = {
+            country_event = { id = britain_farage.7 days = 1 }
+        }
+        ai_chance = {
+            base = 50
+            modifier = {
+                nationalist_right_wing_populists_are_in_power = yes
+                add = 50
+            }
+            modifier = {
+                has_government = democratic
+                add = -50
+            }
+            modifier = {
+                has_opinion = {
+					target = ENG
+					value < 0
+				}
+                add = 100
+            }
+            modifier = {
+                has_opinion = {
+					target = ENG
+					value > 50
+				}
+                add = -100
+            }
+        }
+    }
+}
+#Reject to reduce tension
+country_event = {
+	id = britain_farage.7
+	title = britain_farage.7.t
+	desc = britain_farage.7.d
+	picture = GFX_treaty_rejected
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.7.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.7.a executed"
+    }
+}
+#Accept to reduce tension
+country_event = {
+	id = britain_farage.8
+	title = britain_farage.8.t
+	desc = britain_farage.8.d
+	picture = GFX_eastern_europe
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.8.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.8.a executed"
+    }
+}
+#NATO militarise
+country_event = {
+	id = britain_farage.9
+	title = britain_farage.9.t
+	desc = britain_farage.9.d
+	picture = GFX_eng_reformuk_event
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.9.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.9.a executed"
+        sizeable_military_spending = yes
+        block_defence_decrease = yes
+        ENG = {
+            add_opinion_modifier = {
+                target = PREV
+                modifier = eng_accept_militarise
+            }
+        }
+        if = {
+            limit = { NOT = { original_tag = USA } }
+            USA = {
+                add_opinion_modifier = {
+                    target = PREV
+                    modifier = eng_accept_militarise
+                }
+            }
+        }
+    }
+    option = {
+		name = britain_farage.9.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.9.a executed"
+    }
+}
+#Britain seeks to restore dialogue
+country_event = {
+	id = britain_farage.10
+	title = britain_farage.10.t
+	desc = britain_farage.10.d
+	picture = GFX_eng_russian_flags_event
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.10.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.10.a executed"
+        add_political_power = 50
+        effect_tooltip = {
+            ENG = {
+				add_opinion_modifier = {
+					target = SOV
+					modifier = eng_restoring_dialogue
+				}
+				reverse_add_opinion_modifier = {
+					target = SOV
+					modifier = eng_restoring_dialogue
+				}
+			}
+        }
+    }
+}
+#Negotiations with the US
+country_event = {
+	id = britain_farage.11
+	title = britain_farage.11.t
+	desc = britain_farage.11.d
+	picture = GFX_eng_usa_flags_event
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.11.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.11.a executed"
+        remove_opinion_modifier = {
+			target = ENG
+			modifier = diplomatic_disloyalty
+		}
+		ENG = {
+			remove_opinion_modifier = {
+				target = USA
+				modifier = diplomatic_disloyalty
+			}
+            give_military_access = USA
+		}
+        diplomatic_relation = {
+            country = ENG
+            relation = non_aggression_pact
+            active = yes
+        }
+    }
+    option = {
+		name = britain_farage.11.b
+		log = "[GetDateText]: [This.GetName]: britain_farage.11.b executed"
+        add_opinion_modifier = {
+			target = ENG
+			modifier = eng_deterioration_of_relations
+		}
+		reverse_add_opinion_modifier = {
+			target = ENG
+			modifier = eng_deterioration_of_relations
+		}
+    }
+}
+#Invite CANZUK
+country_event = {
+	id = britain_farage.12
+	title = britain_farage.12.t
+	desc = britain_farage.12.d
+	picture = GFX_british_flag_event
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.12.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.11.a executed"
+        if = {
+            limit = { has_idea = NATO_member }
+            NATO_leave = yes
+        }
+        else_if = {
+            limit = { is_in_faction = yes }		
+			leave_faction = yes
+        }
+		ENG = {
+			add_to_faction = PREV
+			country_event = britain_farage.13
+		}
+        add_idas = ENG_canzuk_member
+        add_opinion_modifier = {
+            modifier = eng_canzuk_member_modifier
+            target = ENG
+        }
+        reverse_add_opinion_modifier = {
+            modifier = eng_canzuk_member_modifier
+            target = ENG
+        }
+		ai_chance = {
+			base = 10
+			modifier = {
+				add = -9
+				has_opinion = {
+					target = ENG
+					value < 10
+				}
+			}
+			modifier = {
+				add = 1000
+				has_opinion = {
+					target = ENG
+					value > 60
+				}
+			}
+		}
+    }
+    option = {
+		name = britain_farage.12.b
+		log = "[GetDateText]: [This.GetName]: britain_farage.12.b executed"
+        ENG = {
+			country_event = britain_farage.14
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				add = 1000
+				has_opinion = {
+					target = ENG
+					value < 10
+				}
+			}
+			modifier = {
+				add = -9
+				has_opinion = {
+					target = ENG
+					value > 60
+				}
+			}
+		}
+    }
+}
+#Accept invite CANZUK
+country_event = {
+	id = britain_farage.13
+	title = britain_farage.13.t
+	desc = britain_farage.13.d
+	picture = GFX_british_flag_event
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.13.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.13.a executed"
+    }
+}
+#Reject invite CANZUK
+country_event = {
+	id = britain_farage.14
+	title = britain_farage.14.t
+	desc = britain_farage.14.d
+	picture = GFX_treaty_rejected
+    is_triggered_only = yes
+
+	option = {
+		name = britain_farage.14.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.14.a executed"
+    }
+}
+#CANZUK News
+news_event = {
+	id = britain_farage.15
+	title = britain_farage.15.t
+	desc = britain_farage.15.d
+	picture = GFX_british_flag
+    is_triggered_only = yes
+    major = yes
+
+	option = {
+		name = britain_farage.15.a
+		log = "[GetDateText]: [This.GetName]: britain_farage.15.a executed"
     }
 }
