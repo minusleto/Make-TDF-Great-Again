@@ -1,0 +1,37 @@
+leader_traits = {
+
+### British Traits:
+	ENG_gay_icon = {
+		random = no
+        democratic_drift = 0.01
+        lgbt_laws_cost_factor = -0.2
+        eng_lords_support_modifier = -0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	ENG_iron_chancellor = {
+		random = no
+        political_power_factor = 0.12
+        corruption_cost_factor = -0.15
+        eng_backbenchers_support_modifier = -0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	ENG_business_dictator = {
+		random = no
+		political_power_gain = 0.25
+		corruption_cost_factor = -0.15
+		small_businesses_tax_modifier = 0.03
+		corporate_tax_income_multiplier_modifier = 0.03
+		productivity_growth_modifier = -0.02
+	}
+	ENG_iron_lady_uk = {
+		random = no
+		political_power_factor = 0.15
+		stability_factor = 0.05
+		drift_defence_factor = 0.05
+		foreign_influence_defense_modifier = 0.1
+	}
+}
