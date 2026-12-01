@@ -1793,7 +1793,7 @@ ENG_policy_category = {
 					limit = { check_variable = { british_bill_selected = 10 } }
 					random_list = {
 						ENG_vote_chance_var = {
-							complete_national_focus = ENG_elected_house
+							add_ideas = ENG_elected_house1
 							country_event = britain_parlament.4
 							remove_from_array = {
 								array = temp_british_bill_list
@@ -2035,6 +2035,24 @@ ENG_policy_category = {
 							remove_from_array = {
 								array = temp_british_bill_list
 								value = 22
+							}
+						}
+						ENG_chance_of_fail = {
+							add_political_power = -150
+							country_event = britain_parlament.5
+						}
+					}
+				}
+				if = {
+					limit = { check_variable = { british_bill_selected = 23 } }
+					random_list = {
+						ENG_vote_chance_var = {
+							add_ideas = ENG_traditional_value_act
+							set_traditional_values = yes
+							country_event = britain_parlament.4
+							remove_from_array = {
+								array = temp_british_bill_list
+								value = 23
 							}
 						}
 						ENG_chance_of_fail = {
