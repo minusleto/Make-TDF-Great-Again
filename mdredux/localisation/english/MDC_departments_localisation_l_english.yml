@@ -172,12 +172,32 @@
  CHE_mvd_idea: "§CMinistry of Internal Affairs§!"
  CHE_shariat_idea: "§CSharia Guard§!"
 
- ###########Kazakhstan#########
- KAZ_tok_national_council_idea: "§CNational Council of Public Trust§!"
- KAZ_knb_idea: "§CNational Security Committee of the Republic of Kazakhstan§!"
- KAZ_anticorp_idea: "§CAnti-Corruption Agency of the Republic of Kazakhstan§!"
- KAZ_kng_idea: "§CNational Guard of the Republic of Kazakhstan§!"
-
+ ###########Greatbritain###########
+ ENG_bank_england_idea: "§CBank of England§!"
+ ENG_hm_customs_excise_idea: "§CHM Customs and Excise§!"
+ ENG_hm_treasury_idea: "§CHM Treasury§!"
+ ENG_inland_revenue_idea: "§CInland Revenue§!"
+ ENG_mi5_idea: "§CMI5§!"
+ ENG_mi6_idea: "§CMI6§!"
+ ENG_mvd_idea: "§CMetropolitan Police Service§!"
+ ENG_orr_idea: "§COffice of Rail and Road§!"
+ ENG_so19_idea: "§CSpecialist Firearms Command§!"
+ ENG_ipsa_idea: "§CIndependent Parliamentary Standards Authority§!"
+ ENG_nec_idea: "§CNational Economic Council§!"
+ ENG_snr_idea: "§CSenate of Nations and Regions§!"
+ ENG_gchq_idea: "§CGovernment Communications Headquarters§!"
+ ENG_nib_idea: "§CNational Investments Bank§!"
+ ENG_nwf_idea: "§CNational Wealth Fund§!"
+ ENG_fsa_idea: "§CFinancial Services Authority§!"
+ ENG_pra_idea: "§CPrudential Regulation Authority§!"
+ ENG_fca_idea: "§CFinancial Conduct Authority§!"
+ ENG_nsta_idea: "§COil and Gas Authority§!"
+ ENG_ofgem_idea: "§COfgem§!
+ ENG_nat_guard_idea: "§CHM National Guard§!"
+ ENG_bs_capital_idea: "§CBig Society Capital§!"
+ ENG_ukib_idea: "§CUK Infrastructure Bank§!"
+ ENG_de_x_eu_idea: "§CDepartment for Exiting the European Union§!"
+ ENG_ccod_idea: "§CCouncil for Countering Online Disinformation§!"
  #Tooltips
  SOV_UGTNC_tt: "\n§GProvides access§! to additional decisions for §Rsuppressing terrorism§! in the [CHE.GetFlag][DAG.GetFlag][ING.GetFlag][KBK.GetFlag][KCC.GetFlag]§YNorth Caucasus Republics§!"
  # Unlock/lock Departments
