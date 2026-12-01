@@ -3390,6 +3390,9 @@ ideas = {
 			}
 			visible = {
 				country_exists = ENG
+				ENG = {
+					has_completed_focus = ENG_birth_titan
+				}
 				NOT = {
 					has_idea = Non_State_Actor
 				}
@@ -4159,6 +4162,774 @@ ideas = {
 			}
 			ai_will_do = {
 				base = 0
+				modifier = {
+					add = 100
+					ENG = { 
+						is_top3_influencer = yes 
+					}
+				}
+				modifier = {
+					add = 100
+					is_in_faction_with = ENG
+				}
+				modifier = {
+					add = 100
+					is_subject_of = ENG
+				}
+				modifier = {
+					add = 100
+					has_opinion = {
+						target = ENG
+						value > 80
+					}
+				}
+				modifier = {
+					add = -500
+					OR = {
+						is_embargoed_by = ENG
+						has_war_with = ENG
+					}
+				}
+				modifier = {
+					add = 500
+					check_variable = { count_branches = 6 }
+					any_country = {
+						is_in_array = {
+							array = countries_with_branches
+							value = PREV
+						}
+						is_top3_influencer = no
+						PREV = {
+							has_opinion = {
+								target = PREV
+								value < 80
+							}
+						}
+						NOT = { is_in_faction_with = PREV }
+						NOT = { PREV = { is_subject_of = PREV } }
+					}
+				}
+			}
+		}
+		#ENGLAND - Rover
+		ENG_rover_branch_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_Shell_branch_idea"
+				add_to_variable = { count_branches = 1 }
+				clamp_variable = { var = count_branches min = 1 max = 6 }
+				set_temp_variable = { percent_change = 3 }
+				set_temp_variable = { tag_index = ENG }
+				set_temp_variable = { influence_target = ROOT }
+				change_influence_percentage = yes
+				add_opinion_modifier = { target = ENG modifier = large_commercial_relations }
+				reverse_add_opinion_modifier = { target = ENG modifier = large_commercial_relations }
+				if = {
+					limit = { 
+						OR = {
+							has_idea = great_power
+							has_idea = large_power
+							has_idea = regional_power
+						}
+					}
+					ENG = {
+						country_event = redux_generic.15
+					}
+				}
+				ENG = {
+					set_temp_variable = { modify_capitalization =  0.075 }
+					modify_capitalization_support = yes
+					if = {
+						limit = {
+							NOT = {
+								is_in_array = {
+									array = countries_with_branches
+									value = PREV
+								}
+							}
+						}
+						add_to_array = {
+							array = countries_with_branches
+							value = PREV
+						}
+						add_to_array = {
+							array = countries_with_count_branches
+							value = 1
+						}
+					}
+					else = {
+						for_each_loop = {
+							array = countries_with_branches
+							value = v
+							index = i
+							if = {
+								limit = { check_variable = { v = PREV } }
+								add_to_variable = { countries_with_count_branches^i = 1 }
+								clamp_variable = { var = countries_with_count_branches^i min = 1 max = 6 }
+							}
+						}
+					}
+				}
+			}
+			available = {
+				NOT = {
+					original_tag = ENG
+				}
+			}
+			allowed = { 
+				NOT = {
+					original_tag = ENG
+				}
+			}
+			visible = {
+				country_exists = ENG
+				ENG = {
+					has_completed_focus = ENG_conquer_america
+				}
+				OR = {
+					capital_scope = {
+						is_on_continent = south_america
+					}
+					capital_scope = {
+						is_on_continent = north_america
+					}
+				}
+				NOT = {
+					has_idea = Non_State_Actor
+				}
+			}
+			cancel = {
+				OR = {
+					is_embargoed_by = ENG
+					has_war_with = ENG
+					is_in_array = { ENG.sanctions_targets = ROOT }
+				}
+			}
+			on_remove = {
+				add_to_variable = { count_branches = -1 }
+				clamp_variable = { var = count_branches min = 0 max = 6 }
+				set_temp_variable = { percent_change = -3 }
+				set_temp_variable = { tag_index = ENG }
+				set_temp_variable = { influence_target = ROOT }
+				change_influence_percentage = yes
+				add_opinion_modifier = { target = ENG modifier = medium_decrease }
+				reverse_add_opinion_modifier = { target = ENG modifier = medium_decrease }
+				ENG = {
+					set_temp_variable = { modify_capitalization =  -0.075 }
+						modify_capitalization_support = yes
+					for_each_loop = {
+						array = countries_with_branches
+						value = v
+						index = i
+						if = {
+							limit = { check_variable = { v = PREV } }
+							add_to_variable = { countries_with_count_branches^i = -1 }
+							set_variable = { temp_index_to_remove = i }
+						}
+					}
+					if = {
+						limit = {
+							OR = {
+								check_variable = { countries_with_count_branches^temp_index_to_remove = 0 }
+								check_variable = { countries_with_count_branches^temp_index_to_remove < 0 }
+							}
+						}
+						remove_from_array = {
+							array = countries_with_branches
+							index = temp_index_to_remove
+						}
+						remove_from_array = {
+							array = countries_with_count_branches
+							index = temp_index_to_remove
+						}
+					}
+					clear_variable = temp_index_to_remove
+				}
+			}
+			picture = ENG_rover_idea
+			
+			modifier = {
+				production_speed_arms_factory_factor = 0.04
+				production_speed_buildings_factor = 0.02
+				corporate_tax_income_multiplier_modifier = 0.03
+				companies_tax_gain_multiplier_modifier = 0.02
+				supply_consumption_factor = 0.05
+			}
+			equipment_bonus = {
+				util_vehicle_equipment = {
+					instant = yes
+					reliability = 0.02
+					build_cost_ic = -0.03
+				}
+			}
+			ai_will_do = {
+				base = 999
+				modifier = {
+					add = 100
+					ENG = { 
+						is_top3_influencer = yes 
+					}
+				}
+				modifier = {
+					add = 100
+					is_in_faction_with = ENG
+				}
+				modifier = {
+					add = 100
+					is_subject_of = ENG
+				}
+				modifier = {
+					add = 100
+					has_opinion = {
+						target = ENG
+						value > 80
+					}
+				}
+				modifier = {
+					add = -500
+					OR = {
+						is_embargoed_by = ENG
+						has_war_with = ENG
+					}
+				}
+				modifier = {
+					add = 500
+					check_variable = { count_branches = 6 }
+					any_country = {
+						is_in_array = {
+							array = countries_with_branches
+							value = PREV
+						}
+						is_top3_influencer = no
+						PREV = {
+							has_opinion = {
+								target = PREV
+								value < 80
+							}
+						}
+						NOT = { is_in_faction_with = PREV }
+						NOT = { PREV = { is_subject_of = PREV } }
+					}
+				}
+			}
+		}
+		#ENGLAND - sky
+		ENG_sky_branch_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_sky_branch_idea"
+				add_to_variable = { count_branches = 1 }
+				clamp_variable = { var = count_branches min = 1 max = 6 }
+				set_temp_variable = { percent_change = 3 }
+				set_temp_variable = { tag_index = ENG }
+				set_temp_variable = { influence_target = ROOT }
+				change_influence_percentage = yes
+				add_opinion_modifier = { target = ENG modifier = large_commercial_relations }
+				reverse_add_opinion_modifier = { target = ENG modifier = large_commercial_relations }
+				if = {
+					limit = { 
+						OR = {
+							has_idea = great_power
+							has_idea = large_power
+							has_idea = regional_power
+						}
+					}
+					ENG = {
+						country_event = redux_generic.15
+					}
+				}
+				ENG = {
+					set_temp_variable = { modify_capitalization =  0.075 }
+					modify_capitalization_support = yes
+					if = {
+						limit = {
+							NOT = {
+								is_in_array = {
+									array = countries_with_branches
+									value = PREV
+								}
+							}
+						}
+						add_to_array = {
+							array = countries_with_branches
+							value = PREV
+						}
+						add_to_array = {
+							array = countries_with_count_branches
+							value = 1
+						}
+					}
+					else = {
+						for_each_loop = {
+							array = countries_with_branches
+							value = v
+							index = i
+							if = {
+								limit = { check_variable = { v = PREV } }
+								add_to_variable = { countries_with_count_branches^i = 1 }
+								clamp_variable = { var = countries_with_count_branches^i min = 1 max = 6 }
+							}
+						}
+					}
+				}
+			}
+			available = {
+				NOT = {
+					original_tag = ENG
+				}
+			}
+			allowed = { 
+				NOT = {
+					original_tag = ENG
+				}
+			}
+			visible = {
+				country_exists = ENG
+				ENG = {
+					has_completed_focus = ENG_expansion_bskyb
+				}
+				OR = {
+					capital_scope = {
+						is_on_continent = south_america
+					}
+					capital_scope = {
+						is_on_continent = north_america
+					}
+				}
+				NOT = {
+					has_idea = Non_State_Actor
+				}
+			}
+			cancel = {
+				OR = {
+					is_embargoed_by = ENG
+					has_war_with = ENG
+					is_in_array = { ENG.sanctions_targets = ROOT }
+				}
+			}
+			on_remove = {
+				add_to_variable = { count_branches = -1 }
+				clamp_variable = { var = count_branches min = 0 max = 6 }
+				set_temp_variable = { percent_change = -3 }
+				set_temp_variable = { tag_index = ENG }
+				set_temp_variable = { influence_target = ROOT }
+				change_influence_percentage = yes
+				add_opinion_modifier = { target = ENG modifier = medium_decrease }
+				reverse_add_opinion_modifier = { target = ENG modifier = medium_decrease }
+				ENG = {
+					set_temp_variable = { modify_capitalization =  -0.075 }
+						modify_capitalization_support = yes
+					for_each_loop = {
+						array = countries_with_branches
+						value = v
+						index = i
+						if = {
+							limit = { check_variable = { v = PREV } }
+							add_to_variable = { countries_with_count_branches^i = -1 }
+							set_variable = { temp_index_to_remove = i }
+						}
+					}
+					if = {
+						limit = {
+							OR = {
+								check_variable = { countries_with_count_branches^temp_index_to_remove = 0 }
+								check_variable = { countries_with_count_branches^temp_index_to_remove < 0 }
+							}
+						}
+						remove_from_array = {
+							array = countries_with_branches
+							index = temp_index_to_remove
+						}
+						remove_from_array = {
+							array = countries_with_count_branches
+							index = temp_index_to_remove
+						}
+					}
+					clear_variable = temp_index_to_remove
+				}
+			}
+			picture =  british_company_sky_idea
+			
+			modifier = {
+				research_speed_factor = 0.05
+				production_speed_internet_station_factor = 0.08
+				companies_tax_gain_multiplier_modifier = 0.03
+			}
+			ai_will_do = {
+				base = 0
+				modifier = {
+					add = 100
+					ENG = { 
+						is_top3_influencer = yes 
+					}
+				}
+				modifier = {
+					add = 100
+					is_in_faction_with = ENG
+				}
+				modifier = {
+					add = 100
+					is_subject_of = ENG
+				}
+				modifier = {
+					add = 100
+					has_opinion = {
+						target = ENG
+						value > 80
+					}
+				}
+				modifier = {
+					add = -500
+					OR = {
+						is_embargoed_by = ENG
+						has_war_with = ENG
+					}
+				}
+				modifier = {
+					add = 500
+					check_variable = { count_branches = 6 }
+					any_country = {
+						is_in_array = {
+							array = countries_with_branches
+							value = PREV
+						}
+						is_top3_influencer = no
+						PREV = {
+							has_opinion = {
+								target = PREV
+								value < 80
+							}
+						}
+						NOT = { is_in_faction_with = PREV }
+						NOT = { PREV = { is_subject_of = PREV } }
+					}
+				}
+			}
+		}
+		#ENGLAND - BBC
+		ENG_BBC_branch_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_sky_branch_idea"
+				add_to_variable = { count_branches = 1 }
+				clamp_variable = { var = count_branches min = 1 max = 6 }
+				set_temp_variable = { percent_change = 3 }
+				set_temp_variable = { tag_index = ENG }
+				set_temp_variable = { influence_target = ROOT }
+				change_influence_percentage = yes
+				add_opinion_modifier = { target = ENG modifier = large_commercial_relations }
+				reverse_add_opinion_modifier = { target = ENG modifier = large_commercial_relations }
+				if = {
+					limit = { 
+						OR = {
+							has_idea = great_power
+							has_idea = large_power
+							has_idea = regional_power
+						}
+					}
+					ENG = {
+						country_event = redux_generic.15
+					}
+				}
+				ENG = {
+					set_temp_variable = { modify_capitalization =  0.075 }
+					modify_capitalization_support = yes
+					if = {
+						limit = {
+							NOT = {
+								is_in_array = {
+									array = countries_with_branches
+									value = PREV
+								}
+							}
+						}
+						add_to_array = {
+							array = countries_with_branches
+							value = PREV
+						}
+						add_to_array = {
+							array = countries_with_count_branches
+							value = 1
+						}
+					}
+					else = {
+						for_each_loop = {
+							array = countries_with_branches
+							value = v
+							index = i
+							if = {
+								limit = { check_variable = { v = PREV } }
+								add_to_variable = { countries_with_count_branches^i = 1 }
+								clamp_variable = { var = countries_with_count_branches^i min = 1 max = 6 }
+							}
+						}
+					}
+				}
+			}
+			available = {
+				NOT = {
+					OR = {
+						original_tag = SOV
+						original_tag = ENG
+					}
+				}
+			}
+			allowed = { 
+				NOT = {
+					OR = {
+						original_tag = SOV
+						original_tag = ENG
+					}
+				}
+			}
+			visible = {
+				country_exists = ENG
+				NOT = {
+					has_idea = Non_State_Actor
+				}
+			}
+			cancel = {
+				OR = {
+					is_embargoed_by = ENG
+					has_war_with = ENG
+					is_in_array = { ENG.sanctions_targets = ROOT }
+				}
+			}
+			on_remove = {
+				add_to_variable = { count_branches = -1 }
+				clamp_variable = { var = count_branches min = 0 max = 6 }
+				set_temp_variable = { percent_change = -3 }
+				set_temp_variable = { tag_index = ENG }
+				set_temp_variable = { influence_target = ROOT }
+				change_influence_percentage = yes
+				add_opinion_modifier = { target = ENG modifier = medium_decrease }
+				reverse_add_opinion_modifier = { target = ENG modifier = medium_decrease }
+				ENG = {
+					set_temp_variable = { modify_capitalization =  -0.075 }
+						modify_capitalization_support = yes
+					for_each_loop = {
+						array = countries_with_branches
+						value = v
+						index = i
+						if = {
+							limit = { check_variable = { v = PREV } }
+							add_to_variable = { countries_with_count_branches^i = -1 }
+							set_variable = { temp_index_to_remove = i }
+						}
+					}
+					if = {
+						limit = {
+							OR = {
+								check_variable = { countries_with_count_branches^temp_index_to_remove = 0 }
+								check_variable = { countries_with_count_branches^temp_index_to_remove < 0 }
+							}
+						}
+						remove_from_array = {
+							array = countries_with_branches
+							index = temp_index_to_remove
+						}
+						remove_from_array = {
+							array = countries_with_count_branches
+							index = temp_index_to_remove
+						}
+					}
+					clear_variable = temp_index_to_remove
+				}
+			}
+			picture = british_company_bbc_idea
+			
+			modifier = {
+				political_power_gain = 0.03
+				democratic_drift = 0.03
+				stability_factor = 0.05
+				foreign_influence_defense_modifier = -0.1
+				foreign_influence_modifier = 0.05
+				production_speed_internet_station_factor = 0.08
+				production_speed_offices_factor = 0.05
+				companies_tax_gain_multiplier_modifier = 0.02
+			}
+			ai_will_do = {
+				base = 0
+				modifier = {
+					add = 100
+					ENG = { 
+						is_top3_influencer = yes 
+					}
+				}
+				modifier = {
+					add = 100
+					is_in_faction_with = ENG
+				}
+				modifier = {
+					add = 100
+					is_subject_of = ENG
+				}
+				modifier = {
+					add = 100
+					has_opinion = {
+						target = ENG
+						value > 80
+					}
+				}
+				modifier = {
+					add = -500
+					OR = {
+						is_embargoed_by = ENG
+						has_war_with = ENG
+					}
+				}
+				modifier = {
+					add = 500
+					check_variable = { count_branches = 6 }
+					any_country = {
+						is_in_array = {
+							array = countries_with_branches
+							value = PREV
+						}
+						is_top3_influencer = no
+						PREV = {
+							has_opinion = {
+								target = PREV
+								value < 80
+							}
+						}
+						NOT = { is_in_faction_with = PREV }
+						NOT = { PREV = { is_subject_of = PREV } }
+					}
+				}
+			}
+		}
+		#ENGLAND - BBC
+		ENG_BBC_branch_ru_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_sky_branch_idea"
+				add_to_variable = { count_branches = 1 }
+				clamp_variable = { var = count_branches min = 1 max = 6 }
+				set_temp_variable = { percent_change = 3 }
+				set_temp_variable = { tag_index = ENG }
+				set_temp_variable = { influence_target = ROOT }
+				change_influence_percentage = yes
+				add_opinion_modifier = { target = ENG modifier = large_commercial_relations }
+				reverse_add_opinion_modifier = { target = ENG modifier = large_commercial_relations }
+				if = {
+					limit = { 
+						OR = {
+							has_idea = great_power
+							has_idea = large_power
+							has_idea = regional_power
+						}
+					}
+					ENG = {
+						country_event = redux_generic.15
+					}
+				}
+				ENG = {
+					set_temp_variable = { modify_capitalization =  0.075 }
+					modify_capitalization_support = yes
+					if = {
+						limit = {
+							NOT = {
+								is_in_array = {
+									array = countries_with_branches
+									value = PREV
+								}
+							}
+						}
+						add_to_array = {
+							array = countries_with_branches
+							value = PREV
+						}
+						add_to_array = {
+							array = countries_with_count_branches
+							value = 1
+						}
+					}
+					else = {
+						for_each_loop = {
+							array = countries_with_branches
+							value = v
+							index = i
+							if = {
+								limit = { check_variable = { v = PREV } }
+								add_to_variable = { countries_with_count_branches^i = 1 }
+								clamp_variable = { var = countries_with_count_branches^i min = 1 max = 6 }
+							}
+						}
+					}
+				}
+			}
+			available = {
+				original_tag = SOV
+			}
+			allowed = { 
+				original_tag = SOV
+			}
+			visible = {
+				country_exists = ENG
+				ENG = {
+					has_completed_focus = ENG_expand_bbc_broadcasting
+				}
+			}
+			cancel = {
+				OR = {
+					is_embargoed_by = ENG
+					has_war_with = ENG
+					is_in_array = { ENG.sanctions_targets = ROOT }
+				}
+			}
+			on_remove = {
+				add_to_variable = { count_branches = -1 }
+				clamp_variable = { var = count_branches min = 0 max = 6 }
+				set_temp_variable = { percent_change = -3 }
+				set_temp_variable = { tag_index = ENG }
+				set_temp_variable = { influence_target = ROOT }
+				change_influence_percentage = yes
+				add_opinion_modifier = { target = ENG modifier = medium_decrease }
+				reverse_add_opinion_modifier = { target = ENG modifier = medium_decrease }
+				ENG = {
+					set_temp_variable = { modify_capitalization =  -0.075 }
+						modify_capitalization_support = yes
+					for_each_loop = {
+						array = countries_with_branches
+						value = v
+						index = i
+						if = {
+							limit = { check_variable = { v = PREV } }
+							add_to_variable = { countries_with_count_branches^i = -1 }
+							set_variable = { temp_index_to_remove = i }
+						}
+					}
+					if = {
+						limit = {
+							OR = {
+								check_variable = { countries_with_count_branches^temp_index_to_remove = 0 }
+								check_variable = { countries_with_count_branches^temp_index_to_remove < 0 }
+							}
+						}
+						remove_from_array = {
+							array = countries_with_branches
+							index = temp_index_to_remove
+						}
+						remove_from_array = {
+							array = countries_with_count_branches
+							index = temp_index_to_remove
+						}
+					}
+					clear_variable = temp_index_to_remove
+				}
+			}
+			picture = british_company_bbc_ru_idea
+			
+			modifier = {
+				political_power_gain = 0.05
+				democratic_drift = 0.05
+				corruption_cost_factor = -0.12
+				stability_factor = 0.05
+				foreign_influence_defense_modifier = -0.1
+				foreign_influence_modifier = 0.05
+				production_speed_internet_station_factor = 0.08
+				production_speed_offices_factor = 0.05
+				companies_tax_gain_multiplier_modifier = 0.02
+			}
+			ai_will_do = {
+				base = 50
 				modifier = {
 					add = 100
 					ENG = { 
@@ -6109,6 +6880,196 @@ ideas = {
 				}
 			}
 			picture = generic_company_china_lenovo_idea
+			
+			modifier = {
+				research_speed_factor = 0.02
+				receiving_investment_cost_modifier = -0.01
+				investment_duration_modifier = -0.01
+				return_on_investment_modifier = 0.01
+				production_speed_offices_factor = 0.01 
+				custom_modifier_tooltip = GENERIC_china_branches_tt
+			}
+			ai_will_do = {
+				base = 0
+				modifier = {
+					add = 100
+					CHI = { 
+						is_top3_influencer = yes 
+					}
+				}
+				modifier = {
+					add = 100
+					is_in_faction_with = CHI
+				}
+				modifier = {
+					add = 100
+					is_subject_of = CHI
+				}
+				modifier = {
+					add = 100
+					has_opinion = {
+						target = CHI
+						value > 80
+					}
+				}
+				modifier = {
+					add = -500
+					OR = {
+						is_embargoed_by = CHI
+						has_war_with = CHI
+					}
+				}
+				modifier = {
+					add = 500
+					check_variable = { count_branches = 6 }
+					any_country = {
+						is_in_array = {
+							array = countries_with_branches
+							value = PREV
+						}
+						is_top3_influencer = no
+						PREV = {
+							has_opinion = {
+								target = PREV
+								value < 80
+							}
+						}
+						NOT = { is_in_faction_with = PREV }
+						NOT = { PREV = { is_subject_of = PREV } }
+					}
+				}
+			}
+		}
+		#CHINA - Huawei
+		CHI_huawei_branch_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea CHI_Lenovo_branch_idea"
+				add_to_variable = { count_branches = 1 }
+				clamp_variable = { var = count_branches min = 1 max = 6 }
+				add_to_variable = { global.ethernet_count = 1 }
+				set_temp_variable = { percent_change = 3 }
+				set_temp_variable = { tag_index = CHI }
+				set_temp_variable = { influence_target = ROOT }
+				change_influence_percentage = yes
+				add_opinion_modifier = { target = CHI modifier = large_commercial_relations }
+				reverse_add_opinion_modifier = { target = CHI modifier = large_commercial_relations }
+				if = {
+					limit = { 
+						OR = {
+							has_idea = great_power
+							has_idea = large_power
+							has_idea = regional_power
+						}
+					}
+					CHI = {
+						country_event = redux_generic.15
+					}
+				}
+				CHI = {
+					set_temp_variable = { modify_capitalization =  0.045 }
+					modify_capitalization_support = yes
+					if = {
+						limit = {
+							NOT = {
+								is_in_array = {
+									array = countries_with_branches
+									value = PREV
+								}
+							}
+						}
+						add_to_array = {
+							array = countries_with_branches
+							value = PREV
+						}
+						add_to_array = {
+							array = countries_with_count_branches
+							value = 1
+						}
+					}
+					else = {
+						for_each_loop = {
+							array = countries_with_branches
+							value = v
+							index = i
+							if = {
+								limit = { check_variable = { v = PREV } }
+								add_to_variable = { countries_with_count_branches^i = 1 }
+								clamp_variable = { var = countries_with_count_branches^i min = 1 max = 6 }
+							}
+						}
+					}
+				}
+			}
+			available = {
+				NOT = {
+					original_tag = CHI
+				}
+			}
+			allowed = { 
+				NOT = {
+					original_tag = CHI
+				}
+			}
+			cancel = {
+				OR = {
+					is_embargoed_by = CHI
+					has_war_with = CHI
+					is_in_array = { CHI.sanctions_targets = ROOT }
+				}
+			}
+			visible = {
+				country_exists = CHI
+				original_tag = ENG
+				ENG = {
+					has_completed_focus = ENG_cooperation_huawei
+				}
+				NOT = {
+					has_idea = Non_State_Actor
+				}
+			}
+			on_remove = {
+				add_to_variable = { count_branches = -1 }
+				clamp_variable = { var = count_branches min = 0 max = 6 }
+				add_to_variable = { global.ethernet_count = -1 }
+				set_temp_variable = { percent_change = -3 }
+				set_temp_variable = { tag_index = CHI }
+				set_temp_variable = { influence_target = ROOT }
+				change_influence_percentage = yes
+				add_opinion_modifier = { target = CHI modifier = medium_decrease }
+				reverse_add_opinion_modifier = { target = CHI modifier = medium_decrease }
+				CHI = {
+					set_temp_variable = { modify_capitalization =  -0.045 }
+					modify_capitalization_support = yes
+					for_each_loop = {
+						array = countries_with_branches
+						value = v
+						index = i
+						if = {
+							limit = { check_variable = { v = PREV } }
+							add_to_variable = { countries_with_count_branches^i = -1 }
+							set_variable = { temp_index_to_remove = i }
+						}
+					}
+					if = {
+						limit = {
+							OR = {
+								check_variable = { countries_with_count_branches^temp_index_to_remove = 0 }
+								check_variable = { countries_with_count_branches^temp_index_to_remove < 0 }
+							}
+						}
+						remove_from_array = {
+							array = countries_with_branches
+							index = temp_index_to_remove
+						}
+						remove_from_array = {
+							array = countries_with_count_branches
+							index = temp_index_to_remove
+						}
+					}
+					clear_variable = temp_index_to_remove
+				}
+			}
+			picture = generic_company_chi_huawei_idea
 			
 			modifier = {
 				research_speed_factor = 0.02

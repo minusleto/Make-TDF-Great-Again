@@ -104,42 +104,6 @@ ideas = {
 				inflation_multiplier_modifier = -0.02
 			}
 		}
-		#Kazakhstan
-		#Tokaev National Council
-		KAZ_tok_national_council_idea = {
-			on_add = {
-				log = "[GetDateText]: [Root.GetName]: add idea KAZ_tok_national_council_idea"
-				set_temp_variable = { percent_change = 0.3 }
-				change_domestic_influence_percentage = yes
-			}
-			cost = 100
-			level = 1
-			available = {
-				original_tag = KAZ
-			}
-			allowed = { 
-				original_tag = KAZ
-			}
-			visible = {
-				original_tag = KAZ
-				has_completed_focus = KAZ_tok_national_council
-			}
-			 
-			picture = default
-			on_remove = {
-				set_temp_variable = { percent_change = -0.5 }
-				change_domestic_influence_percentage = yes
-			}
-			modifier = {
-				stability_factor = 0.03
-				corruption_cost_factor = -0.1
-				political_power_factor = 0.05
-				foreign_influence_defense_modifier = 0.1
-			}
-			ai_will_do = {
-				factor = 100
-			}
-		}
 		#Chechnya
 		#National Guard
 		CHE_natguard_idea = {
@@ -262,6 +226,604 @@ ideas = {
 			}
 			ai_will_do = {
 				factor = 100
+			}
+		}
+		
+		#UK
+		#UK - Bank of England
+		ENG_bank_england_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_bank_england_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = bank_of_england_services
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_gain = -0.5
+				stability_factor = 0.03
+				investment_cost_modifier = 0.03
+				inflation_defence_multiplier_modifier = 0.06
+				econ_cycle_upg_cost_multiplier_modifier = -0.05
+				foreign_influence_defense_modifier = 0.07
+				tax_gain_multiplier_modifier = 0.05
+				central_bank_rate_change_multiplier_modifier = 0.35
+			}
+			ai_will_do = {
+				factor = 150
+			}
+		}
+		#UK - National Investments Bank
+		ENG_nib_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_nib_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = nib_services
+			visible = {
+				has_completed_focus = ENG_bypass_city_of_london
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				investment_cost_modifier = -0.05
+				projects_cost_modifier = -0.12
+				econ_cycle_upg_cost_multiplier_modifier = -0.05
+				production_speed_buildings_factor = 0.07
+			}
+			ai_will_do = {
+				factor = 150
+			}
+		}
+		#UK - Her Majesty's Customs and Excise
+		ENG_hm_customs_excise_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_hm_customs_excise_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = hm_customs_excise_services
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				tax_gain_multiplier_modifier = 0.05
+				resource_export_multiplier_modifier = 0.12
+				min_export = -0.12
+				drift_defence_factor = -0.03
+			}
+			ai_will_do = {
+				factor = 150
+			}
+		}
+		#UK - Her Majesty's Treasury
+		ENG_hm_treasury_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_hm_treasury_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = hm_treasury_services
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_gain = -0.2
+				tax_gain_multiplier_modifier = 0.02
+				interest_rate_multiplier_modifier = -1
+				econ_cycle_upg_cost_multiplier_modifier = -0.1
+				social_cost_multiplier_modifier = -0.03
+				police_cost_multiplier_modifier = -0.03
+				personnel_cost_multiplier_modifier = -0.1
+				bureaucracy_cost_multiplier_modifier = 0.35
+			}
+			ai_will_do = {
+				factor = 150
+			}
+		}
+		#UK - FSA
+		ENG_fsa_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_fsa_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = eng_fsa_services
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			visible = {
+				NOT = { has_completed_focus = ENG_abolish_fsa }
+			}
+			modifier = {
+				production_speed_buildings_factor = 0.02
+				inflation_defence_multiplier_modifier = 0.01
+				corporate_tax_income_multiplier_modifier = 0.03
+				foreign_influence_defense_modifier = 0.01
+				companies_tax_gain_multiplier_modifier = 0.01
+				bureaucracy_cost_multiplier_modifier = -0.1
+			}
+			ai_will_do = {
+				factor = 1500
+			}
+		}
+		#UK - Prudential Regulation Authority
+		ENG_pra_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_pra_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = eng_pra_services
+			visible = {
+				has_completed_focus = ENG_abolish_fsa
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				inflation_defence_multiplier_modifier = 0.03
+				bureaucracy_cost_multiplier_modifier = 0.15
+			}
+			ai_will_do = {
+				factor = 150
+			}
+		}
+		#UK - Financial Conduct Authority
+		ENG_fca_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_fca_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = eng_fca_services
+			visible = {
+				has_completed_focus = ENG_abolish_fsa
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				corporate_tax_income_multiplier_modifier = 0.07
+				foreign_influence_defense_modifier = 0.01
+				companies_tax_gain_multiplier_modifier = 0.01
+				bureaucracy_cost_multiplier_modifier = 0.1
+			}
+			ai_will_do = {
+				factor = 150
+			}
+		}
+		#UK - The Inland Revenue
+		ENG_inland_revenue_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_inland_revenue_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = inland_revenue_services
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_gain = -0.1
+				tax_gain_multiplier_modifier = 0.07
+				population_tax_income_multiplier_modifier = 0.1
+				corporate_tax_income_multiplier_modifier = 0.05
+				social_cost_multiplier_modifier = 0.05
+				bureaucracy_cost_multiplier_modifier = 0.15
+			}
+			ai_will_do = {
+				factor = 150
+			}
+		}
+		#UK - Office of Rail and Road
+		ENG_orr_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_orr_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = orr_services
+			visible = {
+				has_completed_focus = ENG_establish_orr
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				repair_speed_infrastructure_factor = 0.05
+				production_speed_infrastructure_factor = 0.15
+				army_speed_factor = 0.04
+				production_speed_supply_node_factor = 0.15
+			}
+			ai_will_do = {
+				factor = 150
+			}
+		}
+		#UK - Independent Parliamentary Standards Authority
+		ENG_ipsa_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_ipsa_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = ipsa_services
+			visible = {
+				has_completed_focus = ENG_establish_ipsa
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_factor = -0.07
+				political_power_gain = -0.15
+				corruption_cost_factor = -0.25
+				bureaucracy_cost_multiplier_modifier = -0.2
+			}
+			ai_will_do = {
+				factor = 150
+			}
+		}
+		#UK - National Economic Council
+		ENG_nec_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_nec_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = nec_services
+			visible = {
+				has_completed_focus = ENG_establish_nepc
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_factor = -0.1
+				research_speed_factor = 0.01
+				production_speed_buildings_factor = 0.15
+				productivity_growth_modifier = 0.03
+				econ_cycle_upg_cost_multiplier_modifier = -0.25
+				bureaucracy_cost_multiplier_modifier = 0.15
+			}
+			ai_will_do = {
+				factor = 100
+			}
+		}
+		#UK - Senate of Nations and Regions
+		ENG_snr_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_snr_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = senate_nations_regions_services
+			visible = {
+				has_completed_focus = ENG_senate_nations_and_regions
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_factor = -0.05
+				unionism_from_modifiers = 0.25
+				production_speed_buildings_factor = 0.07
+				compliance_growth_on_our_occupied_states = 0.12
+				productivity_growth_modifier = 0.03
+				bureaucracy_cost_multiplier_modifier = 0.15
+			}
+			ai_will_do = {
+				factor = 120
+			}
+		}
+		#UK - UK Infrastructure Bank
+		ENG_ukib_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_ukib_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = uk_invest_bank
+			visible = {
+				has_completed_focus = ENG_create_infrastructure_bank
+				NOT = {
+					OR = {
+						has_completed_focus = ENG_national_wealth_fund
+						has_completed_focus = ENG_sovereign_wealth_fund
+					} 
+				}
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_factor = -0.05
+				investment_cost_modifier = -0.07
+				projects_cost_modifier = -0.1
+				econ_cycle_upg_cost_multiplier_modifier = -0.05
+				production_speed_buildings_factor = 0.07
+				bureaucracy_cost_multiplier_modifier = 0.15
+			}
+			ai_will_do = {
+				factor = 220
+			}
+		}
+		#UK - National Wealth Fund
+		ENG_nwf_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_nwf_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = national_wealth_fund_services
+			visible = {
+				OR = {
+					has_completed_focus = ENG_sovereign_wealth_fund
+					has_completed_focus = ENG_national_wealth_fund
+				}
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_factor = -0.05
+				investment_cost_modifier = -0.12
+				projects_cost_modifier = -0.15
+				econ_cycle_upg_cost_multiplier_modifier = -0.1
+				production_speed_buildings_factor = 0.1
+				bureaucracy_cost_multiplier_modifier = 0.15
+			}
+			ai_will_do = {
+				factor = 220
+			}
+		}
+		#UK - Oil and Gas Authority
+		ENG_nsta_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_nsta_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = nsta_services
+			visible = {
+				has_completed_focus = ENG_national_wealth_fund
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_factor = -0.05
+				max_fuel_factor = -0.05
+				base_fuel_gain_factor = 0.25
+				country_resource_oil = 8
+				oil_export_multiplier_modifier = -0.05
+				bureaucracy_cost_multiplier_modifier = 0.07
+			}
+			ai_will_do = {
+				factor = 220
+			}
+		}
+		#UK - ofgem
+		ENG_ofgem_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_nsta_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = eng_ofgem_services
+			visible = {
+				has_completed_focus = ENG_creation_ofgem
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_factor = -0.05
+				energy_gain_multiplier = 0.05
+				energy_use_multiplier = -0.1
+				production_speed_fossil_powerplant_factor = 0.08
+				production_speed_synthetic_refinery_factor = 0.08
+				bureaucracy_cost_multiplier_modifier = 0.07
+			}
+			ai_will_do = {
+				factor = 220
+			}
+		}
+		#UK - Big Society Capital
+		ENG_bs_capital_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_bs_capital_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = ideas_big_society_capital_services
+			visible = {
+				has_completed_focus = ENG_found_big_society_capital
+				NOT = { has_completed_focus = ENG_rebrand_wind_down }
+				NOT = { has_completed_focus = ENG_expand_big_social_capital }
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_factor = -0.05
+				expected_welfare_modifier = -1
+				expected_healthcare_modifier = -1
+				social_cost_multiplier_modifier = -0.07
+				health_cost_multiplier_modifier = -0.07
+				bureaucracy_cost_factor = 0.03
+			}
+			ai_will_do = {
+				factor = 220
+				modifier = {
+					add = 999
+					has_country_leader = {
+						name = "David Cameron"
+						ruling_only = yes
+					}
+				}
+			}
+		}
+		ENG_bs_capital_idea1 = {
+			name = ENG_bs_capital_idea
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_bs_capital_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = ideas_big_society_capital_services
+			visible = {
+				has_completed_focus = ENG_expand_big_social_capital
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_factor = -0.07
+				stability_factor = 0.04
+				democratic_drift = 0.01
+				expected_welfare_modifier = -1
+				expected_healthcare_modifier = -1
+				social_cost_multiplier_modifier = -0.1
+				health_cost_multiplier_modifier = -0.1
+				bureaucracy_cost_factor = 0.05
+			}
+			ai_will_do = {
+				factor = 220
+				modifier = {
+					add = 999
+					has_country_leader = {
+						name = "David Cameron"
+						ruling_only = yes
+					}
+				}
+			}
+		}
+		ENG_uk_green_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_bs_capital_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = uk_green_invest_bank
+			visible = {
+				has_completed_focus = ENG_expand_big_social_capital
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_factor = -0.03
+				neutrality_drift = 0.03
+				energy_use_modifier_civs = -0.12
+				energy_use_modifier_agriculture_district = -0.05
+				renewable_energy_gain_multiplier = 0.25
+				production_speed_synthetic_refinery_factor = 0.25
+				bureaucracy_cost_factor = 0.05
+			}
+			ai_will_do = {
+				factor = 220
+				modifier = {
+					add = 999
+					has_country_leader = {
+						name = "David Cameron"
+						ruling_only = yes
+					}
+				}
+			}
+		}
+		#UK - DExEU
+		ENG_de_x_eu_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_bs_capital_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = ideas_brexit_services
+			cancel = {
+				NOT = { has_idea = EU_member }
+			}
+			visible = {
+				has_completed_focus = ENG_establish_dexeu
+				NOT = { has_completed_focus = ENG_withdrawal_agreement }
+				has_idea = EU_member
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				political_power_factor = 0.05
+				nationalist_drift = 0.02
+				stability_factor = 0.05
+				bureaucracy_cost_factor = 0.12
+			}
+			ai_will_do = {
+				factor = 999
 			}
 		}
 
@@ -4039,6 +4601,241 @@ ideas = {
 				}
 			}
 		}
+
+		#### UK ####
+		#UK - MI5
+		ENG_mi5_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_mi5_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = mi5_services
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				resistance_activity = -0.1
+				encryption_factor = 0.15
+				crypto_strength = 3
+				intel_from_combat_factor = 0.1
+				police_cost_multiplier_modifier = 0.08
+				operative_slot = 1
+				ct_effectiveness_modifier = 0.15
+			}
+			ai_will_do = {
+				factor = 500
+			}
+		}
+		#UK - MI6
+		ENG_mi6_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_mi6_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = mi6_services
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				foreign_influence_modifier = 0.12
+				commando_trait_chance_factor = 0.1
+				intel_network_gain_factor = 0.15
+				root_out_resistance_effectiveness_factor = 0.12
+				decryption_power_factor = 0.12
+				decryption_factor = 0.15
+				army_personnel_cost_multiplier_modifier = 0.07
+				operative_slot = 1
+				ct_effectiveness_modifier = 0.02
+			}
+			ai_will_do = {
+				factor = 500
+			}
+		}
+		#UK - Metropolitan Police Service
+		ENG_mvd_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_mvd_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = gb_police_services
+			visible = {
+				NOT = { has_completed_focus = ENG_expand_police_headquarters }
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				corruption_cost_factor = -0.15
+				stability_factor = 0.05
+				encryption_factor = 0.07
+				resistance_damage_to_garrison = -0.12
+				resistance_activity = -0.05
+				police_cost_multiplier_modifier = 0.05
+				ct_effectiveness_modifier = 0.15
+			}
+			ai_will_do = {
+				factor = 300
+			}
+		}
+		ENG_mvd_idea1 = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_mvd_idea1"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = gb_police_services
+			visible = {
+				has_completed_focus = ENG_expand_police_headquarters
+			}
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				corruption_cost_factor = -0.2
+				stability_factor = 0.1
+				encryption_factor = 0.1
+				resistance_damage_to_garrison = -0.15
+				resistance_activity = -0.07
+				police_cost_multiplier_modifier = 0.1
+				ct_effectiveness_modifier = 0.17
+			}
+			ai_will_do = {
+				factor = 300
+			}
+		}
+		#UK - Specialist Firearms Command
+		ENG_so19_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_so19_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = so19_services
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			modifier = {
+				corruption_cost_factor = -0.05
+				stability_factor = 0.05
+				foreign_influence_defense_modifier = 0.03
+				resistance_activity = -0.12
+				police_cost_multiplier_modifier = 0.05
+				ct_effectiveness_modifier = 0.03
+			}
+			ai_will_do = {
+				factor = 100
+			}
+		}
+		#UK - Government Communications Headquarters
+		ENG_gchq_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_gchq_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = gchq_services
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			visible = {
+				has_completed_focus = ENG_strict_oversight_gchq
+			}
+			modifier = {
+				political_power_factor = -0.02
+				intel_network_gain_factor = 0.10
+				root_out_resistance_effectiveness_factor = 0.05
+				police_cost_multiplier_modifier = 0.05
+				ct_effectiveness_modifier = 0.1
+			}
+			ai_will_do = {
+				factor = 100
+				modifier = {
+					add = 999
+					has_country_leader = {
+						name = "Ed Miliband"
+						ruling_only = yes
+					}
+				}
+			}
+		}
+		#UK - National Guard
+		ENG_nat_guard_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_nat_guard_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = ideas_national_guard_services
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			visible = {
+				has_completed_focus = ENG_create_national_guard
+			}
+			modifier = {
+				corruption_cost_factor = -0.05
+				stability_factor = 0.05
+				foreign_influence_defense_modifier = 0.03
+				police_cost_multiplier_modifier = 0.04
+				ct_effectiveness_modifier = 0.03
+			}
+			ai_will_do = {
+				factor = 100
+			}
+		}
+		#UK - Council for Countering Online Disinformation
+		ENG_ccod_idea = {
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea ENG_ccod_idea"
+				set_temp_variable = { percent_change = 0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			cost = 100
+			allowed = { original_tag = ENG }
+			picture = ideas_ccod_services
+			on_remove = {
+				set_temp_variable = { percent_change = -0.25 }
+				change_domestic_influence_percentage = yes
+			}
+			visible = {
+				has_completed_focus = ENG_create_anti_disinformation
+			}
+			modifier = {
+				political_power_factor = 0.05
+				encryption_factor = 0.12
+				foreign_influence_defense_modifier = 0.1
+				drift_defence_factor = 0.03
+				bureaucracy_cost_multiplier_modifier = 0.05
+			}
+			ai_will_do = {
+				factor = 100
+			}
+		}
+
 		#Ministry of Defense 
 		SYR_mof_idea = {
 			on_add = {
@@ -5950,150 +6747,6 @@ ideas = {
         		army_leader_cost_factor = -0.10
        	 		experience_gain_army_unit_factor = 0.05
 				ct_effectiveness_modifier = 0.1
-			}
-		}
-		#KNB
-		KAZ_knb_idea = {
-			name = KAZ_knb_idea
-			on_add = {
-				log = "[GetDateText]: [Root.GetName]: add idea KAZ_knb_idea"
-				set_temp_variable = { percent_change = 0.3 }
-				change_domestic_influence_percentage = yes
-			}
-			cost = 100
-			level = 1
-			allowed_civil_war = { always = yes }
-			available = {
-				original_tag = KAZ
-			}
-			allowed = { 
-				original_tag = KAZ
-			}
-			visible = {
-				NOT = {
-					has_completed_focus = KAZ_naz_knb_president
-				}
-			}
-			 
-			picture = services_russia_fsb_idea
-			on_remove = {
-				set_temp_variable = { percent_change = -0.3 }
-				change_domestic_influence_percentage = yes
-			}
-			modifier = {
-				intelligence_agency_defense = 0.20
-				encryption_factor = 0.15
-				foreign_influence_defense_modifier = 0.10
-				ct_effectiveness_modifier = 0.2
-			}
-			ai_will_do = {
-				factor = 500
-			}
-		}
-		#KNB
-		KAZ_knb_idea2 = {
-			name = KAZ_knb_idea
-			on_add = {
-				log = "[GetDateText]: [Root.GetName]: add idea KAZ_knb_idea2"
-				set_temp_variable = { percent_change = 0.3 }
-				change_domestic_influence_percentage = yes
-			}
-			cost = 100
-			level = 1
-			name = KAZ_knb_idea2
-			available = {
-				original_tag = KAZ
-			}
-			allowed = { 
-				original_tag = KAZ
-			}
-			visible = {
-				has_completed_focus = KAZ_naz_knb_president
-			}
-			 
-			allowed_civil_war = { always = yes }
-			picture = services_russia_fsb_idea
-			on_remove = {
-				set_temp_variable = { percent_change = -0.3 }
-				change_domestic_influence_percentage = yes
-			}
-			modifier = {
-				intelligence_agency_defense = 0.30
-				encryption_factor = 0.25
-				foreign_influence_defense_modifier = 0.20
-				ct_effectiveness_modifier = 0.3
-			}
-			ai_will_do = {
-				factor = 500
-			}
-		}
-		# KNG
-		KAZ_kng_idea = {
-			on_add = {
-				log = "[GetDateText]: [Root.GetName]: add idea KAZ_kng_idea"
-				set_temp_variable = { percent_change = 0.3 }
-				change_domestic_influence_percentage = yes
-			}
-			cost = 100
-			level = 1
-			name = KAZ_kng_idea
-			available = {
-				original_tag = KAZ
-			}
-			allowed = {
-				original_tag = KAZ
-			}
-			visible = {
-				has_completed_focus = KAZ_naz_create_nac
-			}
-			
-			picture = services_russia_rosgvardia_idea
-			on_remove = {
-				set_temp_variable = { percent_change = -0.3 }
-				change_domestic_influence_percentage = yes
-			}
-			modifier = {
-				root_out_resistance_effectiveness_factor = 0.15
-				foreign_subversive_activites = -0.15
-				police_cost_multiplier_modifier = 0.05
-				fascism_drift = -0.01
-				army_core_defence_factor = 0.03
-				war_support_factor = 0.01
-				ct_effectiveness_modifier = 0.15
-			}
-			ai_will_do = {
-				factor = 250
-			}
-		}
-		#Anti-Corruption dep - NAZ
-		KAZ_anticorp_idea = {
-			on_add = {
-				log = "[GetDateText]: [Root.GetName]: add idea KAZ_anticorp_idea"
-				set_temp_variable = { percent_change = 0.3 }
-				change_domestic_influence_percentage = yes
-			}
-			cost = 100
-			level = 1
-			allowed = { original_tag = KAZ }
-			visible = {
-				has_completed_focus = KAZ_naz_anticorruption
-			}
-			available = {
-				original_tag = KAZ
-			}
-			picture = servive_bbk
-			on_remove = {
-				set_temp_variable = { percent_change = -0.3 }
-				change_domestic_influence_percentage = yes
-			}
-			modifier = {
-				intelligence_agency_defense = 0.1
-				corruption_cost_factor = -0.15
-				political_power_factor = -0.03
-				bureaucracy_cost_multiplier_modifier = 0.05
-			}
-			ai_will_do = {
-				factor = 500
 			}
 		}
 	}
