@@ -1,0 +1,402 @@
+ENG_british_unionism_calculate = {
+    SCO = {
+        set_variable = { level_of_nationalism = 100 }
+        subtract_from_variable = { level_of_nationalism = level_of_unionism }
+        clamp_variable = { var = level_of_unionism min = 0 max = 100 }
+    }
+    WAS = {
+        set_variable = { level_of_nationalism = 100 }
+        subtract_from_variable = { level_of_nationalism = level_of_unionism }
+        clamp_variable = { var = level_of_unionism min = 0 max = 100 }
+    }
+    IRE = {
+        set_variable = { level_of_nationalism = 100 }
+        subtract_from_variable = { level_of_nationalism = level_of_unionism }
+        clamp_variable = { var = level_of_unionism min = 0 max = 100 }
+    }
+    NIR = {
+        set_variable = { level_of_nationalism = 100 }
+        subtract_from_variable = { level_of_nationalism = level_of_unionism }
+        clamp_variable = { var = level_of_unionism min = 0 max = 100 }
+    }
+    set_variable = { general_level_of_unionism = 0 }
+
+    set_variable = { ENG_controlled_countries = 0 }
+
+    set_temp_variable = { scotish_unionism = SCO.level_of_unionism }
+    if = {
+        limit = {
+            OR = {
+				SCO = {
+					is_subject_of = ENG
+				}
+				AND = {
+					1194 = {
+						is_owned_and_controlled_by = ENG
+					}
+					9 = {
+						is_owned_and_controlled_by = ENG
+					}
+					437 = {
+						is_owned_and_controlled_by = ENG
+					}
+					1194 = {
+						is_owned_and_controlled_by = ENG
+					}
+					1195 = {
+						is_owned_and_controlled_by = ENG
+					}
+					1196 = {
+						is_owned_and_controlled_by = ENG
+					}
+					1194 = {
+						is_owned_and_controlled_by = ENG
+					}
+					1190 = {
+						is_owned_and_controlled_by = ENG
+					}
+					8 = {
+						is_owned_and_controlled_by = ENG
+					}
+				}
+			}
+        }
+        add_to_variable = { ENG_controlled_countries = 1 }
+        add_to_variable = { general_level_of_unionism = scotish_unionism }
+    }
+
+    set_temp_variable = { wales_unionism = WAS.level_of_unionism }
+    if = {
+        limit = {
+            OR = {
+                WAS = {
+                    is_subject_of = ENG
+                }
+                AND = {
+                    1192 = {
+                        is_owned_and_controlled_by = ENG
+                    }
+                    16 = {
+                        is_owned_and_controlled_by = ENG
+                    }
+                }
+            }
+        }
+        add_to_variable = { ENG_controlled_countries = 1 }
+        add_to_variable = { general_level_of_unionism = wales_unionism }
+    }
+
+    set_temp_variable = { northern_ireland_unionism = NIR.level_of_unionism }
+    if = {
+        limit = {
+            OR = {
+				NIR = {
+					is_subject_of = ENG
+				}
+				17 = {
+					is_owned_and_controlled_by = ENG
+				}
+			}
+        }
+        add_to_variable = { ENG_controlled_countries = 1 }
+        add_to_variable = { general_level_of_unionism = northern_ireland_unionism }
+    }
+
+    set_temp_variable = { ireland_unionism = IRE.level_of_unionism }
+    if = {
+        limit = {
+            OR = {
+				IRE = {
+					is_subject_of = ENG
+				}
+				AND = {
+					28 = {
+						is_owned_and_controlled_by = ENG
+					}
+					27 = {
+						is_owned_and_controlled_by = ENG
+					}
+					29 = {
+						is_owned_and_controlled_by = ENG
+					}
+				}
+			}
+        }
+        add_to_variable = { ENG_controlled_countries = 1 }
+        add_to_variable = { general_level_of_unionism = ireland_unionism }
+    }
+    if = {
+        limit = { check_variable = { ENG_controlled_countries = 4 } }
+        divide_variable = { general_level_of_unionism = 4 }
+    }
+    if = {
+        limit = { check_variable = { ENG_controlled_countries = 3 } }
+        divide_variable = { general_level_of_unionism = 3 }
+    }
+    if = {
+        limit = { check_variable = { ENG_controlled_countries = 2 } }
+        divide_variable = { general_level_of_unionism = 2 }
+    }
+
+    set_variable = { general_level_of_nationalism = 100 }
+    subtract_from_variable = { general_level_of_nationalism = general_level_of_unionism }
+}
+ENG_british_unionism_change = {
+    add_to_variable = { level_of_unionism = level_of_unionism_change }
+    clamp_variable = { var = level_of_unionism min = 0 max = 100 }
+    custom_effect_tooltip = level_of_unionism_change_tt
+}
+ENG_british_unionism_monthly = {
+    set_variable = { base_unionism_change = -2.5 }
+    set_variable = { unionism_from_stability = 0 }
+    set_variable = { unionism_from_modifiers = 0 }
+    if = {
+        limit = { ENG = {has_stability > 0.99} }
+        add_to_variable = { unionism_from_stability = 0.3 }
+    }
+    if = {
+        limit = { ENG = {has_stability < 0.75 has_stability > 0.5} }
+        add_to_variable = { unionism_from_stability = -0.3 }
+    }
+    if = {
+        limit = { ENG = {has_stability < 0.5 has_stability > 0.25} }
+        add_to_variable = { unionism_from_stability = -0.5 }
+    }
+    if = {
+        limit = { ENG = {has_stability < 0.25 has_stability > 0.15} }
+        add_to_variable = { unionism_from_stability = -0.7 }
+    }
+    if = {
+        limit = { ENG = {has_stability < 0.15 has_stability > 0.05} }
+        add_to_variable = { unionism_from_stability = -1 }
+    }
+    if = {
+        limit = { ENG = {has_stability < 0.05} }
+        add_to_variable = { unionism_from_stability = -1.5 }
+    }
+    add_to_variable = { unionism_from_modifiers = modifier@unionism_from_modifiers }
+    for_each_loop = {
+        array = owned_controlled_states
+        value = v
+        var:v = { add_to_variable = { PREV.unionism_from_modifiers =  modifier@unionism_from_modifiers } }
+    }
+    add_to_variable = { base_unionism_change = unionism_from_stability }
+    add_to_variable = { base_unionism_change = unionism_from_modifiers }
+
+}
+
+ENG_parlament_support_calculate = {
+    set_variable = { eng_lords_support_monthly = -0.5 }
+    add_to_variable = { eng_lords_support_monthly = modifier@eng_lords_support_modifier }
+    set_variable = { eng_commons_support_monthly = -1 }
+    add_to_variable = { eng_commons_support_monthly = modifier@eng_commons_support_modifier }
+    set_variable = { eng_backbenchers_support_monthly = 0 }
+    add_to_variable = { eng_backbenchers_support_monthly = modifier@eng_backbenchers_support_modifier }
+
+    if = {
+        limit = { has_idea = ENG_royal_parliament }
+        add_to_variable = { eng_house_of_lords_sup = eng_lords_support_monthly }
+        add_to_variable = { eng_house_of_commons_sup = eng_commons_support_monthly }
+        add_to_variable = { eng_backbenchers_sup = eng_backbenchers_support_monthly }
+    }
+}
+ENG_lords_support_change = {
+    add_to_variable = { eng_house_of_lords_sup = eng_house_of_lords_sup_change }
+    clamp_variable = { var = eng_house_of_lords_sup min = 0 max = 100 }
+    custom_effect_tooltip = lords_support_change_tt
+}
+ENG_house_of_commons_support_change = {
+    add_to_variable = { eng_house_of_commons_sup = eng_house_of_commons_sup_change }
+    clamp_variable = { var = eng_house_of_commons_sup min = 0 max = 100 }
+    custom_effect_tooltip = lords_house_of_commons_change_tt
+}
+ENG_backbenchers_support_change = {
+    add_to_variable = { eng_backbenchers_sup = eng_backbenchers_sup_change }
+    clamp_variable = { var = eng_backbenchers_sup min = 0 max = 100 }
+    custom_effect_tooltip = backbenchers_support_change_tt
+}
+ENG_voting_days_calculate = {
+    set_variable = { ENG_vote_days_var = 130 }
+    if = {
+        limit = {
+            check_variable = { eng_house_of_lords_sup > 55 }
+        }
+        subtract_from_variable = { ENG_vote_days_var = eng_house_of_lords_sup }
+    }
+    if = {
+        limit = {
+           check_variable = { eng_house_of_lords_sup < 56 }
+       }
+        set_temp_variable = { ENG_vote_days_var_temp = 100 }
+        subtract_from_temp_variable = { ENG_vote_days_var_temp = eng_house_of_lords_sup }
+        add_to_variable = { ENG_vote_days_var = ENG_vote_days_var_temp }
+    }
+}
+ENG_voting_chance_calculate = {
+    set_variable = { ENG_vote_chance_var = eng_vote_chance_temp }
+    set_temp_variable = { ENG_vote_backbenchers_chance_var = eng_backbenchers_sup }
+    divide_temp_variable = { ENG_vote_backbenchers_chance_var = 2 }
+    set_temp_variable = { ENG_vote_house_of_commons_chance_var = eng_house_of_commons_sup }
+    divide_temp_variable = { ENG_vote_house_of_commons_chance_var = 2 }
+    add_to_variable = { ENG_vote_chance_var = ENG_vote_backbenchers_chance_var }
+    add_to_variable = { ENG_vote_chance_var = ENG_vote_house_of_commons_chance_var }
+    set_variable = { ENG_chance_of_fail = 100 }
+    subtract_from_variable = { ENG_chance_of_fail = ENG_vote_chance_var }
+    clamp_variable = { var = ENG_vote_chance_var max = 100 }
+}
+ENG_bills_update = {
+    if = {
+        limit = { is_ai = no }
+        if = {
+            limit = {
+                NOT = {
+                    has_country_leader = {
+                        name = "Tony Blair"
+                        ruling_only = yes
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    is_in_array = {
+                        array = ROOT.temp_british_bill_list
+                        value = 3
+                    }
+                }
+                remove_from_array = {
+                    array = ROOT.temp_british_bill_list
+                    value = 3
+                }
+            }
+        }
+        if = {
+            limit = {
+                NOT = {
+                    has_country_leader = {
+                        name = "Gordon Brown"
+                        ruling_only = yes
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    is_in_array = {
+                        array = ROOT.temp_british_bill_list
+                        value = 4
+                    }
+                }
+                remove_from_array = {
+                    array = ROOT.temp_british_bill_list
+                    value = 4
+                }
+            }
+        }
+        if = {
+            limit = {
+                NOT = {
+                    has_country_leader = {
+                        name = "Gordon Brown"
+                        ruling_only = yes
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    is_in_array = {
+                        array = ROOT.temp_british_bill_list
+                        value = 5
+                    }
+                }
+                remove_from_array = {
+                    array = ROOT.temp_british_bill_list
+                    value = 5
+                }
+            }
+        }
+        if = {
+            limit = {
+                western_social_democrats_are_not_in_power = yes
+            }
+            if = {
+                limit = {
+                    is_in_array = {
+                        array = ROOT.temp_british_bill_list
+                        value = 2
+                    }
+                }
+                remove_from_array = {
+                    array = ROOT.temp_british_bill_list
+                    value = 2
+                }
+            }
+        }
+    }
+}
+ENG_parliament_random = {
+    if = {
+        limit = {
+           has_idea = ENG_royal_parliament
+        }
+		add_to_variable = { ENG_event_counter_parliament = 1 }
+		if = {
+			limit = { check_variable = { ENG_event_counter_parliament > 5 } }
+			set_variable = { ENG_event_counter_parliament = 0 }
+			random_list = {
+				10 = {
+                    add_to_variable = { ENG_event_counter_parliament = 1 }
+                }
+                20 = {
+                    random_list = {
+                        25 = {
+                            if = {
+                                limit = { 
+                                    check_variable = { eng_house_of_lords_sup < 50 } 
+                                    NOT = {
+                                        OR = {
+                                            has_completed_focus = ENG_abolish_house_lords_2
+                                        }
+                                    }
+                                }
+                                country_event = britain_parlament.1
+                            }
+                            else = {
+                                add_to_variable = { ENG_event_counter_parliament = 1 }
+                            }
+                        }
+                        25 = {
+                            if = {
+                                limit = { check_variable = { eng_backbenchers_sup < 50 } }
+                                country_event = britain_parlament.2
+                            }
+                            else = {
+                                add_to_variable = { ENG_event_counter_parliament = 1 }
+                            }
+                        }
+                        25 = {
+                            if = {
+                                limit = { check_variable = { eng_house_of_commons_sup < 50 } }
+                                country_event = britain_parlament.3
+                            }
+                            else = {
+                                add_to_variable = { ENG_event_counter_parliament = 1 }
+                            }
+                        }
+                    }
+                }
+                70 = {
+                    random_list = {
+                        25 = {
+                            country_event = britain_parlament.1
+                        }
+                        25 = {
+                            country_event = britain_parlament.2
+                        }
+                        25 = {
+                            country_event = britain_parlament.3
+                        }
+                    }
+                }
+			}
+		}
+    }
+}
