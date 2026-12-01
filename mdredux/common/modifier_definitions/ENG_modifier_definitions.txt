@@ -1,0 +1,25 @@
+#By APOSTOL
+eng_lords_support_modifier = {
+	color_type = good
+	value_type = number
+	precision = 2
+	category = country
+}
+eng_commons_support_modifier = {
+	color_type = good
+	value_type = number
+	precision = 2
+	category = country
+}
+eng_backbenchers_support_modifier = {
+	color_type = good
+	value_type = number
+	precision = 2
+	category = country
+}
+unionism_from_modifiers = {
+	color_type = good
+	value_type = number
+	precision = 2
+	category = country
+}
