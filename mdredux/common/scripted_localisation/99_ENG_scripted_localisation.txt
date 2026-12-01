@@ -207,6 +207,12 @@ defined_text = {
 		}
 		localization_key = british_bill_22_loc_key
 	}
+	text = {
+		trigger = {
+			check_variable = { british_bill_selected = 23 }
+		}
+		localization_key = british_bill_23_loc_key
+	}
 }
 defined_text = {
 	name = british_selected_bill_loc
@@ -348,6 +354,12 @@ defined_text = {
 		}
 		localization_key = british_bill_22_loc_key
 	}
+	text = {
+		trigger = {
+			check_variable = { british_bill_selected = 23 }
+		}
+		localization_key = british_bill_23_loc_key
+	}
 }
 defined_text = {
 	name = british_bill_loc
@@ -488,6 +500,12 @@ defined_text = {
 			check_variable = {temp_british_bill_list^i = 22 }
 		}
 		localization_key = british_bill_22_loc_key
+	}
+	text = {
+		trigger = {
+			check_variable = {temp_british_bill_list^i = 23 }
+		}
+		localization_key = british_bill_23_loc_key
 	}
 }
 defined_text = {

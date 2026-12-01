@@ -1,0 +1,129 @@
+defined_text = {
+	name = unionism_selected_country_loc
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 0 }
+		}
+		localization_key = unionism_selected_country_loc1
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 1 }
+		}
+		localization_key = unionism_selected_country_loc2
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 2 }
+		}
+		localization_key = unionism_selected_country_loc3
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 3 }
+		}
+		localization_key = unionism_selected_country_loc4
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 4 }
+		}
+		localization_key = unionism_selected_country_loc5
+	}
+}
+defined_text = {
+	name = unionism_level_loc
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 0 }
+		}
+		localization_key = unionism_level_loc1
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 1 }
+		}
+		localization_key = unionism_level_loc2
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 2 }
+		}
+		localization_key = unionism_level_loc3
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 3 }
+		}
+		localization_key = unionism_level_loc4
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 4 }
+		}
+		localization_key = unionism_level_loc5
+	}
+}
+defined_text = {
+	name = nationalism_level_loc
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 0 }
+		}
+		localization_key = nationalism_level_loc1
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 1 }
+		}
+		localization_key = nationalism_level_loc2
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 2 }
+		}
+		localization_key = nationalism_level_loc3
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 3 }
+		}
+		localization_key = nationalism_level_loc4
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 4 }
+		}
+		localization_key = nationalism_level_loc5
+	}
+}
+defined_text = {
+	name = unionism_level_text
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 0 }
+		}
+		localization_key = unionism_level_text_loc
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var > 0 }
+		}
+		localization_key = unionism_level_text_loc1
+	}
+}
+defined_text = {
+	name = nationalism_level_text
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var = 0 }
+		}
+		localization_key = nationalism_level_text_loc
+	}
+	text = { 
+		trigger = {
+			check_variable = { unionism_country_decisions_var > 0 }
+		}
+		localization_key = nationalism_level_text_loc1
+	}
+}
