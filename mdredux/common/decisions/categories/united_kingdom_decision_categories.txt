@@ -1,0 +1,25 @@
+ENG_british_unionism = {
+	icon = GFX_ENG_unionism_decision_category
+	visible_when_empty = yes
+	scripted_gui = britih_unionism_gui
+	allowed = { original_tag = ENG }
+	priority = 200
+}
+ENG_policy_category = {
+	icon = GFX_ENG_unionism_decision_category
+	visible_when_empty = yes
+	allowed = { original_tag = ENG }
+	priority = 250
+}
+ENG_economy_category = {
+	icon = GFX_ENG_economy_decision_category
+	visible_when_empty = yes
+	allowed = { original_tag = ENG }
+	priority = 240
+}
+ENG_foreign_policy_category = {
+	icon = GFX_ENG_unionism_decision_category
+	visible_when_empty = yes
+	allowed = { original_tag = ENG }
+	priority = 260
+}
