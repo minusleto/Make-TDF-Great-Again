@@ -9,6 +9,8 @@ limits: "Not exhaustive; historical claims are not independently fact-checked; r
 
 **Срез:** 2026-11-24, `main` @ `26a6d8c`. **Основной файл:** [United Kingdom_Focus_Tree.txt](https://github.com/minusleto/Make-TDF-Great-Again/blob/26a6d8ca1f21fdaabbe7ca1c9294401727c1c165/mdredux/common/national_focus/United%20Kingdom_Focus_Tree.txt). Уверенность высокая для наличия указанных ID, средняя для редакторской интерпретации. Исторические утверждения отдельно не фактчекались.
 
+**Навигация по файлам Британии:** [`skills/eng-router/SKILL.md`](../../../eng-router/SKILL.md): карта файлов и команды поиска без чтения файлов целиком.
+
 ## Контекст уже имеющегося контента
 
 - **Партийные и премьерские маршруты:** дерево выделяет ветви, связанные с Блэром, консерваторами и либерал-демократами; ориентиры — [ENG_blair_prem](https://github.com/minusleto/Make-TDF-Great-Again/blob/26a6d8ca1f21fdaabbe7ca1c9294401727c1c165/mdredux/common/national_focus/United%20Kingdom_Focus_Tree.txt#L65), [ENG_triumph_conservative_party](https://github.com/minusleto/Make-TDF-Great-Again/blob/26a6d8ca1f21fdaabbe7ca1c9294401727c1c165/mdredux/common/national_focus/United%20Kingdom_Focus_Tree.txt#L8888) и shortcut `ENG_libdem_tree` (строка 24).

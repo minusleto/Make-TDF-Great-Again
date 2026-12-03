@@ -7,6 +7,7 @@
 ## Состав
 
 - `tdf-country-content/` — основной скилл: `SKILL.md`, справочники `references/`, статический аудитор и тесты в `scripts/` и `tests/`.
+- `eng-router/` — маршрутизатор по британскому контенту (ENG, ветка `greatbritain`): карта файлов, CLI `scripts/eng_nav.py` + пакет `scripts/eng_nav_lib/` (индекс строится на лету; команда `lint` — повторяемые проверки), `references/branches.md`, `references/workflows.md`, тесты. Узкие скиллы, на которые он ведёт: `eng-focus-tree/`, `eng-events/`, `eng-ideas-decisions/`, `eng-systems/`.
 - `hoi4-nested-national-spirits/` — узкий дополнительный скилл для составных национальных духов (подключается из маршрутизации `SKILL.md`).
 - [`../docs/research/`](../docs/research/README.md) — проектные аудиты и фактчеки.
 
@@ -16,6 +17,7 @@
 |---|---|---|
 | `../AGENTS.md` | Правила работы с репозиторием | Всегда |
 | `tdf-country-content/SKILL.md` | Контракт + маршрутизация | При любой задаче с контентом страны |
+| `eng-router/SKILL.md` | Маршрутизация по британским файлам (≈450k токенов, целиком не читать) | При любой задаче с контентом Британии (ENG) |
 | `tdf-country-content/references/README.md` | Карта источников правды, статусы положений, граница ERROR/WARN | Только при конфликте правил |
 
 ## Устройство аудитора

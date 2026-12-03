@@ -28,6 +28,7 @@ description: 'Required workflow and reference routing for designing, editing and
 | Структура страны и обзор её систем | `references/country-structure.md` | ≈5k | обзор, не для точечной правки |
 | Контекст страны и уже использованные темы | `references/countries/README.md` | ≈1.5k | затем один `countries/<tag>.md` ≈1.5k |
 | Любая работа с Казахстаном | `references/kazakhstan-maintenance.md` | ≈15k | большой: читать по разделам; дополнительно |
+| Любая работа с Британией (ENG; также SCO/WAS/NIR), ветка `greatbritain`: найти фокус, событие, идею, решение, локализацию, механику | `../eng-router/SKILL.md` | ≈2k | сначала он: файлы ENG ≈450k токенов, целиком не читать; затем узкие скиллы `eng-*` |
 | Внешние и неразрешённые ID | `../../docs/research/external-dependencies.md` | ≈2k |  |
 | Конфликт правил, статус положения ([REQUIRED]/[RECOMMENDED]/…), граница ERROR/WARN | `references/README.md` | ≈4k | только при конфликте |
 
