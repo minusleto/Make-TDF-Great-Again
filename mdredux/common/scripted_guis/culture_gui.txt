@@ -1,0 +1,10 @@
+scripted_gui = {
+    Culture_window = {
+		context_type = player_context
+		parent_window_token = politics_tab
+		window_name = "Culture_window"
+
+		ai_enabled = { always = no }
+
+	}
+}

@@ -1,0 +1,35 @@
+culture_influence_scripted_effects = {
+	set_temp_variable = {
+		culture_infuence_temp = {
+			value = var:tag_index.culture_gain_own
+			multiply = {
+				value = 1
+				subtract = modifier@culture_defence_modifier
+			}
+			subtract = culture_gain_own
+			multiply = 0.001
+		}
+	}
+    if = {
+        limit = {
+            is_in_array = { related_cultures_array = tag_index }
+        }
+        add_to_temp_variable = { culture_infuence_temp = 0.1 }
+    }
+	if = {
+		limit = { has_country_flag = culture_agreement@tag_index }
+        add_to_temp_variable = { culture_infuence_temp = 0.05 }
+	}
+    clamp_temp_variable = { var = culture_infuence_temp min = -0.5 max = 0.5 }
+    add_to_temp_variable = { influence_change = culture_infuence_temp }
+}
+add_culture = {
+	custom_effect_tooltip = add_culture_tt
+	add_to_variable = { culture = culture_to_add_temp }
+    clamp_variable = { var = culture min = 0 max = 5000 }
+}
+add_relative_culture = {
+	custom_effect_tooltip = add_relative_culture_tt
+	add_to_array = { related_cultures_array = relative_culture_temp }
+	var:relative_culture_temp = { add_to_array = { related_cultures_array = PREV } }
+}

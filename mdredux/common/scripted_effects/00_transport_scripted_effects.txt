@@ -1,0 +1,841 @@
+count_auto_demand_level = {
+    set_variable = { auto_demand = 100 }
+    if = {
+        limit = { infrastructure > 0 }
+        multiply_variable = { auto_demand = building_level@infrastructure }
+    }
+    if = {
+        limit = { has_state_category = state_01 }
+        multiply_variable = { auto_demand = 1.1 }
+    }
+    if = {
+        limit = { has_state_category = state_02 }
+        multiply_variable = { auto_demand = 1.2 }
+    }
+    if = {
+        limit = { has_state_category = state_03 }
+        multiply_variable = { auto_demand = 1.3 }
+    }
+    if = {
+        limit = { has_state_category = state_04 }
+        multiply_variable = { auto_demand = 1.4 }
+    }
+    if = {
+        limit = { has_state_category = state_05 }
+        multiply_variable = { auto_demand = 1.5 }
+    }
+    if = {
+        limit = { has_state_category = state_06 }
+        multiply_variable = { auto_demand = 1.6 }
+    }
+    if = {
+        limit = { has_state_category = state_07 }
+        multiply_variable = { auto_demand = 1.7 }
+    }
+    if = {
+        limit = { has_state_category = state_08 }
+        multiply_variable = { auto_demand = 1.8 }
+    }
+    if = {
+        limit = { has_state_category = state_09 }
+        multiply_variable = { auto_demand = 1.9 }
+    }
+    if = {
+        limit = { has_state_category = state_10 }
+        multiply_variable = { auto_demand = 2 }
+    }
+    if = {
+        limit = { has_state_category = state_11 }
+        multiply_variable = { auto_demand = 2.1 }
+    }
+    if = {
+        limit = { has_state_category = state_12 }
+        multiply_variable = { auto_demand = 2.2 }
+    }
+    if = {
+        limit = { has_state_category = state_13 }
+        multiply_variable = { auto_demand = 2.3 }
+    }
+    if = {
+        limit = { has_state_category = state_14 }
+        multiply_variable = { auto_demand = 2.4 }
+    }
+    if = {
+        limit = { has_state_category = state_15 }
+        multiply_variable = { auto_demand = 2.5 }
+    }
+    if = {
+        limit = { has_state_category = state_16 }
+        multiply_variable = { auto_demand = 2.6 }
+    }
+    if = {
+        limit = { has_state_category = state_17 }
+        multiply_variable = { auto_demand = 2.7 }
+    }
+    if = {
+        limit = { has_state_category = state_18 }
+        multiply_variable = { auto_demand = 2.8 }
+    }
+    round_variable = auto_demand
+}
+count_trains_demand_level = {
+    set_variable = { trains_demand = 0 }
+	if = { limit = { has_railway_level = { state = current_state level = 2 } }
+		add_to_variable = { trains_demand = 20 }
+	}
+	else_if = { limit = { has_railway_level = { state = current_state level = 3 } }
+		add_to_variable = { trains_demand = 30 }
+	}
+	else_if = { limit = { has_railway_level = { state = current_state level = 4 } }
+		add_to_variable = { trains_demand = 40 }
+	}
+	else_if = { limit = { has_railway_level = { state = current_state level = 5 } }
+		add_to_variable = { trains_demand = 50 }
+	}
+	else_if = { limit = { has_railway_level = { state = current_state level = 6 } }
+		add_to_variable = { trains_demand = 60 }
+	}
+    if = {
+        limit = { has_dynamic_modifier = Underground_modifier }
+		add_to_variable = { trains_demand = 1000 }
+    }
+    if = {
+        limit = { has_state_category = state_01 }
+        multiply_variable = { trains_demand = 1.1 }
+    }
+    if = {
+        limit = { has_state_category = state_02 }
+        multiply_variable = { trains_demand = 1.2 }
+    }
+    if = {
+        limit = { has_state_category = state_03 }
+        multiply_variable = { trains_demand = 1.3 }
+    }
+    if = {
+        limit = { has_state_category = state_04 }
+        multiply_variable = { trains_demand = 1.4 }
+    }
+    if = {
+        limit = { has_state_category = state_05 }
+        multiply_variable = { trains_demand = 1.5 }
+    }
+    if = {
+        limit = { has_state_category = state_06 }
+        multiply_variable = { trains_demand = 1.6 }
+    }
+    if = {
+        limit = { has_state_category = state_07 }
+        multiply_variable = { trains_demand = 1.7 }
+    }
+    if = {
+        limit = { has_state_category = state_08 }
+        multiply_variable = { trains_demand = 1.8 }
+    }
+    if = {
+        limit = { has_state_category = state_09 }
+        multiply_variable = { trains_demand = 1.9 }
+    }
+    if = {
+        limit = { has_state_category = state_10 }
+        multiply_variable = { trains_demand = 2 }
+    }
+    if = {
+        limit = { has_state_category = state_11 }
+        multiply_variable = { trains_demand = 2.1 }
+    }
+    if = {
+        limit = { has_state_category = state_12 }
+        multiply_variable = { trains_demand = 2.2 }
+    }
+    if = {
+        limit = { has_state_category = state_13 }
+        multiply_variable = { trains_demand = 2.3 }
+    }
+    if = {
+        limit = { has_state_category = state_14 }
+        multiply_variable = { trains_demand = 2.4 }
+    }
+    if = {
+        limit = { has_state_category = state_15 }
+        multiply_variable = { trains_demand = 2.5 }
+    }
+    if = {
+        limit = { has_state_category = state_16 }
+        multiply_variable = { trains_demand = 2.6 }
+    }
+    if = {
+        limit = { has_state_category = state_17 }
+        multiply_variable = { trains_demand = 2.7 }
+    }
+    if = {
+        limit = { has_state_category = state_18 }
+        multiply_variable = { trains_demand = 2.8 }
+    }
+    round_variable = trains_demand
+}
+count_planes_demand_level = {
+    set_variable = { planes_demand = 0 }
+    if = {
+        limit = { air_base > 0 }
+        set_variable = {
+            planes_demand = {
+                value = 50
+                multiply = building_level@air_base
+            }
+        }
+    }
+    if = {
+        limit = { has_state_category = state_01 }
+        multiply_variable = { planes_demand = 1.1 }
+    }
+    if = {
+        limit = { has_state_category = state_02 }
+        multiply_variable = { planes_demand = 1.2 }
+    }
+    if = {
+        limit = { has_state_category = state_03 }
+        multiply_variable = { planes_demand = 1.3 }
+    }
+    if = {
+        limit = { has_state_category = state_04 }
+        multiply_variable = { planes_demand = 1.4 }
+    }
+    if = {
+        limit = { has_state_category = state_05 }
+        multiply_variable = { planes_demand = 1.5 }
+    }
+    if = {
+        limit = { has_state_category = state_06 }
+        multiply_variable = { planes_demand = 1.6 }
+    }
+    if = {
+        limit = { has_state_category = state_07 }
+        multiply_variable = { planes_demand = 1.7 }
+    }
+    if = {
+        limit = { has_state_category = state_08 }
+        multiply_variable = { planes_demand = 1.8 }
+    }
+    if = {
+        limit = { has_state_category = state_09 }
+        multiply_variable = { planes_demand = 1.9 }
+    }
+    if = {
+        limit = { has_state_category = state_10 }
+        multiply_variable = { planes_demand = 2 }
+    }
+    if = {
+        limit = { has_state_category = state_11 }
+        multiply_variable = { planes_demand = 2.1 }
+    }
+    if = {
+        limit = { has_state_category = state_12 }
+        multiply_variable = { planes_demand = 2.2 }
+    }
+    if = {
+        limit = { has_state_category = state_13 }
+        multiply_variable = { planes_demand = 2.3 }
+    }
+    if = {
+        limit = { has_state_category = state_14 }
+        multiply_variable = { planes_demand = 2.4 }
+    }
+    if = {
+        limit = { has_state_category = state_15 }
+        multiply_variable = { planes_demand = 2.5 }
+    }
+    if = {
+        limit = { has_state_category = state_16 }
+        multiply_variable = { planes_demand = 2.6 }
+    }
+    if = {
+        limit = { has_state_category = state_17 }
+        multiply_variable = { planes_demand = 2.7 }
+    }
+    if = {
+        limit = { has_state_category = state_18 }
+        multiply_variable = { planes_demand = 2.8 }
+    }
+    round_variable = planes_demand
+}
+count_ships_demand_level = {
+    set_variable = { ships_demand = 0 }
+	if = {
+		limit = {
+			any_province_building_level = {
+    			building = naval_base
+    			level > 0
+			}
+			NOT = {
+				any_province_building_level = {
+    				building = naval_base
+    				level < 2
+				}
+			}
+		}
+		add_to_variable = { ships_demand = 10 }
+	}
+	else_if = {
+		limit = {
+			any_province_building_level = {
+    			building = naval_base
+    			level > 1
+			}
+			NOT = {
+				any_province_building_level = {
+    				building = naval_base
+    				level < 3
+				}
+			}
+		}
+		add_to_variable = { ships_demand = 20 }
+	}
+	else_if = {
+		limit = {
+			any_province_building_level = {
+    			building = naval_base
+    			level > 2
+			}
+			NOT = {
+				any_province_building_level = {
+    				building = naval_base
+    				level < 4
+				}
+			}
+		}
+		add_to_variable = { ships_demand = 30 }
+	}
+	else_if = {
+		limit = {
+			any_province_building_level = {
+    			building = naval_base
+    			level > 3
+			}
+			NOT = {
+				any_province_building_level = {
+    				building = naval_base
+    				level < 5
+				}
+			}
+		}
+		add_to_variable = { ships_demand = 40 }
+	}
+	else_if = {
+		limit = {
+			any_province_building_level = {
+    			building = naval_base
+    			level > 4
+			}
+			NOT = {
+				any_province_building_level = {
+    				building = naval_base
+    				level < 6
+				}
+			}
+		}
+		add_to_variable = { ships_demand = 50 }
+	}
+	else_if = {
+		limit = {
+			any_province_building_level = {
+    			building = naval_base
+    			level > 5
+			}
+		}
+		add_to_variable = { ships_demand = 60 }
+	}
+    if = {
+        limit = { is_coastal = yes }
+        add_to_variable = { ships_demand = 20 }
+    }
+    if = {
+        limit = { has_state_flag = has_river }
+        add_to_variable = { ships_demand = 10 }
+    }
+    if = {
+        limit = { has_state_category = state_01 }
+        multiply_variable = { ships_demand = 1.1 }
+    }
+    if = {
+        limit = { has_state_category = state_02 }
+        multiply_variable = { ships_demand = 1.2 }
+    }
+    if = {
+        limit = { has_state_category = state_03 }
+        multiply_variable = { ships_demand = 1.3 }
+    }
+    if = {
+        limit = { has_state_category = state_04 }
+        multiply_variable = { ships_demand = 1.4 }
+    }
+    if = {
+        limit = { has_state_category = state_05 }
+        multiply_variable = { ships_demand = 1.5 }
+    }
+    if = {
+        limit = { has_state_category = state_06 }
+        multiply_variable = { ships_demand = 1.6 }
+    }
+    if = {
+        limit = { has_state_category = state_07 }
+        multiply_variable = { ships_demand = 1.7 }
+    }
+    if = {
+        limit = { has_state_category = state_08 }
+        multiply_variable = { ships_demand = 1.8 }
+    }
+    if = {
+        limit = { has_state_category = state_09 }
+        multiply_variable = { ships_demand = 1.9 }
+    }
+    if = {
+        limit = { has_state_category = state_10 }
+        multiply_variable = { ships_demand = 2 }
+    }
+    if = {
+        limit = { has_state_category = state_11 }
+        multiply_variable = { ships_demand = 2.1 }
+    }
+    if = {
+        limit = { has_state_category = state_12 }
+        multiply_variable = { ships_demand = 2.2 }
+    }
+    if = {
+        limit = { has_state_category = state_13 }
+        multiply_variable = { ships_demand = 2.3 }
+    }
+    if = {
+        limit = { has_state_category = state_14 }
+        multiply_variable = { ships_demand = 2.4 }
+    }
+    if = {
+        limit = { has_state_category = state_15 }
+        multiply_variable = { ships_demand = 2.5 }
+    }
+    if = {
+        limit = { has_state_category = state_16 }
+        multiply_variable = { ships_demand = 2.6 }
+    }
+    if = {
+        limit = { has_state_category = state_17 }
+        multiply_variable = { ships_demand = 2.7 }
+    }
+    if = {
+        limit = { has_state_category = state_18 }
+        multiply_variable = { ships_demand = 2.8 }
+    }
+    round_variable = ships_demand
+}
+count_helos_demand_level = {
+    set_variable = { helos_demand = 0 }
+    if = {
+        limit = { has_state_flag = heli_state }
+        add_to_variable = { helos_demand = 10 }
+    }
+    if = {
+        limit = { air_base > 0 }
+        multiply_variable = { helos_demand = building_level@air_base }
+    }
+    if = {
+        limit = { has_state_category = state_01 }
+        multiply_variable = { helos_demand = 1.1 }
+    }
+    if = {
+        limit = { has_state_category = state_02 }
+        multiply_variable = { helos_demand = 1.2 }
+    }
+    if = {
+        limit = { has_state_category = state_03 }
+        multiply_variable = { helos_demand = 1.3 }
+    }
+    if = {
+        limit = { has_state_category = state_04 }
+        multiply_variable = { helos_demand = 1.4 }
+    }
+    if = {
+        limit = { has_state_category = state_05 }
+        multiply_variable = { helos_demand = 1.5 }
+    }
+    if = {
+        limit = { has_state_category = state_06 }
+        multiply_variable = { helos_demand = 1.6 }
+    }
+    if = {
+        limit = { has_state_category = state_07 }
+        multiply_variable = { helos_demand = 1.7 }
+    }
+    if = {
+        limit = { has_state_category = state_08 }
+        multiply_variable = { helos_demand = 1.8 }
+    }
+    if = {
+        limit = { has_state_category = state_09 }
+        multiply_variable = { helos_demand = 1.9 }
+    }
+    if = {
+        limit = { has_state_category = state_10 }
+        multiply_variable = { helos_demand = 2 }
+    }
+    if = {
+        limit = { has_state_category = state_11 }
+        multiply_variable = { helos_demand = 2.1 }
+    }
+    if = {
+        limit = { has_state_category = state_12 }
+        multiply_variable = { helos_demand = 2.2 }
+    }
+    if = {
+        limit = { has_state_category = state_13 }
+        multiply_variable = { helos_demand = 2.3 }
+    }
+    if = {
+        limit = { has_state_category = state_14 }
+        multiply_variable = { helos_demand = 2.4 }
+    }
+    if = {
+        limit = { has_state_category = state_15 }
+        multiply_variable = { helos_demand = 2.5 }
+    }
+    if = {
+        limit = { has_state_category = state_16 }
+        multiply_variable = { helos_demand = 2.6 }
+    }
+    if = {
+        limit = { has_state_category = state_17 }
+        multiply_variable = { helos_demand = 2.7 }
+    }
+    if = {
+        limit = { has_state_category = state_18 }
+        multiply_variable = { helos_demand = 2.8 }
+    }
+    round_variable = helos_demand
+}
+count_starting_transport_provision = {
+    CONTROLLER = { PREV = { set_temp_variable = { ov_prod = PREV.overall_productivity } } }
+    set_temp_variable = {
+        max_provision_level = {
+            value = ov_prod
+            divide = 1000
+        }
+    }
+    clamp_temp_variable = { var = max_provision_level max = 0.75  }
+    set_temp_variable = {
+        provision_percent = {
+            value = productivity_state_var
+            divide = ov_prod
+        }
+    }
+    clamp_temp_variable = { var = provision_percent max = max_provision_level }
+    set_variable = {
+        civilian_auto = {
+            value = auto_demand
+            multiply = provision_percent
+            round = yes
+        }
+    }
+    set_variable = {
+        civilian_trains = {
+            value = trains_demand
+            multiply = provision_percent
+            round = yes
+        }
+    }
+    set_variable = {
+        civilian_planes = {
+            value = planes_demand
+            multiply = provision_percent
+            round = yes
+        }
+    }
+    set_variable = {
+        civilian_ships = {
+            value = ships_demand
+            multiply = provision_percent
+            round = yes
+        }
+    }
+    set_variable = {
+        civilian_helos = {
+            value = helos_demand
+            multiply = provision_percent
+            round = yes
+        }
+    }
+}
+count_auto_provisional_level = {
+    set_variable = {
+        civilian_auto_percent = {
+            value = civilian_auto
+            divide = auto_demand
+        }
+    }
+    clamp_variable = { var = civilian_auto_percent max = 1 }
+}
+count_planes_provisional_level = {
+    set_variable = {
+        civilian_planes_percent = {
+            value = civilian_planes
+            divide = planes_demand
+        }
+    }
+    clamp_variable = { var = civilian_planes_percent max = 1 }
+}
+count_trains_provisional_level = {
+    set_variable = {
+        civilian_trains_percent = {
+            value = civilian_trains
+            divide = trains_demand
+        }
+    }
+    clamp_variable = { var = civilian_trains_percent max = 1 }
+}
+count_ships_provisional_level = {
+    set_variable = {
+        civilian_ships_percent = {
+            value = civilian_ships
+            divide = ships_demand
+        }
+    }
+    clamp_variable = { var = civilian_ships_percent max = 1 }
+}
+count_helos_provisional_level = {
+    set_variable = {
+        civilian_helos_percent = {
+            value = civilian_helos
+            divide = helos_demand
+        }
+    }
+    clamp_variable = { var = civilian_helos_percent max = 1 }
+}
+count_transport_provisional_level_country = {
+    every_controlled_state = {
+        add_to_variable = { PREV.civilian_auto_percent = civilian_auto_percent }
+        if = {
+            limit = { check_variable = { trains_demand > 0 } }
+            add_to_variable = { PREV.civilian_trains_percent = civilian_trains_percent }
+        }
+        else = { add_to_variable = { PREV.civilian_trains_percent = 1 } }
+        if = {
+            limit = { check_variable = { planes_demand > 0 } }
+            add_to_variable = { PREV.civilian_planes_percent = civilian_planes_percent }
+        }
+        else = { add_to_variable = { PREV.civilian_planes_percent = 1 } }
+        if = {
+            limit = { check_variable = { ships_demand > 0 } }
+            add_to_variable = { PREV.civilian_ships_percent = civilian_ships_percent }
+        }
+        else = { add_to_variable = { PREV.civilian_ships_percent = 1 } }
+        if = {
+            limit = { check_variable = { helos_demand > 0 } }
+            add_to_variable = { PREV.civilian_helos_percent = civilian_helos_percent }
+        }
+        else = { add_to_variable = { PREV.civilian_helos_percent = 1 } }
+    }
+    divide_variable = { civilian_auto_percent = num_controlled_states }
+    clamp_variable = { var = civilian_auto_percent max = 1 }
+    divide_variable = { civilian_trains_percent = num_controlled_states }
+    clamp_variable = { var = civilian_trains_percent max = 1 }
+    divide_variable = { civilian_planes_percent = num_controlled_states }
+    clamp_variable = { var = civilian_planes_percent max = 1 }
+    divide_variable = { civilian_ships_percent = num_controlled_states }
+    clamp_variable = { var = civilian_ships_percent max = 1 }
+    divide_variable = { civilian_helos_percent = num_controlled_states }
+    clamp_variable = { var = civilian_helos_percent max = 1 }
+    set_variable = {
+        civilian_transport_percent = {
+            value = civilian_auto_percent
+            add = civilian_trains_percent
+            add = civilian_planes_percent
+            add = civilian_ships_percent
+            add = civilian_helos_percent
+            multiply = 0.2
+        }
+    }
+    clamp_variable = { var = civilian_transport_percent max = 1 }
+}
+count_transport_provisional_level = {
+    set_variable = { civilian_transport_percent = civilian_auto_percent }
+    set_temp_variable = { divider = 1 }
+    if = {
+        limit = { check_variable = { trains_demand > 0 } }
+        add_to_variable = { civilian_transport_percent = civilian_trains_percent }
+        add_to_temp_variable = { divider = 1 }
+    }
+    if = {
+        limit = { check_variable = { planes_demand > 0 } }
+        add_to_variable = { civilian_transport_percent = civilian_planes_percent }
+        add_to_temp_variable = { divider = 1 }
+    }
+    if = {
+        limit = { check_variable = { ships_demand > 0 } }
+        add_to_variable = { civilian_transport_percent = civilian_ships_percent }
+        add_to_temp_variable = { divider = 1 }
+    }
+    if = {
+        limit = { check_variable = { helos_demand > 0 } }
+        add_to_variable = { civilian_transport_percent = civilian_helos_percent }
+        add_to_temp_variable = { divider = 1 }
+    }
+    divide_variable = { civilian_transport_percent = divider }
+    set_variable = {
+        transport_productivity_buff = {
+            value = civilian_transport_percent
+            multiply = 0.5
+        }
+    }
+}
+add_civilian_auto = {
+    custom_effect_tooltip = add_civilian_auto_tt
+    if = {
+        limit = { check_variable = { auto_demand > 0 } }
+		if = {
+			limit = {
+				check_variable = {
+    				var = stuff_to_add
+    				value = auto_demand
+   					compare = greater_than_or_equals
+				}
+			}
+			set_temp_variable = {
+				adding_stuff = {
+					value = auto_demand
+					subtract = civilian_auto
+				}
+			}
+			subtract_from_variable = { stuff_to_add = adding_stuff }
+			set_variable = { civilian_auto = auto_demand }
+			set_variable = { civilian_auto_percent = 1 }
+            ROOT = { add_to_variable = { civilian_auto = PREV.stuff_to_add } }
+		}
+		else = {
+			set_temp_variable = { adding_stuff = stuff_to_add }
+			add_to_variable = { civilian_auto = adding_stuff }
+			count_auto_provisional_level = yes
+		}
+    }
+    else = { add_to_variable = { civilian_auto = stuff_to_add } }
+}
+add_civilian_trains = {
+    custom_effect_tooltip = add_civilian_trains_tt
+    if = {
+        limit = { check_variable = { trains_demand > 0 } }
+		if = {
+			limit = {
+				check_variable = {
+    				var = stuff_to_add
+    				value = trains_demand
+   					compare = greater_than_or_equals
+				}
+			}
+			set_temp_variable = {
+				adding_stuff = {
+					value = trains_demand
+					subtract = civilian_trains
+				}
+			}
+			subtract_from_variable = { stuff_to_add = adding_stuff }
+			set_variable = { civilian_trains = trains_demand }
+			set_variable = { civilian_trains_percent = 1 }
+            ROOT = { add_to_variable = { civilian_trains = PREV.stuff_to_add } }
+		}
+		else = {
+			set_temp_variable = { adding_stuff = stuff_to_add }
+			add_to_variable = { civilian_trains = adding_stuff }
+			count_trains_provisional_level = yes
+		}
+    }
+    else = { add_to_variable = { civilian_trains = stuff_to_add } }
+}
+add_civilian_planes = {
+    custom_effect_tooltip = add_civilian_planes_tt
+    if = {
+        limit = { check_variable = { planes_demand > 0 } }
+		if = {
+			limit = {
+				check_variable = {
+    				var = stuff_to_add
+    				value = planes_demand
+   					compare = greater_than_or_equals
+				}
+			}
+			set_temp_variable = {
+				adding_stuff = {
+					value = planes_demand
+					subtract = civilian_planes
+				}
+			}
+			subtract_from_variable = { stuff_to_add = adding_stuff }
+			set_variable = { civilian_planes = planes_demand }
+			set_variable = { civilian_planes_percent = 1 }
+            ROOT = { add_to_variable = { civilian_planes = PREV.stuff_to_add } }
+		}
+		else = {
+			set_temp_variable = { adding_stuff = stuff_to_add }
+			add_to_variable = { civilian_planes = adding_stuff }
+			count_planes_provisional_level = yes
+		}
+    }
+    else = { add_to_variable = { civilian_planes = stuff_to_add } }
+}
+add_civilian_ships = {
+    custom_effect_tooltip = add_civilian_ships_tt
+    if = {
+        limit = { check_variable = { ships_demand > 0 } }
+		if = {
+			limit = {
+				check_variable = {
+    				var = stuff_to_add
+    				value = ships_demand
+   					compare = greater_than_or_equals
+				}
+			}
+			set_temp_variable = {
+				adding_stuff = {
+					value = ships_demand
+					subtract = civilian_ships
+				}
+			}
+			subtract_from_variable = { stuff_to_add = adding_stuff }
+			set_variable = { civilian_ships = ships_demand }
+			set_variable = { civilian_ships_percent = 1 }
+            ROOT = { add_to_variable = { civilian_ships = PREV.stuff_to_add } }
+		}
+		else = {
+			set_temp_variable = { adding_stuff = stuff_to_add }
+			add_to_variable = { civilian_ships = adding_stuff }
+			count_ships_provisional_level = yes
+		}
+    }
+    else = { add_to_variable = { civilian_ships = stuff_to_add } }
+}
+add_civilian_helos = {
+    custom_effect_tooltip = add_civilian_helos_tt
+    if = {
+        limit = { check_variable = { helos_demand > 0 } }
+		if = {
+			limit = {
+				check_variable = {
+    				var = stuff_to_add
+    				value = helos_demand
+   					compare = greater_than_or_equals
+				}
+			}
+			set_temp_variable = {
+				adding_stuff = {
+					value = helos_demand
+					subtract = civilian_helos
+				}
+			}
+			subtract_from_variable = { stuff_to_add = adding_stuff }
+			set_variable = { civilian_helos = helos_demand }
+			set_variable = { civilian_helos_percent = 1 }
+            ROOT = { add_to_variable = { civilian_helos = PREV.stuff_to_add } }
+		}
+		else = {
+			set_temp_variable = { adding_stuff = stuff_to_add }
+			add_to_variable = { civilian_helos = adding_stuff }
+			count_helos_provisional_level = yes
+		}
+    }
+    else = { add_to_variable = { civilian_helos = stuff_to_add } }
+}

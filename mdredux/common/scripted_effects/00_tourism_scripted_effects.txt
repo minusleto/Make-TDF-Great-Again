@@ -1,0 +1,4 @@
+add_tourism = {
+	custom_effect_tooltip = add_tourism_tt
+	add_to_variable = { tourism = tourism_to_add_temp }
+}

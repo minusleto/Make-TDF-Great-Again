@@ -1,0 +1,183 @@
+can_core_state_by_culture = {
+    custom_trigger_tooltip = {
+        tooltip = culture_integration_cost_tt
+        OR = {
+            AND = {
+                has_state_category = state_00
+                check_variable = {
+                    var = ROOT.culture
+                    value = 25
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_01
+                check_variable = {
+                    var = ROOT.culture
+                    value = 50
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_02
+                check_variable = {
+                    var = ROOT.culture
+                    value = 75
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_03
+                check_variable = {
+                    var = ROOT.culture
+                    value = 100
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_04
+                check_variable = {
+                    var = ROOT.culture
+                    value = 125
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_05
+                check_variable = {
+                    var = ROOT.culture
+                    value = 150
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_06
+                check_variable = {
+                    var = ROOT.culture
+                    value = 175
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_07
+                check_variable = {
+                    var = ROOT.culture
+                    value = 200
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_08
+                check_variable = {
+                    var = ROOT.culture
+                    value = 225
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_09
+                check_variable = {
+                    var = ROOT.culture
+                    value = 250
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_10
+                check_variable = {
+                    var = ROOT.culture
+                    value = 275
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_11
+                check_variable = {
+                    var = ROOT.culture
+                    value = 300
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_12
+                check_variable = {
+                    var = ROOT.culture
+                    value = 325
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_13
+                check_variable = {
+                    var = ROOT.culture
+                    value = 350
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_14
+                check_variable = {
+                    var = ROOT.culture
+                    value = 375
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_15
+                check_variable = {
+                    var = ROOT.culture
+                    value = 400
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_16
+                check_variable = {
+                    var = ROOT.culture
+                    value = 425
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_17
+                check_variable = {
+                    var = ROOT.culture
+                    value = 450
+                    compare = greater_than_or_equals
+                }
+            }
+            AND = {
+                has_state_category = state_18
+                check_variable = {
+                    var = ROOT.culture
+                    value = 475
+                    compare = greater_than_or_equals
+                }
+            }
+        }
+    }
+}
+has_50_culture = {
+    custom_trigger_tooltip = {
+	    tooltip = at_least_50_culture_tt
+	    ROOT = { check_variable = { culture > 49 } }
+	}
+}
+has_100_culture = {
+    custom_trigger_tooltip = {
+	    tooltip = at_least_100_culture_tt
+	    ROOT = { check_variable = { culture > 99 } }
+	}
+}
+has_250_culture = {
+    custom_trigger_tooltip = {
+	    tooltip = at_least_250_culture_tt
+	    ROOT = { check_variable = { culture > 249 } }
+	}
+}
+has_500_culture = {
+    custom_trigger_tooltip = {
+	    tooltip = at_least_500_culture_tt
+	    ROOT = { check_variable = { culture > 499 } }
+	}
+}

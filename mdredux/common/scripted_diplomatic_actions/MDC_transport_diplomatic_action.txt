@@ -1,0 +1,87 @@
+scripted_diplomatic_actions = {
+	send_transport_deal = {
+		allowed = { always = yes }
+		visible = {
+			OR = {
+                check_variable = { civilian_auto > 999 }
+                check_variable = { civilian_trains > 999 }
+                check_variable = { civilian_planes > 999 }
+                check_variable = { civilian_ships > 999 }
+                check_variable = { civilian_helos > 999 }
+            }
+		}
+		selectable = { always = yes }
+		can_be_sent = { always = yes }
+		show_acceptance_on_action_button = no
+		requires_acceptance = no
+		icon = 17
+		send_description = SEND_TRANSPORT_DEAL_DESC
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: diplomatic action send_transport_deal"
+			ROOT = {
+                if = {
+                    limit = { is_ai = yes }
+					set_country_flag = { flag = aitransportcooldown days = 120 value = 1 }
+                }
+                set_variable = { diplo_transport_target = PREV }
+				country_event = transport_deal.1
+			}
+		}
+
+		ai_desire = {
+			base = 0
+			modifier = {
+				OR = {
+                    AND = {
+                        check_variable = { civilian_auto > 999 }
+                        check_variable = { ROOT.civilian_auto < 999 }
+                        check_variable = { ROOT.civilian_auto_production < 250 }
+                        check_variable = { ROOT.civilian_auto_percent < 1 }
+                    }
+                    AND = {
+                        check_variable = { civilian_trains > 999 }
+                        check_variable = { ROOT.civilian_trains < 999 }
+                        check_variable = { ROOT.civilian_trains_production < 250 }
+                        check_variable = { ROOT.civilian_trains_percent < 1 }
+                    }
+                    AND = {
+                        check_variable = { civilian_planes > 999 }
+                        check_variable = { ROOT.civilian_planes < 999 }
+                        check_variable = { ROOT.civilian_planes_production < 250 }
+                        check_variable = { ROOT.civilian_planes_percent < 1 }
+                    }
+                    AND = {
+                        check_variable = { civilian_helos > 999 }
+                        check_variable = { ROOT.civilian_helos < 999 }
+                        check_variable = { ROOT.civilian_helos_production < 250 }
+                        check_variable = { ROOT.civilian_helos_percent < 1 }
+                    }
+                    AND = {
+                        check_variable = { civilian_ships > 999 }
+                        check_variable = { ROOT.civilian_ships < 999 }
+                        check_variable = { ROOT.civilian_ships_production < 250 }
+                        check_variable = { ROOT.civilian_ships_percent < 1 }
+                    }
+                }
+                check_variable = { ROOT.treasury_rate > 0 }
+				add = 25
+			}
+			modifier = {
+				ROOT = {
+					has_opinion = {
+    					target = PREV
+    					value < 0
+				 	}
+				}
+				factor = 0
+			}
+			modifier = {
+				ROOT = {
+					has_country_flag = aitransportcooldown
+				}
+				factor = 0
+			}
+		}
+	}
+}
