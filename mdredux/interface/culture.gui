@@ -1,0 +1,26 @@
+guiTypes = {
+
+    containerWindowType = {
+        name = "Culture_window"
+		position = { x = 320 y = 10 }
+		size = { width = 300 height = 50 }
+		clipping = yes
+
+		iconType = {
+			name = "Culture_icon"
+			spriteType = GFX_culture_icon
+			position = { x = 0 y = 0 }
+		}
+
+		instantTextboxType = {
+			name = "Culture_ammount"
+			position = { x = 35 y = 0 }
+			font = "hoi_16mbs"
+			text = "culture_ammount_loc"
+			format = centre
+			maxWidth = 85
+			fixedsize = yes
+			pdx_tooltip = "culture_tt"
+		}
+    }
+}
