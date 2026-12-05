@@ -262,5 +262,5 @@ Add standardization checks to your continuous integration:
 ## Related Documentation
 
 - [Code Stylization Guide](../../docs/dev-resources/code-stylization-guide.md) - Complete coding standards
-- [Performance Guidelines](../../docs/dev-resources/code-stylization-guide.md#performance-tips) - Performance optimization tips
+- [Performance Guidelines](../../docs/dev-resources/code-stylization-guide.md) - Performance optimization tips
 - [Focus Tree Standards](../../docs/dev-resources/code-stylization-guide.md#focus-trees) - Focus-specific guidelines
