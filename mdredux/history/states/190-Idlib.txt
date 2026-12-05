@@ -1,0 +1,28 @@
+state = {
+	id = 190
+	name = "STATE_190"
+	manpower = 1118347
+
+	state_category = state_02
+	buildings_max_level_factor = 1
+	history = {
+		owner = SYR
+
+		victory_points = { 11127 1 }
+
+		buildings = {
+			culture_infrastructure = 1
+			tourism_infrastructure = 1
+			infrastructure = 1
+			internet_station = 1
+			air_base = 2
+		}
+
+		add_core_of = SYR
+		set_variable = { productivity_state_var = 600 }
+		set_variable = { culture = 2 }
+		set_variable = { tourism = 6 }
+		set_state_flag = has_river
+	}
+	provinces = { 7140 11127 }
+}

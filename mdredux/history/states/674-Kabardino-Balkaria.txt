@@ -1,0 +1,30 @@
+state = {
+	id = 674
+	name = "STATE_674"
+	manpower = 879662
+
+	state_category = state_02
+
+	resources = { tungsten = 1 }
+	history = {
+		owner = SOV
+
+		victory_points = { 11633 1 }
+
+		buildings = {
+			culture_infrastructure = 1
+			tourism_infrastructure = 1
+			infrastructure = 1
+			internet_station = 0
+			industrial_complex = 0
+		}
+
+		add_core_of = SOV
+		add_core_of = KBK
+		set_variable = { productivity_state_var = 570 }
+		set_variable = { culture = 1 }
+		set_variable = { tourism = 3 }
+		set_state_flag = has_river
+	}
+	provinces = { 685 6585 6733 9649 11633 }
+}

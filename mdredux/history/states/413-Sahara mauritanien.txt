@@ -1,0 +1,18 @@
+state = {
+	id = 413
+	name = "STATE_413"
+	manpower = 34887
+
+	state_category = state_inhospitable
+	buildings_max_level_factor = 1
+	impassable = yes
+	history = {
+		owner = MAU
+
+		add_core_of = MAU
+		set_variable = { productivity_state_var = 439 }
+		set_variable = { culture = 1 }
+		set_variable = { tourism = 1 }
+	}
+	provinces = { 7943 }
+}

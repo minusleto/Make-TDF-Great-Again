@@ -1,0 +1,28 @@
+state = {
+	id = 1147
+	name = "STATE_1147"
+	manpower = 940815
+
+	state_category = state_02
+	buildings_max_level_factor = 1
+
+	resources = { oil = 10 }
+	history = {
+		owner = PER
+
+		victory_points = { 14673 4 }
+
+		buildings = {
+			culture_infrastructure = 1
+			tourism_infrastructure = 1
+			infrastructure = 1
+			internet_station = 1
+		}
+
+		add_core_of = PER
+		set_variable = { productivity_state_var = 320 }
+		set_variable = { culture = 3 }
+		set_variable = { tourism = 5 }
+	}
+	provinces = { 1194 1963 8031 10828 14263 14671 14672 14673 }
+}

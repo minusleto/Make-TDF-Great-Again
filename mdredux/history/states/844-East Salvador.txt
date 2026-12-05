@@ -1,0 +1,24 @@
+state = {
+	id = 844
+	name = "STATE_844"
+	manpower = 2079575
+
+	state_category = state_03
+	history = {
+		owner = ELS
+
+		victory_points = { 13093 3 }
+
+		buildings = {
+			culture_infrastructure = 1
+			tourism_infrastructure = 1
+			infrastructure = 1
+			internet_station = 0
+		}
+
+		add_core_of = ELS
+		set_variable = { productivity_state_var = 390 }
+		set_variable = { tourism = 9 }
+	}
+	provinces = { 13093 }
+}

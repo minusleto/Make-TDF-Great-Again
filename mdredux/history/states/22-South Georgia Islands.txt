@@ -1,0 +1,21 @@
+state = {
+	id = 22
+	name = "STATE_22"
+	manpower = 88
+
+	state_category = state_inhospitable
+	history = {
+		owner = ENG
+
+		buildings = {
+			culture_infrastructure = 1
+			infrastructure = 2
+			internet_station = 1
+			10995 = { naval_base = 1 }
+		}
+
+		set_variable = { productivity_state_var = 1172 }
+		set_variable = { tourism = 1 }
+	}
+	provinces = { 10995 }
+}

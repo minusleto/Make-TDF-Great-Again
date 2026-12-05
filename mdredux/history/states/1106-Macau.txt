@@ -1,0 +1,28 @@
+state = {
+	id = 1106
+	name = "STATE_1106"
+	manpower = 431569
+
+	state_category = state_01
+	history = {
+		owner = MAC
+
+		victory_points = { 14388 5 }
+
+		buildings = {
+			culture_infrastructure = 2
+			tourism_infrastructure = 5
+			infrastructure = 3
+			internet_station = 2
+			offices = 1
+			air_base = 1
+		}
+
+		add_core_of = MAC
+		add_core_of = TAI
+		set_variable = { productivity_state_var = 749 }
+		set_variable = { culture = 1 }
+		set_variable = { tourism = 60 }
+	}
+	provinces = { 14388 }
+}
