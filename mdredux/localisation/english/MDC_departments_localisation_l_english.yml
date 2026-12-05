@@ -172,12 +172,6 @@
  CHE_mvd_idea: "§CMinistry of Internal Affairs§!"
  CHE_shariat_idea: "§CSharia Guard§!"
 
- ###########Kazakhstan#########
- KAZ_tok_national_council_idea: "§CNational Council of Public Trust§!"
- KAZ_knb_idea: "§CNational Security Committee of the Republic of Kazakhstan§!"
- KAZ_anticorp_idea: "§CAnti-Corruption Agency of the Republic of Kazakhstan§!"
- KAZ_kng_idea: "§CNational Guard of the Republic of Kazakhstan§!"
-
  #Tooltips
  SOV_UGTNC_tt: "\n§GProvides access§! to additional decisions for §Rsuppressing terrorism§! in the [CHE.GetFlag][DAG.GetFlag][ING.GetFlag][KBK.GetFlag][KCC.GetFlag]§YNorth Caucasus Republics§!"
  # Unlock/lock Departments
