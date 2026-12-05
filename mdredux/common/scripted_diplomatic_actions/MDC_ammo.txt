@@ -1,0 +1,312 @@
+##### Created by denzzerr #####
+scripted_diplomatic_actions = {
+	send_ammo = {
+		selectable = { #if action is selectable on gui
+            if = {
+                limit = {
+                    NOT = {
+                        is_ally_with = ROOT
+                    }
+                }
+                set_temp_variable = { lend_lease_limit = ROOT.modifier@lend_lease_tension }
+                clamp_temp_variable = { var = lend_lease_limit min = 0 max = 1 }
+                threat > lend_lease_limit
+            }
+            THIS = {
+                has_war = yes
+                NOT = { # Apparently lend lease only checks if they're directly at war? lmao wtf
+                    has_war_with = ROOT
+                }
+            }
+            ROOT = {
+                custom_trigger_tooltip = {
+                    tooltip = Sda_send_ammo_tt_has_enough
+                    check_variable = {
+                        var     = ammo_stock
+                        value   = 10000
+                        compare = greater_than_or_equals
+                    }
+                }
+            }
+		}
+		requires_acceptance = yes
+		show_acceptance_on_action_button = yes
+		icon = 9
+
+		send_description = Sda_send_ammo_send_desc # if there is no scripted gui, this desc will be used in send yes/no pop up
+		receive_description = Sda_send_ammo_receive_desc # if there is no scripted gui, this desc will be used in send yes/no pop up
+		accept_title = Sda_send_ammo_accept_title #can be overridden to customize accepted/rejected pop ups for the sender
+		accept_description = Sda_send_ammo_accept_desc
+		reject_title = Sda_send_ammo_reject_title
+		reject_description = Sda_send_ammo_reject_desc
+
+		on_sent_effect = {
+			ROOT = {
+				add_to_variable = { ammo_stock = -10000 }
+			}
+            if = {
+                limit = {
+                    is_ai = no
+                    ROOT  = {
+                        is_ai = yes
+                    }
+                }
+                ROOT = {
+                    set_country_flag = Ammo_diplo_AI_debounce
+                }
+            }
+		}
+
+		complete_effect = {
+            ROOT = {
+                if = {
+                    limit = {
+                        has_country_flag = Ammo_diplo_AI_debounce
+                    }
+                    clr_country_flag = Ammo_diplo_AI_debounce
+                }
+            }
+			THIS = {
+				add_to_variable = { ammo_to_deliver = 10000 }
+                if = {
+                    limit = { NOT = { has_active_mission = AB_ammo_delivery } }
+                    activate_mission = AB_ammo_delivery
+                }
+                add_opinion_modifier = {
+                    target   = ROOT
+                    modifier = Sent_ammo
+                }
+			}
+		}
+
+		reject_effect = {
+			ROOT = {
+				add_to_variable = { ammo_stock = 10000 }
+                if = {
+                    limit = {
+                        has_country_flag = Ammo_diplo_AI_debounce
+                    }
+                    clr_country_flag = Ammo_diplo_AI_debounce
+                }
+			}
+            THIS = {
+                if = {
+                    limit = {
+                        is_ai = no
+                    }
+                    if = {
+                        limit = {
+                            has_country_flag = Ammo_diplo_rejections
+                        }
+                        modify_country_flag = {
+                            flag  = Ammo_diplo_rejections
+                            value = 1
+                            days  = 90
+                        }
+                    }
+                    else = {
+                        set_country_flag = {
+                            flag  = Ammo_diplo_rejections
+                            days  = 90
+                            value = 1
+                        }
+                    }
+                }
+            }
+		}
+
+		ai_acceptance = {
+			Sda_send_ammo_base = { # name is used for loc
+				base = 100
+			}
+            Sda_send_ammo_full = {
+                base = 0
+                modifier = {
+                    add  = 10
+                    THIS = {
+                        NOT = {
+                            AND = {
+                                check_variable = { ammo_production_rating > 0 }
+                                check_variable = { ammo_stock_days  < 8 }
+                            }
+                        }
+                    }
+                }
+                modifier = {
+                    add  = -200
+                    THIS = {
+                        check_variable = { ammo_production_rating > 0 }
+                        check_variable = { ammo_stock_days  < 8 }
+                    }
+                }
+                modifier = {
+                    add  = -200
+                    THIS = {
+                        set_temp_variable = {
+                            ammo_stock_plus_deliver = {
+                                value = ammo_stock
+                                add = ammo_to_deliver
+                            }
+                        }
+						check_variable = {
+							var = ammo_stock_plus_deliver
+							value = max_ammo_limit
+							compare = greater_than_or_equals
+						}
+                    }
+                }
+			}
+		}
+
+		ai_desire = {
+ 			base = -1
+            # Don't bother players if they rejected multiple requests recently unless if they're in the crisis zone
+            modifier = {
+                add = -20000
+                is_ai = no
+                has_country_flag = {
+                    flag  = Ammo_diplo_rejections
+                    value > 4
+                }
+                OR = {
+                    check_variable = { ammo_production_rating > 0 }
+                    check_variable = { ammo_stock_months > 1 }
+                }
+            }
+            # Only send one at a time to players
+            modifier = {
+                add = -20000
+                is_ai = no
+                ROOT = {
+                    has_country_flag = Ammo_diplo_AI_debounce
+                }
+            }
+            # Enemies
+			modifier = {
+				add = -9000
+                ROOT = {
+                    OR = {
+                        has_war_with = PREV
+                        any_allied_country = {
+                            has_war_with = PREV.PREV
+                        }
+                        any_subject_country = {
+                            has_war_with = PREV.PREV
+                        }
+                        PREV = {
+                            has_same_ideology = no
+                        }
+                    }
+                }
+			}
+            # No ammo to give
+            # AI will try to keep:
+            #     - 1 day's worth of ammo on hand at all times
+            #     - At least 5 years' ammo on hand if they have a net loss of ammo at the moment
+            # AI will also avoid donating ammo if it will take at least 1 year to fill their reserves (they only want to
+            # donate ammo they can safely give away)
+            modifier = {
+				add = -1000
+                ROOT = {
+                    OR = {
+                        check_variable = { ammo_stock < maximum_ammo_consumption }
+                        AND = {
+                            check_variable = { ammo_production_rating < 0 }
+                            check_variable = { ammo_stock_years < 5 }
+                        }
+                        AND = {
+                            check_variable = { ammo_production_rating > 0 }
+                            check_variable = { ammo_stock_years > 1 }
+                        }
+                    }
+                }
+			}
+            # Little extra priority to allied players in need
+            modifier = {
+                add = 250
+                THIS = {
+                    is_ai = no
+                    OR = {
+                        is_ally_with = ROOT
+                        is_subject_of = ROOT
+                        is_guaranteed_by = ROOT
+                        is_in_faction_with = ROOT
+                        any_country = {
+                            has_same_ideology = no
+                            has_war_with = PREV
+                        }
+                    }
+                    check_variable = { ammo_production_rating < 0 }
+                    check_variable = { ammo_stock_years < 1 }
+                }
+            }
+            # Give to allies in need
+            modifier = {
+				add = 500
+                THIS = {
+                    OR = {
+                        is_ally_with = ROOT
+                        is_subject_of = ROOT
+                        is_guaranteed_by = ROOT
+                        is_in_faction_with = ROOT
+                        any_country = {
+                            has_same_ideology = no
+                            has_war_with = PREV
+                        }
+                    }
+                    OR = {
+                        check_variable = { ammo_stock < maximum_ammo_consumption }
+                        AND = {
+                            check_variable = { ammo_production_rating < 0 }
+                            check_variable = { ammo_stock_years < 1 }
+                        }
+                    }
+                }
+			}
+            # Get rid of excess
+            modifier = {
+                add = 500
+                ROOT = {
+                    check_variable = { ammo_production_rating > 0 }
+                    check_variable = { ammo_stock_days  < 8 }
+                }
+                THIS = {
+                    OR = {
+                        is_ally_with = ROOT
+                        is_subject_of = ROOT
+                        is_guaranteed_by = ROOT
+                        is_in_faction_with = ROOT
+                        any_country = {
+                            has_same_ideology = no
+                            has_war_with = PREV
+                        }
+                    }
+                    # Don't donate to someone who also has excess
+                    NOT = {
+                        AND = {
+                            check_variable = { ammo_production_rating > 0 }
+                            check_variable = { ammo_stock_days  < 8 }
+                        }
+                    }
+                }
+            }
+            #Do not donate to full stock
+            modifier = {
+                add = -20000
+                THIS = {
+                    set_temp_variable = {
+                        ammo_stock_plus_deliver = {
+                            value = ammo_stock
+                            add = ammo_to_deliver
+                        }
+                    }
+					check_variable = {
+						var = ammo_stock_plus_deliver
+						value = max_ammo_limit
+						compare = greater_than_or_equals
+					}
+                }
+            }
+		}
+	}
+}

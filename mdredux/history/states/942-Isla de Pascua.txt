@@ -1,0 +1,25 @@
+state = {
+	id = 942
+	name = "STATE_942"
+	manpower = 3134
+
+	state_category = state_00
+	history = {
+		owner = CHL
+
+		victory_points = { 13286 1 }
+
+		buildings = {
+			culture_infrastructure = 1
+			tourism_infrastructure = 2
+			infrastructure = 0
+			13286 = { naval_base = 1 }
+		}
+
+		add_core_of = CHL
+		set_variable = { productivity_state_var = 335 }
+		set_variable = { culture = 4 }
+		set_variable = { tourism = 22 }
+	}
+	provinces = { 13286 }
+}

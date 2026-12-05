@@ -607,13 +607,11 @@ focus_tree = {
 
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus SOV_rostech"
-			set_temp_variable = { treasury_change = -15 }
-			modify_treasury_effect = yes
-			effect_tooltip = {
-				add_ideas = SOV_rostechh_idea
-			}
+			unlock_military_industrial_organization_tooltip = mio:SOV_rostec_tank_manufacturer
 			set_temp_variable = { temp_opinion = 5 }
 			change_defense_industry_opinion = yes
+			set_temp_variable = { treasury_change = -15 }
+			modify_treasury_effect = yes
 		}
 		ai_will_do = {
 			base = 355
@@ -15579,46 +15577,46 @@ focus_tree = {
 				set_temp_variable = { tag_index = SOV }
 				set_temp_variable = { influence_target = THIS }
 				change_influence_percentage = yes
+				hidden_effect = {
+					if = {
+						limit = { has_idea = SOV_gazprom_branch_idea }
+						set_temp_variable = { percent_change = 0.5 }
+						set_temp_variable = { tag_index = SOV }
+						set_temp_variable = { influence_target = THIS }
+						change_influence_percentage = yes
+					}
+					if = {
+						limit = { has_idea = SOV_rosneft_branch_idea }
+						set_temp_variable = { percent_change = 0.5 }
+						set_temp_variable = { tag_index = SOV }
+						set_temp_variable = { influence_target = THIS }
+						change_influence_percentage = yes
+					}
+					if = {
+						limit = { has_idea = SOV_lukoil_branch_idea }
+						set_temp_variable = { percent_change = 0.5 }
+						set_temp_variable = { tag_index = SOV }
+						set_temp_variable = { influence_target = THIS }
+						change_influence_percentage = yes
+					}
+					if = {
+						limit = { has_idea = SOV_sberbank_branch_idea }
+						set_temp_variable = { percent_change = 0.5 }
+						set_temp_variable = { tag_index = SOV }
+						set_temp_variable = { influence_target = THIS }
+						change_influence_percentage = yes
+					}
+					if = {
+						limit = { has_idea = SOV_mts_branch_idea }
+						set_temp_variable = { percent_change = 0.5 }
+						set_temp_variable = { tag_index = SOV }
+						set_temp_variable = { influence_target = THIS }
+						change_influence_percentage = yes
+					}
+				}
 			}
 			newline = yes
 			custom_effect_tooltip = SOV_russian_monopoly_tt
-			hidden_effect = {
-				if = {
-					limit = { has_idea = SOV_gazprom_branch_idea }
-					set_temp_variable = { percent_change = 0.5 }
-					set_temp_variable = { tag_index = SOV }
-					set_temp_variable = { influence_target = THIS }
-					change_influence_percentage = yes
-				}
-				if = {
-					limit = { has_idea = SOV_rosneft_branch_idea }
-					set_temp_variable = { percent_change = 0.5 }
-					set_temp_variable = { tag_index = SOV }
-					set_temp_variable = { influence_target = THIS }
-					change_influence_percentage = yes
-				}
-				if = {
-					limit = { has_idea = SOV_lukoil_branch_idea }
-					set_temp_variable = { percent_change = 0.5 }
-					set_temp_variable = { tag_index = SOV }
-					set_temp_variable = { influence_target = THIS }
-					change_influence_percentage = yes
-				}
-				if = {
-					limit = { has_idea = SOV_sberbank_branch_idea }
-					set_temp_variable = { percent_change = 0.5 }
-					set_temp_variable = { tag_index = SOV }
-					set_temp_variable = { influence_target = THIS }
-					change_influence_percentage = yes
-				}
-				if = {
-					limit = { has_idea = SOV_mts_branch_idea }
-					set_temp_variable = { percent_change = 0.5 }
-					set_temp_variable = { tag_index = SOV }
-					set_temp_variable = { influence_target = THIS }
-					change_influence_percentage = yes
-				}
-			}
 		}
 
 		ai_will_do = {

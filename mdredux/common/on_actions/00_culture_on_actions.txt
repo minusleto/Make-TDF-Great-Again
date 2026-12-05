@@ -1,0 +1,39 @@
+on_actions = {
+    on_monthly = {
+        effect = {
+            add_to_variable = { culture = culture_gain }
+            clamp_variable = { var = culture min = 0 max = 5000 }
+            if = {
+                limit = {
+                    is_subject = yes
+                    NOT = { has_idea = idea_acquisition_resistance }
+                    overlord = { NOT = { is_in_array = { related_cultures_array = PREV } } }
+                    overlord = { check_variable = { PREV.culture_gain_own > culture_gain_own } }
+                }
+                add_ideas = idea_acquisition_resistance
+            }
+        }
+    }
+    on_puppet = {
+        effect = {
+            if = {
+                limit = {
+                    NOT = { is_in_array = { ROOT.related_cultures_array = FROM } }
+                    check_variable = { ROOT.culture_gain_own > FROM.culture_gain_own }
+                }
+                add_ideas = idea_acquisition_resistance
+            }
+        }
+    }
+    on_subject_autonomy_level_change = {
+        effect = {
+            if = {
+                limit = {
+                    NOT = { is_in_array = { ROOT.related_cultures_array = FROM } }
+                    check_variable = { ROOT.culture_gain_own > FROM.culture_gain_own }
+                }
+                add_ideas = idea_acquisition_resistance
+            }
+        }
+    }
+}

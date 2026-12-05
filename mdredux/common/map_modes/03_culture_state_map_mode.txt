@@ -1,0 +1,92 @@
+scripted_map_modes = {
+    culture_state_map_mode = {
+        top = {
+            type = none
+        }
+
+        bottom = {
+            type = state
+            color = {
+                # Reads the state variable "culture" (0-10) on the state (FROM).
+                # Checked from highest to lowest so the first match wins.
+                # Gradient: low = red -> orange -> yellow -> blue (middle) -> indigo -> violet -> purple (high).
+                if = { limit = { FROM = { check_variable = { culture > 9 } } }
+                    # 10 -> bright purple
+                    set_temp_variable = { r_clc = 0.75 }
+                    set_temp_variable = { g_clc = 0.0 }
+                    set_temp_variable = { b_clc = 0.85 }
+                }
+                else_if = { limit = { FROM = { check_variable = { culture > 8 } } }
+                    # 9 -> purple
+                    set_temp_variable = { r_clc = 0.62 }
+                    set_temp_variable = { g_clc = 0.12 }
+                    set_temp_variable = { b_clc = 0.8 }
+                }
+                else_if = { limit = { FROM = { check_variable = { culture > 7 } } }
+                    # 8 -> violet
+                    set_temp_variable = { r_clc = 0.5 }
+                    set_temp_variable = { g_clc = 0.2 }
+                    set_temp_variable = { b_clc = 0.85 }
+                }
+                else_if = { limit = { FROM = { check_variable = { culture > 6 } } }
+                    # 7 -> indigo
+                    set_temp_variable = { r_clc = 0.35 }
+                    set_temp_variable = { g_clc = 0.3 }
+                    set_temp_variable = { b_clc = 0.9 }
+                }
+                else_if = { limit = { FROM = { check_variable = { culture > 5 } } }
+                    # 6 -> deep blue
+                    set_temp_variable = { r_clc = 0.15 }
+                    set_temp_variable = { g_clc = 0.4 }
+                    set_temp_variable = { b_clc = 0.95 }
+                }
+                else_if = { limit = { FROM = { check_variable = { culture > 4 } } }
+                    # 5 -> blue (middle)
+                    set_temp_variable = { r_clc = 0.2 }
+                    set_temp_variable = { g_clc = 0.6 }
+                    set_temp_variable = { b_clc = 1.0 }
+                }
+                else_if = { limit = { FROM = { check_variable = { culture > 3 } } }
+                    # 4 -> yellow
+                    set_temp_variable = { r_clc = 1.0 }
+                    set_temp_variable = { g_clc = 0.85 }
+                    set_temp_variable = { b_clc = 0.0 }
+                }
+                else_if = { limit = { FROM = { check_variable = { culture > 2 } } }
+                    # 3 -> orange
+                    set_temp_variable = { r_clc = 1.0 }
+                    set_temp_variable = { g_clc = 0.55 }
+                    set_temp_variable = { b_clc = 0.0 }
+                }
+                else_if = { limit = { FROM = { check_variable = { culture > 1 } } }
+                    # 2 -> red
+                    set_temp_variable = { r_clc = 1.0 }
+                    set_temp_variable = { g_clc = 0.25 }
+                    set_temp_variable = { b_clc = 0.15 }
+                }
+                else_if = { limit = { FROM = { check_variable = { culture > 0 } } }
+                    # 1 -> dark red
+                    set_temp_variable = { r_clc = 0.75 }
+                    set_temp_variable = { g_clc = 0.1 }
+                    set_temp_variable = { b_clc = 0.1 }
+                }
+                else = {
+                    # 0 / no variable -> dark gray
+                    set_temp_variable = { r_clc = 0.3 }
+                    set_temp_variable = { g_clc = 0.3 }
+                    set_temp_variable = { b_clc = 0.3 }
+                }
+
+                set_temp_variable = { red = r_clc }
+                set_temp_variable = { green = g_clc }
+                set_temp_variable = { blue = b_clc }
+                set_temp_variable = { alpha = 1.00 }
+            }
+        }
+
+        far_text = state
+        near_text = state
+
+        update_daily = no
+    }
+}

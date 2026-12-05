@@ -1,0 +1,298 @@
+add_namespace = transport_deal
+country_event = {
+	id = transport_deal.1
+	title = transport_deal.1.t
+	desc = transport_deal.1.d1
+	picture = GFX_handshake_black
+	is_triggered_only = yes
+	option = {
+		name = transport_deal.1.a
+		log = "[GetDateText]: [This.GetName]: transport_deal.1.a executed"
+		trigger = {
+			var:diplo_transport_target = {
+                check_variable = { civilian_auto > 999 }
+			}
+		}
+        var:diplo_transport_target = { country_event = transport_deal.2 }
+		clear_variable = diplo_transport_target
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = transport_deal.1.b
+		log = "[GetDateText]: [This.GetName]: transport_deal.1.b executed"
+		trigger = {
+			var:diplo_transport_target = {
+                check_variable = { civilian_trains > 999 }
+			}
+		}
+        var:diplo_transport_target = { country_event = transport_deal.3 }
+		clear_variable = diplo_transport_target
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = transport_deal.1.c
+		log = "[GetDateText]: [This.GetName]: transport_deal.1.c executed"
+		trigger = {
+			var:diplo_transport_target = {
+                check_variable = { civilian_planes > 999 }
+			}
+		}
+        var:diplo_transport_target = { country_event = transport_deal.4 }
+		clear_variable = diplo_transport_target
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = transport_deal.1.d
+		log = "[GetDateText]: [This.GetName]: transport_deal.1.d executed"
+		trigger = {
+			var:diplo_transport_target = {
+                check_variable = { civilian_ships > 999 }
+			}
+		}
+        var:diplo_transport_target = { country_event = transport_deal.5 }
+		clear_variable = diplo_transport_target
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = transport_deal.1.e
+		log = "[GetDateText]: [This.GetName]: transport_deal.1.e executed"
+		trigger = {
+			var:diplo_transport_target = {
+                check_variable = { civilian_helos > 999 }
+			}
+		}
+        var:diplo_transport_target = { country_event = transport_deal.6 }
+		clear_variable = diplo_transport_target
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = transport_deal.1.f
+		log = "[GetDateText]: [This.GetName]: transport_deal.1.f executed"
+		clear_variable = diplo_transport_target
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+country_event = {
+	id = transport_deal.2
+	title = transport_deal.2.t
+	desc = transport_deal.2.d
+	picture = GFX_handshake_black
+	is_triggered_only = yes
+	option = {
+		name = transport_deal.2.a
+		log = "[GetDateText]: [This.GetName]: transport_deal.2.a executed"
+        FROM = {
+           country_event = transport_deal.7
+           add_to_variable = { civilian_auto = 1000 }
+		    set_temp_variable = { treasury_change = -1 }
+		    modify_treasury_effect = yes
+        }
+        add_to_variable = { civilian_auto = -1000 }
+		set_temp_variable = { treasury_change = 1 }
+		modify_treasury_effect = yes
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = transport_deal.2.b
+		log = "[GetDateText]: [This.GetName]: transport_deal.2.b executed"
+        FROM = { country_event = transport_deal.8 }
+		ai_chance = {
+			base = 100
+            modifier = {
+				has_opinion = {
+					target = FROM
+					value < 0
+				}
+                factor = 2
+            }
+		}
+	}
+}
+country_event = {
+	id = transport_deal.3
+	title = transport_deal.3.t
+	desc = transport_deal.3.d
+	picture = GFX_handshake_black
+	is_triggered_only = yes
+	option = {
+		name = transport_deal.3.a
+		log = "[GetDateText]: [This.GetName]: transport_deal.3.a executed"
+        FROM = {
+           country_event = transport_deal.7
+           add_to_variable = { civilian_trains = 500 }
+		    set_temp_variable = { treasury_change = -1.5 }
+		    modify_treasury_effect = yes
+        }
+        add_to_variable = { civilian_trains = -500 }
+		set_temp_variable = { treasury_change = 1.5 }
+		modify_treasury_effect = yes
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = transport_deal.3.b
+		log = "[GetDateText]: [This.GetName]: transport_deal.3.b executed"
+        FROM = { country_event = transport_deal.8 }
+		ai_chance = {
+			base = 100
+            modifier = {
+				has_opinion = {
+					target = FROM
+					value < 0
+				}
+                factor = 2
+            }
+		}
+	}
+}
+country_event = {
+	id = transport_deal.4
+	title = transport_deal.4.t
+	desc = transport_deal.4.d
+	picture = GFX_handshake_black
+	is_triggered_only = yes
+	option = {
+		name = transport_deal.4.a
+		log = "[GetDateText]: [This.GetName]: transport_deal.4.a executed"
+        FROM = {
+           country_event = transport_deal.7
+           add_to_variable = { civilian_planes = 250 }
+		    set_temp_variable = { treasury_change = -2.5 }
+		    modify_treasury_effect = yes
+        }
+        add_to_variable = { civilian_planes = -250 }
+		set_temp_variable = { treasury_change = 2.5 }
+		modify_treasury_effect = yes
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = transport_deal.4.b
+		log = "[GetDateText]: [This.GetName]: transport_deal.4.b executed"
+        FROM = { country_event = transport_deal.8 }
+		ai_chance = {
+			base = 100
+            modifier = {
+				has_opinion = {
+					target = FROM
+					value < 0
+				}
+                factor = 2
+            }
+		}
+	}
+}
+country_event = {
+	id = transport_deal.5
+	title = transport_deal.5.t
+	desc = transport_deal.5.d
+	picture = GFX_handshake_black
+	is_triggered_only = yes
+	option = {
+		name = transport_deal.5.a
+		log = "[GetDateText]: [This.GetName]: transport_deal.5.a executed"
+        FROM = {
+           country_event = transport_deal.7
+           add_to_variable = { civilian_ships = 500 }
+		    set_temp_variable = { treasury_change = -2.5 }
+		    modify_treasury_effect = yes
+        }
+        add_to_variable = { civilian_ships = -500 }
+		set_temp_variable = { treasury_change = 2.5 }
+		modify_treasury_effect = yes
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = transport_deal.5.b
+		log = "[GetDateText]: [This.GetName]: transport_deal.5.b executed"
+        FROM = { country_event = transport_deal.8 }
+		ai_chance = {
+			base = 100
+            modifier = {
+				has_opinion = {
+					target = FROM
+					value < 0
+				}
+                factor = 2
+            }
+		}
+	}
+}
+country_event = {
+	id = transport_deal.6
+	title = transport_deal.6.t
+	desc = transport_deal.6.d
+	picture = GFX_handshake_black
+	is_triggered_only = yes
+	option = {
+		name = transport_deal.6.a
+		log = "[GetDateText]: [This.GetName]: transport_deal.6.a executed"
+        FROM = {
+           country_event = transport_deal.7
+           add_to_variable = { civilian_helos = 500 }
+		    set_temp_variable = { treasury_change = -4.5 }
+		    modify_treasury_effect = yes
+        }
+        add_to_variable = { civilian_helos = -500 }
+		set_temp_variable = { treasury_change = 4.5 }
+		modify_treasury_effect = yes
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = transport_deal.6.b
+		log = "[GetDateText]: [This.GetName]: transport_deal.6.b executed"
+        FROM = { country_event = transport_deal.8 }
+		ai_chance = {
+			base = 100
+            modifier = {
+				has_opinion = {
+					target = FROM
+					value < 0
+				}
+                factor = 2
+            }
+		}
+	}
+}
+country_event = {
+	id = transport_deal.7
+	title = transport_deal.7.t
+	desc = transport_deal.7.d
+	picture = GFX_handshake_black
+	is_triggered_only = yes
+	option = {
+		name = transport_deal.7.a
+		log = "[GetDateText]: [This.GetName]: transport_deal.7.a executed"
+	}
+}
+country_event = {
+	id = transport_deal.8
+	title = transport_deal.8.t
+	desc = transport_deal.8.d
+	picture = GFX_declined_offer_no
+	is_triggered_only = yes
+	option = {
+		name = transport_deal.8.a
+		log = "[GetDateText]: [This.GetName]: transport_deal.8.a executed"
+	}
+}

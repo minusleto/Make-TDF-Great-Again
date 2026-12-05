@@ -1,0 +1,26 @@
+state = {
+	id = 253
+	name = "STATE_253"
+	manpower = 981754
+
+	state_category = state_01
+	buildings_max_level_factor = 1
+	history = {
+		owner = TNZ
+
+		victory_points = { 13279 3 }
+
+		buildings = {
+			culture_infrastructure = 1
+			tourism_infrastructure = 2
+			infrastructure = 1
+			internet_station = 0
+		}
+
+		add_core_of = TNZ
+		set_variable = { productivity_state_var = 283 }
+		set_variable = { culture = 5 }
+		set_variable = { tourism = 40 }
+	}
+	provinces = { 13279 13280 }
+}

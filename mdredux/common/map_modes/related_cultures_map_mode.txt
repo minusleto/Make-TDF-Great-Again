@@ -1,0 +1,45 @@
+scripted_map_modes = {
+    related_cultures_map_mode = {
+        top = {
+            type = none
+        }
+
+        bottom = {
+            type = country
+            color = {
+                # ROOT = the country the map is viewed from, FROM = the country being colored.
+                # Reads the array "related_cultures_array" on ROOT (filled in history/countries with add_to_array).
+                if = {
+                    limit = { tag = FROM }
+                    # own country -> blue
+                    set_temp_variable = { r_clc = 0.2 }
+                    set_temp_variable = { g_clc = 0.6 }
+                    set_temp_variable = { b_clc = 1.0 }
+                }
+                else_if = {
+                    limit = { is_in_array = { related_cultures_array = FROM.id } }
+                    # related culture -> green
+                    set_temp_variable = { r_clc = 0.137 }
+                    set_temp_variable = { g_clc = 0.808 }
+                    set_temp_variable = { b_clc = 0.176 }
+                }
+                else = {
+                    # not related -> gray
+                    set_temp_variable = { r_clc = 0.5 }
+                    set_temp_variable = { g_clc = 0.5 }
+                    set_temp_variable = { b_clc = 0.5 }
+                }
+
+                set_temp_variable = { red = r_clc }
+                set_temp_variable = { green = g_clc }
+                set_temp_variable = { blue = b_clc }
+                set_temp_variable = { alpha = 1.00 }
+            }
+        }
+
+        far_text = country
+        near_text = none
+
+        update_daily = no
+    }
+}

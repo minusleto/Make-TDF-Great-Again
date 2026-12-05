@@ -1,0 +1,26 @@
+state = {
+	id = 1143
+	name = "STATE_1143"
+	manpower = 789615
+
+	state_category = state_01
+	buildings_max_level_factor = 1
+	history = {
+		owner = IRQ
+
+		victory_points = { 3221 5 }
+
+		buildings = {
+			culture_infrastructure = 1
+			tourism_infrastructure = 2
+			infrastructure = 1
+			internet_station = 1
+		}
+
+		add_core_of = IRQ
+		set_variable = { productivity_state_var = 505 }
+		set_variable = { tourism = 5 }
+		set_state_flag = has_river
+	}
+	provinces = { 3221 }
+}

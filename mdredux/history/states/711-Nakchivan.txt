@@ -1,0 +1,27 @@
+state = {
+	id = 711
+	name = "STATE_711"
+	manpower = 417593
+
+	state_category = state_01
+	history = {
+		owner = AZE
+
+		victory_points = { 6997 1 }
+
+		buildings = {
+			culture_infrastructure = 1
+			tourism_infrastructure = 1
+			infrastructure = 1
+			internet_station = 1
+			air_base = 1
+		}
+
+		set_variable = { productivity_state_var = 495 }
+		set_variable = { culture = 1 }
+		set_variable = { tourism = 3 }
+		add_core_of = AZE
+		set_state_flag = has_river
+	}
+	provinces = { 3594 6997 }
+}

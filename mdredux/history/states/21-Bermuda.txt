@@ -1,0 +1,23 @@
+state = {
+	id = 21
+	name = "STATE_21"
+	manpower = 57123
+
+	state_category = state_00
+	history = {
+		owner = ENG
+
+		buildings = {
+			culture_infrastructure = 1
+			tourism_infrastructure = 4
+			infrastructure = 3
+			internet_station = 1
+			air_base = 2
+			13010 = { naval_base = 3 }
+		}
+
+		set_variable = { productivity_state_var = 1172 }
+		set_variable = { tourism = 55 }
+	}
+	provinces = { 13010 }
+}

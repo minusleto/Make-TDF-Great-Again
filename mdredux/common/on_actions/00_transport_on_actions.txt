@@ -1,0 +1,146 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            every_state = {
+                count_auto_demand_level = yes
+                count_trains_demand_level = yes
+                count_planes_demand_level = yes
+                count_ships_demand_level = yes
+                count_helos_demand_level = yes
+                count_starting_transport_provision = yes
+                count_auto_provisional_level = yes
+                count_trains_provisional_level = yes
+                count_planes_provisional_level = yes
+                count_ships_provisional_level = yes
+                count_helos_provisional_level = yes
+                count_transport_provisional_level = yes
+            }
+            every_country = {
+                count_transport_provisional_level_country = yes
+                set_temp_variable = {
+                    civilian_fac_factor = {
+                        value = industrial_complex_total
+                        multiply = 0.01
+                    }
+                }
+                clamp_temp_variable = { var = civilian_fac_factor min = 0.01 }
+                set_variable = {
+                    civilian_auto_production = {
+                        value = modifier@auto_production_modifier
+                        multiply = civilian_fac_factor
+                        round = yes
+                    }
+                }
+                set_variable = {
+                    civilian_planes_production = {
+                        value = modifier@planes_production_modifier
+                        multiply = civilian_fac_factor
+                        round = yes
+                    }
+                }
+                set_variable = {
+                    civilian_trains_production = {
+                        value = modifier@trains_production_modifier
+                        multiply = civilian_fac_factor
+                        round = yes
+                    }
+                }
+                set_variable = {
+                    civilian_helos_production = {
+                        value = modifier@helos_production_modifier
+                        multiply = civilian_fac_factor
+                        round = yes
+                    }
+                }
+                set_temp_variable = {
+                    shipyards_factor = {
+                        value = dockyard_fac
+                        multiply = 0.01
+                    }
+                }
+                set_variable = {
+                    civilian_ships_production = {
+                        value = modifier@ships_production_modifier
+                        multiply = shipyards_factor
+                        round = yes
+                    }
+                }
+            }
+        }
+    }
+    on_monthly = {
+        effect = {
+            set_temp_variable = {
+                civilian_fac_factor = {
+                    value = industrial_complex_total
+                    multiply = 0.01
+                }
+            }
+            clamp_temp_variable = { var = civilian_fac_factor min = 0.01 }
+            set_variable = {
+                civilian_auto_production = {
+                    value = modifier@auto_production_modifier
+                    multiply = civilian_fac_factor
+                    round = yes
+                }
+            }
+            clamp_variable = { var = civilian_auto_production min = 0 }
+            set_variable = {
+                civilian_planes_production = {
+                    value = modifier@planes_production_modifier
+                    multiply = civilian_fac_factor
+                    round = yes
+                }
+            }
+            clamp_variable = { var = civilian_planes_production min = 0 }
+            set_variable = {
+                civilian_trains_production = {
+                    value = modifier@trains_production_modifier
+                    multiply = civilian_fac_factor
+                    round = yes
+                }
+            }
+            clamp_variable = { var = civilian_trains_production min = 0 }
+            set_variable = {
+                civilian_helos_production = {
+                    value = modifier@helos_production_modifier
+                    multiply = civilian_fac_factor
+                    round = yes
+                }
+            }
+            clamp_variable = { var = civilian_helos_production min = 0 }
+            set_variable = {
+                civilian_ships_production = {
+                    value = modifier@ships_production_modifier
+                    multiply = civilian_fac_factor
+                    round = yes
+                }
+            }
+            clamp_variable = { var = civilian_ships_production min = 0 }
+            add_to_variable = { civilian_auto = civilian_auto_production }
+            clamp_variable = { var = civilian_auto max = 100000 }
+            add_to_variable = { civilian_planes = civilian_planes_production }
+            clamp_variable = { var = civilian_planes max = 100000 }
+            add_to_variable = { civilian_trains = civilian_trains_production }
+            clamp_variable = { var = civilian_trains max = 100000 }
+            add_to_variable = { civilian_helos = civilian_helos_production }
+            clamp_variable = { var = civilian_helos max = 100000 }
+            add_to_variable = { civilian_ships = civilian_ships_production }
+            clamp_variable = { var = civilian_ships max = 100000 }
+            if = {
+                limit = { check_variable = { global.month = 12 } }
+                every_state = {
+                    count_auto_demand_level = yes
+                    count_trains_demand_level = yes
+                    count_planes_demand_level = yes
+                    count_ships_demand_level = yes
+                    count_helos_demand_level = yes
+                    count_transport_provisional_level = yes
+                }
+                every_country = {
+                    count_transport_provisional_level_country = yes
+                }
+            }
+        }
+    }
+}

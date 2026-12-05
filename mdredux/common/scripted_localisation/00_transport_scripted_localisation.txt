@@ -1,0 +1,48 @@
+defined_text = {
+	name = state_trains
+	text = {
+        trigger = {
+            check_variable = { trains_demand > 0 }
+        }
+        localization_key = state_trains_tt
+    }
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = state_planes
+	text = {
+        trigger = {
+            check_variable = { planes_demand > 0 }
+        }
+        localization_key = state_planes_tt
+    }
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = state_ships
+	text = {
+        trigger = {
+            check_variable = { ships_demand > 0 }
+        }
+        localization_key = state_ships_tt
+    }
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = state_helos
+	text = {
+        trigger = {
+            check_variable = { helos_demand > 0 }
+        }
+        localization_key = state_helos_tt
+    }
+	text = {
+		localization_key = ""
+	}
+}

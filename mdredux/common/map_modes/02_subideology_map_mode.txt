@@ -1,0 +1,162 @@
+scripted_map_modes = {
+    subideology_map_mode = {
+        bottom = {
+            type = none
+        }
+        top = {
+            type = country
+            color = {
+                FROM = {
+                    if = {
+                        limit = { is_in_array = { ruling_party = 0 } }
+                        set_temp_variable = { red = 0.278 }
+                        set_temp_variable = { green = 0.639 }
+                        set_temp_variable = { blue = 0.820 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 1 } }
+                        set_temp_variable = { red = 0.098 }
+                        set_temp_variable = { green = 0.216 }
+                        set_temp_variable = { blue = 0.812 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 2 } }
+                        set_temp_variable = { red = 1.000 }
+                        set_temp_variable = { green = 0.667 }
+                        set_temp_variable = { blue = 0.118 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 3 } }
+                        set_temp_variable = { red = 0.851 }
+                        set_temp_variable = { green = 0.212 }
+                        set_temp_variable = { blue = 0.424 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 4 } }
+                        set_temp_variable = { red = 0.812 }
+                        set_temp_variable = { green = 0.090 }
+                        set_temp_variable = { blue = 0.090 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 5 } }
+                        set_temp_variable = { red = 0.878 }
+                        set_temp_variable = { green = 0.271 }
+                        set_temp_variable = { blue = 0.149 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 6 } }
+                        set_temp_variable = { red = 0.298 }
+                        set_temp_variable = { green = 0.357 }
+                        set_temp_variable = { blue = 0.439 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 7 } }
+                        set_temp_variable = { red = 0.380 }
+                        set_temp_variable = { green = 0.196 }
+                        set_temp_variable = { blue = 0.196 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 8 } }
+                        set_temp_variable = { red = 0.329 }
+                        set_temp_variable = { green = 0.459 }
+                        set_temp_variable = { blue = 0.000 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 9 } }
+                        set_temp_variable = { red = 0.722 }
+                        set_temp_variable = { green = 0.729 }
+                        set_temp_variable = { blue = 0.145 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 10 } }
+                        set_temp_variable = { red = 0.090 }
+                        set_temp_variable = { green = 0.200 }
+                        set_temp_variable = { blue = 0.137 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 11 } }
+                        set_temp_variable = { red = 0.000 }
+                        set_temp_variable = { green = 0.000 }
+                        set_temp_variable = { blue = 0.000 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 12 } }
+                        set_temp_variable = { red = 0.255 }
+                        set_temp_variable = { green = 0.380 }
+                        set_temp_variable = { blue = 0.228 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 13 } }
+                        set_temp_variable = { red = 0.510 }
+                        set_temp_variable = { green = 0.510 }
+                        set_temp_variable = { blue = 0.510 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 14 } }
+                        set_temp_variable = { red = 0.098 }
+                        set_temp_variable = { green = 0.165 }
+                        set_temp_variable = { blue = 0.490 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 15 } }
+                        set_temp_variable = { red = 0.439 }
+                        set_temp_variable = { green = 0.357 }
+                        set_temp_variable = { blue = 0.212 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 16 } }
+                        set_temp_variable = { red = 1.000 }
+                        set_temp_variable = { green = 0.875 }
+                        set_temp_variable = { blue = 0.071 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 17 } }
+                        set_temp_variable = { red = 0.153 }
+                        set_temp_variable = { green = 0.631 }
+                        set_temp_variable = { blue = 0.055 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 18 } }
+                        set_temp_variable = { red = 0.980 }
+                        set_temp_variable = { green = 0.627 }
+                        set_temp_variable = { blue = 0.784 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 19 } }
+                        set_temp_variable = { red = 0.392 }
+                        set_temp_variable = { green = 0.000 }
+                        set_temp_variable = { blue = 0.000 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 20 } }
+                        set_temp_variable = { red = 0.400 }
+                        set_temp_variable = { green = 0.384 }
+                        set_temp_variable = { blue = 0.235 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 21 } }
+                        set_temp_variable = { red = 0.290 }
+                        set_temp_variable = { green = 0.184 }
+                        set_temp_variable = { blue = 0.071 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 22 } }
+                        set_temp_variable = { red = 0.259 }
+                        set_temp_variable = { green = 0.235 }
+                        set_temp_variable = { blue = 0.204 }
+                    }
+                    else_if = {
+                        limit = { is_in_array = { ruling_party = 23 } }
+                        set_temp_variable = { red = 0.310 }
+                        set_temp_variable = { green = 0.161 }
+                        set_temp_variable = { blue = 0.451 }
+                    }
+                    set_temp_variable = { alpha = 1 }
+                }
+            }
+        }
+        far_text = country
+        near_text = none
+        update_daily = no
+    }
+}

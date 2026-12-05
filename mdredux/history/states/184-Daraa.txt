@@ -1,0 +1,27 @@
+state = {
+	id = 184
+	name = "STATE_184"
+	manpower = 765185
+
+	state_category = state_01
+	buildings_max_level_factor = 1
+	history = {
+		owner = SYR
+
+		victory_points = { 1074 1 }
+
+		buildings = {
+			culture_infrastructure = 1
+			tourism_infrastructure = 1
+			infrastructure = 1
+			internet_station = 0
+		}
+
+		add_core_of = SYR
+		add_core_of = DRU
+		set_variable = { productivity_state_var = 600 }
+		set_variable = { culture = 3 }
+		set_variable = { tourism = 8 }
+	}
+	provinces = { 1074 11095 }
+}

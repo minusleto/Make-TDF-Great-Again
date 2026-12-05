@@ -1453,7 +1453,6 @@ terrain_pretoria = { }
 ## Kazakhstan - KAZ
 terrain_astana = { }
 terrain_almaty = { }
-terrain_baikonur = { }
 
 ## Uzbekistan - UZB
 terrain_tashkent = { }
