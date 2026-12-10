@@ -1,0 +1,13 @@
+﻿l_english:
+ etd_test.1.t:0 "ETD test: start container"
+ etd_test.1.d:0 "The start container fired trigger_year_1988_events: the start-year path works. See game.log for the line 'ETD TEST etd_test.1'."
+ etd_test.1.a:0 "OK"
+ etd_test.2.t:0 "ETD test: yearly dispatcher"
+ etd_test.2.d:0 "The January dispatcher fired trigger_year_1989_events: the year-change path works. See game.log for the line 'ETD TEST etd_test.2'."
+ etd_test.2.a:0 "OK"
+ ETD_1988_TEST:0 "ETD 1988: test (Jan 1)"
+ ETD_1988_TEST_DESC:0 "Start on 1 January 1988. Checks the start container; the yearly dispatcher fires after one in-game year."
+ ETD_1988_QUICK:0 "ETD 1988: quick check (Dec 20)"
+ ETD_1988_QUICK_DESC:0 "Start on 20 December 1988: both paths are checked within about two in-game weeks (start container, then the January dispatcher)."
+ LUX_ETD_TEST_DESC:0 "Any country will do: the test event is shown to the human player."
+ OTHER_ETD_TEST_DESC:0 "Other countries."

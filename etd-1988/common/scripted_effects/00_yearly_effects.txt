@@ -1,0 +1,166 @@
+# ETD: контейнеры лет. Один эффект trigger_year_YYYY_events на каждый год от первого до горизонта.
+#
+# Как это работает: раз в год (первый месячный пульс января) диспетчер etd_dispatch_year вызывает контейнер
+# текущего года; контейнер не опрашивает дату, а ПЛАНИРУЕТ события: движок сам сработает в нужный день.
+# Контейнер стартового года вызывается один раз при старте из MD_event_on_startup_events.
+#
+# Правила для содержимого:
+#   - Внутри контейнера всегда явная область страны: TAG = { country_event = { id = ns.N days = D random_days = R } }.
+#     Какая страна прошла ворота, значения не имеет.
+#   - days считается от 1 января (для стартового года — от даты старта, которая в боевом режиме тоже 1 января).
+#     Точная дата: days = номер дня в году минус 1 (с учётом високосного года).
+#   - У планируемого события должен стоять is_triggered_only = yes.
+#   - Не опрашивать дату в хуках (check_variable = { global.year ... }, date > ...): датированное — только здесь.
+
+# Стартовый контейнер: выполняется один раз при старте. События стартового года живут в обычном контейнере года,
+# здесь — только то, что зависит от даты старта, а не от года.
+MD_event_on_startup_events = {
+	etd_dispatch_year = yes
+}
+
+# 1988
+trigger_year_1988_events = {
+	# ПРОВЕРОЧНОЕ событие стартового года (удалить, когда появится контент).
+	# Планируется для всех стран; показывается только человеку (trigger = { is_ai = no } в самом событии).
+	every_country = {
+		country_event = { id = etd_test.1 days = 2 random_days = 3 }
+	}
+}
+
+# 1989
+trigger_year_1989_events = {
+	# ПРОВЕРОЧНОЕ событие январского диспетчера (удалить, когда появится контент).
+	every_country = {
+		country_event = { id = etd_test.2 days = 3 }
+	}
+}
+
+# 1990
+trigger_year_1990_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 1991
+trigger_year_1991_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 1992
+trigger_year_1992_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 1993
+trigger_year_1993_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 1994
+trigger_year_1994_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 1995
+trigger_year_1995_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 1996
+trigger_year_1996_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 1997
+trigger_year_1997_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 1998
+trigger_year_1998_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 1999
+trigger_year_1999_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2000
+trigger_year_2000_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2001
+trigger_year_2001_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2002
+trigger_year_2002_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2003
+trigger_year_2003_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2004
+trigger_year_2004_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2005
+trigger_year_2005_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2006
+trigger_year_2006_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2007
+trigger_year_2007_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2008
+trigger_year_2008_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2009
+trigger_year_2009_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2010
+trigger_year_2010_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2011
+trigger_year_2011_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2012
+trigger_year_2012_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2013
+trigger_year_2013_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2014
+trigger_year_2014_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}
+
+# 2015
+trigger_year_2015_events = {
+	# TAG = { country_event = { id = ns.N days = D random_days = R } }
+}

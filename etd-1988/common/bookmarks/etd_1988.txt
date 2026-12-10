@@ -1,0 +1,43 @@
+# Закладки для проверки механики ETD. Формат взят из common/bookmarks/blitzkrieg.txt (ТДФ).
+bookmarks = {
+	bookmark = {
+		name = "ETD_1988_TEST"
+		desc = "ETD_1988_TEST_DESC"
+		date = 1988.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "LUX"
+
+		"LUX" = {
+			history = "LUX_ETD_TEST_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		"---" = {
+			minor = yes
+			history = "OTHER_ETD_TEST_DESC"
+		}
+		effect = {
+			randomize_weather = 22345 # <- Obligatory in every bookmark !
+		}
+	}
+	bookmark = {
+		name = "ETD_1988_QUICK"
+		desc = "ETD_1988_QUICK_DESC"
+		date = 1988.12.20.12
+		picture = "GFX_select_date_1936"
+		default_country = "LUX"
+
+		"LUX" = {
+			history = "LUX_ETD_TEST_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		"---" = {
+			minor = yes
+			history = "OTHER_ETD_TEST_DESC"
+		}
+		effect = {
+			randomize_weather = 22345 # <- Obligatory in every bookmark !
+		}
+	}
+}

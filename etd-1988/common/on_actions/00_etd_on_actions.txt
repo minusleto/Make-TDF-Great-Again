@@ -1,0 +1,21 @@
+# ETD (Exact Date Trigger) для старта 1988 года. Подробности: etd-1988/README.md
+on_actions = {
+	# Один раз при старте игры: параметры эпохи и контейнер стартового года.
+	on_startup = {
+		effect = {
+			etd_startup = yes
+		}
+	}
+
+	# Каждый месяц для каждой страны. Условие дешёвое (сравнение двух переменных) и само служит воротами:
+	# первая страна, увидевшая новый год, записывает его в global.etd_last_year внутри etd_year_tick,
+	# поэтому остальные страны в этом же пульсе условие уже не проходят. Таймерный флаг не нужен.
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { check_variable = { global.year > global.etd_last_year } }
+				etd_year_tick = yes
+			}
+		}
+	}
+}

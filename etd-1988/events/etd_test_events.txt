@@ -1,0 +1,33 @@
+add_namespace = etd_test
+
+# ПРОВЕРОЧНЫЕ события механики ETD. Удалить вместе с ключами локализации etd_test.* после проверки.
+
+# Стартовый контейнер: trigger_year_1988_events, вызывается из MD_event_on_startup_events при старте.
+country_event = {
+	id = etd_test.1
+	title = etd_test.1.t
+	desc = etd_test.1.d
+	is_triggered_only = yes
+	trigger = { is_ai = no }
+	immediate = {
+		log = "[GetDateText]: ETD TEST etd_test.1 (start container) fired for [THIS.GetName]"
+	}
+	option = {
+		name = etd_test.1.a
+	}
+}
+
+# Январский диспетчер: trigger_year_1989_events, вызывается при смене года.
+country_event = {
+	id = etd_test.2
+	title = etd_test.2.t
+	desc = etd_test.2.d
+	is_triggered_only = yes
+	trigger = { is_ai = no }
+	immediate = {
+		log = "[GetDateText]: ETD TEST etd_test.2 (yearly dispatcher) fired for [THIS.GetName]"
+	}
+	option = {
+		name = etd_test.2.a
+	}
+}

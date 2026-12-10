@@ -1,0 +1,60 @@
+# ETD: ядро механики. Вызывается из common/on_actions/00_etd_on_actions.txt.
+# Контейнеры лет (trigger_year_YYYY_events) лежат в 00_yearly_effects.txt.
+
+# Один раз при старте игры. Идемпотентно: повторный вызов ничего не делает.
+etd_startup = {
+	if = {
+		limit = { NOT = { has_global_flag = etd_started } }
+		set_global_flag = etd_started
+
+		# ПАРАМЕТРЫ ЭПОХИ. Первый и последний год должны совпадать с набором контейнеров
+		# в 00_yearly_effects.txt (это проверяет tools/check_etd.py).
+		set_variable = { global.etd_first_year = 1988 }
+		set_variable = { global.etd_horizon = 2015 }
+
+		# Год старта берётся из даты начала игры. События этого года планирует стартовый контейнер,
+		# поэтому «последним обработанным» считается он же: январский диспетчер его повторно не вызовет.
+		set_variable = { global.start_year = global.year }
+		set_variable = { global.etd_last_year = global.year }
+
+		log = "[GetDateText]: ETD: start year [?global.start_year], containers [?global.etd_first_year]-[?global.etd_horizon]"
+		MD_event_on_startup_events = yes
+	}
+}
+
+# Смена года. Вызывается ровно один раз за год (условие в on_monthly).
+etd_year_tick = {
+	# Сначала закрываем ворота: остальные страны в этом же месячном пульсе условие уже не пройдут.
+	set_variable = { global.etd_last_year = global.year }
+	etd_yearly_hook = yes
+	etd_dispatch_year = yes
+}
+
+# Точка подключения годовых глобальных пересчётов проекта.
+# В ТДФ это январская ветка 01_on_actions.txt:474–510 (экономика и т. п.).
+etd_yearly_hook = {
+}
+
+# Вызывает контейнер текущего года, если год в пределах [etd_first_year; etd_horizon].
+# Имя эффекта собирается подстановкой года (как в ТДФ, 01_on_actions.txt:502–508).
+etd_dispatch_year = {
+	if = {
+		limit = {
+			OR = {
+				check_variable = { global.year > global.etd_first_year }
+				check_variable = { global.year = global.etd_first_year }
+			}
+			OR = {
+				check_variable = { global.year < global.etd_horizon }
+				check_variable = { global.year = global.etd_horizon }
+			}
+		}
+		log = "[GetDateText]: ETD: trigger_year_[?global.year]_events"
+		meta_effect = {
+			text = {
+				trigger_year_[year]_events = yes
+			}
+			year = "[?global.year]"
+		}
+	}
+}
